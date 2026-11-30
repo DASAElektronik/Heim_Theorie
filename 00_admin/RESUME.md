@@ -1,13 +1,42 @@
 # Wiedereinstieg
 
-Aktualisiert: 2026-10-18.
+Aktualisiert: 2026-11-30.
+
+Der Audit ist mit Etappe 55 abgeschlossen. Der
+[Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) bündelt die
+belastbaren Aussagen und die offenen Fragen. Die folgenden Einträge
+dokumentieren den Arbeitsstand für einen eventuellen Wiedereinstieg.
 
 Grafischer Einstieg: `output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf`
 (zwei Seiten), drei SVGs mit Erläuterungen unter `07_outputs/figures/`.
 Generator `scripts/build_audit_overview.py`; eigene Übersicht zu Etappen39/40,
 keine neue Forschungsrechnung. PDF-Seiten visuell geprüft.
 
-## Aktuell: Etappe 53, Neutrinotabellenrelation geklärt
+## Letzte Etappe 55 – W-/Z-Rechnung mit festen Resonanzordnungen
+
+Die [Buchnachrechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) liest die
+vier Klammerzahlen als Resonanzordnungen von K- bzw. π-Grundmustern.
+Mit H004-Druckkonstanten und gedrucktem α-/β-Paar liegen die Massen
+2,11 bis 2,47 MeV über den Buchwerten. Die separat belegte H013-Skala
+verkleinert den Abstand auf 8 bis 36 keV, bei festen Besetzungen außerhalb
+der Druckrundung. Bei beiden W-Fällen ist die direkte Bandbreite β₃ negativ.
+Die Spinänderung zu den physikalischen Spin-1-Bosonen bleibt offen.
+
+## Verlauf – Etappe 54, CERN und experimentelle Messgrößen
+
+Der [Messvergleich vom 30. November](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md)
+prüft FASER, SND@LHC und ECHo-1k sowie KATRIN, KamLAND-Zen und JUNO. Die
+Zuordnung von Heims Feldmasse zu einer Messgröße bleibt offen. Die konkret
+geprüfte Gleichsetzung von 4,006 eV mit der effektiven Majorana-Masse wäre
+mit der KamLAND-Zen-Grenze unvereinbar. Im direkten Zentralwertvergleich
+liegen beide W-Angaben in H004 S. 376 rund 0,45 GeV über dem CMS-Wert von
+2026, beide Z-Angaben rund 1,71 GeV über der LEP-Referenz.
+
+Für den Neutrinozweig ist die nächste Voraussetzung eine Prozessgleichung.
+Für W und Z können die α-/β-Zuordnung und der Rechenweg eigenständig
+quellengeprüft werden. Der historische M007-Volltext bleibt offen.
+
+## Verlauf – Etappe 53, Neutrinotabellenrelation geklärt
 
 Bericht `06_docs/NEUTRINO_TABLE_2026-10-18.md`;59 Befunde,389 Tests.
 Etappe46 DESY-Fotos klassifiziert;47/48 Xi-Integerfehler und Folgen;

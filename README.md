@@ -2,6 +2,11 @@
 
 Arbeitsordner fuer eine nuechterne Rekonstruktion und Pruefung von Burkhard Heims Theorie.
 
+**Audit abgeschlossen am 30. November 2026.** Die Buchwerte für W und Z
+verfehlen die Messwerte. Für die nachgerechneten W-Kandidaten ist ein
+Konflikt mit Heims Strukturregel belegt. Die physikalische Zuordnung der
+Resonanzen bleibt offen. [Abschlussbericht](06_docs/ABSCHLUSSBERICHT_2026-11-30.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -38,7 +43,19 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 - Heims belegte Grundideen bleiben ihm zugeschrieben; unsere Rekonstruktion
   und eigene Erweiterungen werden nach dem [Zuschreibungsgrundsatz](00_admin/SOURCE_ATTRIBUTION.md) getrennt ausgewiesen.
 
-## Aktueller Arbeitsmodus
+## Befunde und Verlauf
+
+Stand 30. November 2026, Etappe 55. Die vier W-/Z-Angaben sind als K- und
+π-Resonanzen näherungsweise nachgerechnet. Die Spinzuordnung bleibt offen,
+beide berechneten W-Kandidaten verletzen die direkte Strukturbedingung
+(107a) für Zone 3. [Buchrechnung](06_docs/WZ_BUCHRECHNUNG_2026-11-30.md)
+
+Etappe 54. Die geprüften Neutrinoergebnisse liefern
+keinen Nachweis für Heims Feldmasse. Beide tabellierten W-Massen liegen
+rund 0,45 GeV über der CMS-Messung. Der Bericht nennt die Bedingungen für
+einen physikalischen Vergleich der Neutrinogrößen und dokumentiert die
+W-/Z-Zentralwerte. [Messvergleich](06_docs/CERN_MESSVERGLEICH_2026-11-30.md) ·
+[Wiedereinstieg](00_admin/RESUME.md)
 
 [Grafischer Überblick als PDF](output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf)
 und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)

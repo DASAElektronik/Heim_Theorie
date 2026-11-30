@@ -1,8 +1,11 @@
 # TODO
 
-## Aktueller Einstieg (2026-10-18)
+Der Audit wurde am 30. November 2026 abgeschlossen. Diese Liste hält
+frühere Aufgaben und offene Quellenfragen fest.
+[Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) ·
+[Wiedereinstieg](RESUME.md)
 
-Massgeblich ist Etappe 45 in `RESUME.md`; die aeltere Detailhistorie folgt darunter.
+## Historischer Arbeitsstand zu Etappe 45 (2026-10-18)
 
 - [x] H016-Schlussseiten und DESY-Kataloginventar begrenzt prüfen; Suchumfang dokumentieren.
 - [ ] DESY-Seiten mit H015 abgleichen; nur konkrete zusätzliche Eingabekarten/Kalibrierungsblätter weiterverfolgen.
