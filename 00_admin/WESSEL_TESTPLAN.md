@@ -56,3 +56,14 @@ untersuchen wir zusätzlich zwei Fragen. Beide Proben sind explorativ.
 Die zusätzlichen Kontrollmassen sind log-gleichverteilt von 100 bis
 200000 MeV bei unveränderten Labels. Für die Wahrscheinlichkeit
 eines Treffers verwenden wir die Vereinigung der Massenintervalle.
+
+## Λ · Weitere Besetzungen nach dem Vergleich der zwölf festen Tupel
+
+Nach der Intervallprobe zu FIND-111 bleiben die schon in der
+Baryonensuche ausgewiesenen Fenster von weniger als 2 MeV und
+höchstens 0,5 in K_B fest. Wir prüfen alle Alternativen bei
+Q=1, κ=q=P=z=0, k=2, W₀ und Skala des Ports. Der Formelwert a=0
+bleibt fest. Zunächst gilt das berechnete b, dann lassen wir
+jedes b zu. Verglichen werden die zwölf markierten und alle 16
+Λ-Zeilen, jeweils mit und ohne (9). Das ist eine nachträgliche
+Kontrolle der Zustandswahl.

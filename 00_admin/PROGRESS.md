@@ -1,6 +1,6 @@
 # Fortschritt
 
-**Stand vom 14. Dezember 2026 · Etappe 86**
+**Stand vom 14. Dezember 2026 · Etappe 87**
 
 Die Untersuchung läuft. Wir haben Michael Wessels Python-Massen und
 beide Suchtests nachgerechnet. Eine gemeinsame Anpassung der Skala
@@ -17,6 +17,16 @@ in älteren Einträgen gelten für den jeweiligen Stand. Die beiden
 Rückblicke zu den [Etappen 1 bis 15](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 und [16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) verlinken
 die Einzelberichte und ordnen spätere Korrekturen ein.
+
+## 14.12.2026 – Etappe 87, die zwölf Λ-Besetzungen
+
+[FIND-111 und Bericht](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Zahlen und prüfbares Beispiel](../05_analysis/wessel_transfer_results.json)
+
+Die Steigungen aus Formel und Rückanpassung runden beide auf
+0,007001. Vorwärts folgt eine der zwölf durch Zielsuche gewählten
+Besetzungen. Auch bei freien a und b sind höchstens fünf gemeinsam
+möglich. Offen bleibt die Suche nach alternativen Besetzungen.
 
 ## 14.12.2026 – Etappen 83–86, Wessels Rechnungen und mögliche Folgefehler
 

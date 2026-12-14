@@ -2745,6 +2745,30 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_propagation.py --check",
       "next_check": "N₃ und Besetzung auf einem unabhängigen Ausdruck für q=2 vergleichen."
+    },
+    {
+      "finding_id": "FIND-111",
+      "kind": "own_diagnostic",
+      "claim": "Für zwölf vorgegebene Λ-Tupel runden die angepasste und die berechnete Steigung auf 0,007001. Die Formel wählt eines dieser Tupel vorwärts. Auch frei gewählte a und b erreichen höchstens fünf gemeinsam.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 887848b, baryon_iter_consistency.txt 50 und 75–90, resonance_consistency_baryons.py 62–85, anregung_ab_initio.py 227–233. H013 PDF 16–25.",
+      "assumptions": "P=q=0, Q=1, κ=0, z=0. Portwert von W₀ und vollständige Restintervalle vor zusätzlichen Schranken.",
+      "scope": "Erreichbarkeit der von der Zielsuche gewählten Besetzungen.",
+      "not_established": "Andere Tupel mit ähnlichen Massen und Bandbreiten bleiben möglich.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_transfer.py",
+        "05_analysis/wessel_transfer_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
+      "next_check": "Alle Tupel innerhalb des ursprünglichen Vergleichsfensters ohne Auswahl nach der Zielnähe prüfen."
     }
   ]
 }

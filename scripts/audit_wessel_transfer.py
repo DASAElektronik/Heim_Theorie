@@ -211,9 +211,97 @@ def mesons():
                 any_local=sum(r["legal_in_window"] > 0 for r in rows), rows=rows, fits=fits)
 
 
+def curve_cover(boxes):
+    """Eliminate b from l_i < a/(N_i+1)+b <= h_i for each subset."""
+    from fractions import Fraction
+    from itertools import combinations
+
+    limits = {}
+    for i, (n, lo, _) in enumerate(boxes):
+        for j, (m, _, hi) in enumerate(boxes):
+            if i != j:
+                limits[i, j] = ((Fraction(lo)-Fraction(hi)) /
+                                (Fraction(1, n+1)-Fraction(1, m+1)))
+    for size in range(len(boxes), 1, -1):
+        for group in combinations(range(len(boxes)), size):
+            # Lower interval edges are open. Equal bounds cannot overlap.
+            lower = max(limits[i, j] for i in group for j in group if boxes[i][0] < boxes[j][0])
+            upper = min(limits[i, j] for i in group for j in group if boxes[i][0] > boxes[j][0])
+            if lower < upper:
+                a = (lower+upper)/2
+                left = max(Fraction(boxes[i][1])-a/(boxes[i][0]+1) for i in group)
+                right = min(Fraction(boxes[i][2])-a/(boxes[i][0]+1) for i in group)
+                b = (left+right)/2
+                return dict(count=size, a=float(a), b=float(b), orders=[boxes[i][0] for i in group])
+    raise ArithmeticError("Need at least two nonempty intervals with distinct orders")
+
+
+def lambda_curve():
+    """Compare the fit on known tuples to the actual forward map for P=q=0, Q=1."""
+    refs = read("wessel_tests")["lambda_Q1_nmps"]
+    W = eq.weight(2, 0, 1, 0, 0)
+    a, b = eq.excitation(2, 0, 0, 0)
+    rows, intervals, orders, values = [], [], [], []
+    for r in exc.base.inputs():
+        if r.k != 2 or r.P:
+            continue
+        chosen = exc.base.search(r, exc.base.LIMITS[2][1:3])
+        z = chosen["x"]
+        nmps = [x-y for x, y in zip(z, eq.OFFSETS[2])]
+        T = W*(1+b*r.N)
+        forward, _ = eq.decompose(2, 0, T)
+        m = kb = None
+        if forward:
+            m = eq.energy(eq.coefficients(2, 0), *forward)+eq.shift(2, 0, 1, 0)
+            kb = eq.coefficients(2, 0).n3*forward[2]/2-forward[3]
+        row = dict(name=r.name, N=r.N, selected=chosen["z0"], nmps=nmps,
+                   forward=forward, same_tuple=forward == z,
+                   dM_MeV=round(m-r.mass, 7) if m is not None else None,
+                   dKB=round(kb-r.kb, 7) if kb is not None else None)
+        if r.name in refs:
+            if (not chosen["z0"] or chosen["Q"] != 1 or chosen["kappa"] != 0
+                    or refs[r.name] != nmps):
+                raise ArithmeticError("Lambda membership or tuple differs")
+            origin, low, high, room = exc.selection.interval(2, 0, z)
+            values.append((origin+(low*high)**.5)/W-1)
+            orders.append(r.N)
+            # Necessary b interval at a=0, before (9). The lower end is open.
+            bounds = [((origin+s)/W-1)/r.N for s in (low, min(high, room))]
+            if low < min(high, room):
+                intervals.append(bounds)
+                row["b_bounds"] = [round(x, 14) for x in bounds]
+        rows.append(row)
+    if {r["name"] for r in rows if r["selected"]} != refs.keys():
+        raise ArithmeticError("Unexpected Lambda subset")
+    n, y = np.array(orders), np.array(values)
+    basis = np.stack((n/(n+1), n), axis=1)
+    fit = np.linalg.lstsq(basis, y, rcond=None)[0]
+    # All lower bounds are open, so an upper endpoint alone cannot improve the maximum.
+    edges = sorted({point for pair in intervals for point in pair})
+    maximum = max(sum(l < (x+z)/2 < h for l, h in intervals) for x, z in zip(edges, edges[1:]))
+    boxes = [(r["N"], *box) for r, box in zip(
+        (r for r in rows if "b_bounds" in r), intervals, strict=True)]
+    witness = curve_cover(boxes)
+    # Sensitivity to endpoint rounding. This is a separate, deliberately looser bound.
+    wider = curve_cover([(N, l-1e-10, h+1e-10) for N, l, h in boxes])
+    for r in rows:
+        if r["N"] in witness["orders"]:
+            N = r["N"]
+            T = W*(1+witness["a"]*N/(N+1)+witness["b"]*N)
+            x, _ = eq.decompose(2, 0, T)
+            if not x or [v-i for v, i in zip(x, eq.OFFSETS[2])] != r["nmps"]:
+                raise ArithmeticError("Witness failed direct reconstruction")
+    return dict(free_fit_witness=witness, widened_count=wider['count'], n=len(n), a=a, b=round(b, 13), fit_a=round(float(fit[0]), 13),
+                fit_b=round(float(fit[1]), 13), fixed_a_fit_b=round(float(n@y/(n@n)), 13),
+                max_df=round(float(max(abs(basis @ fit-y))), 11),
+                max_same_tuples_at_any_b=maximum,
+                same_tuples=sum(r["selected"] and r["same_tuple"] for r in rows),
+                rows=rows)
+
+
 def calculate():
     states = [ground.Ground(r) for r in read("wessel_inputs")["ground"]]
-    return dict(mesons=mesons(), neutral={e: neutral(e) for e in ("H013", "H014")},
+    return dict(lambda_curve=lambda_curve(), mesons=mesons(), neutral={e: neutral(e) for e in ("H013", "H014")},
                 scales={p: compare_scales(states, p == "H013") for p in ("S012", "H013")},
                 order25=dict(port=forward(states, frozenset()), reading=forward(states, exc.ALL)))
 

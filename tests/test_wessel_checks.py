@@ -246,3 +246,42 @@ class PropagationChecks(unittest.TestCase):
         self.assertEqual(a["x"], (32, 44, 98, 36))
         self.assertEqual(b["x"], (32, 45, 69, 10))
         self.assertEqual(a, search.search(corrected, (70, 100)))
+
+
+class LambdaChecks(unittest.TestCase):
+    def test_rounding_and_fitted_intercept(self):
+        r = stored("transfer")["lambda_curve"]
+        self.assertEqual(round(r["fit_b"], 6), round(r["b"], 6))
+        self.assertNotEqual(round(r["fit_b"], 7), round(r["b"], 7))
+        self.assertNotEqual(round(r["fixed_a_fit_b"], 6), round(r["b"], 6))
+        self.assertAlmostEqual(r["max_df"], .001361, places=6)
+
+    def test_forward_and_bounds(self):
+        d = stored("transfer")["lambda_curve"]
+        self.assertEqual(len(d["rows"]), 16)
+        self.assertEqual(sum(r["selected"] for r in d["rows"]), 12)
+        self.assertEqual([r["N"] for r in d["rows"] if r["same_tuple"]], [54])
+        self.assertEqual(d["max_same_tuples_at_any_b"], 5)
+        self.assertEqual(d["widened_count"], 5)
+        self.assertEqual(d["free_fit_witness"]["count"], 5)
+
+    def test_independent_forward_witness(self):
+        data = stored("transfer")["lambda_curve"]
+        proof = data["free_fit_witness"]
+        attained = []
+        for r in data["rows"]:
+            if not r["selected"]:
+                continue
+            n = r["N"]
+            val = proof["a"]/(n+1)+proof["b"]
+            low, high = r["b_bounds"]
+            if low < val < high:
+                attained.append(n)
+        self.assertEqual(attained, proof["orders"])
+
+    def test_curve_inequalities(self):
+        # A horizontal line hits 3. No line can also hit the fourth strip.
+        boxes = [(1, 0, 1), (2, 0, 1), (3, 0, 1), (4, 5, 6)]
+        self.assertEqual(transfer.curve_cover(boxes)["count"], 3)
+        diagonal = [(i, 1/(i+1)-.0001, 1/(i+1)+.0001) for i in range(1, 7)]
+        self.assertEqual(transfer.curve_cover(diagonal)["count"], 6)

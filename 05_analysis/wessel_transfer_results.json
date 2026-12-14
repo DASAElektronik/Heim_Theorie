@@ -1,4 +1,368 @@
 {
+  "lambda_curve": {
+    "free_fit_witness": {
+      "count": 5,
+      "a": -3.519154879464381e-07,
+      "b": 0.007000928029367014,
+      "orders": [
+        22,
+        37,
+        54,
+        58,
+        73
+      ]
+    },
+    "widened_count": 5,
+    "n": 12,
+    "a": 0.0,
+    "b": 0.0070009521316,
+    "fit_a": -0.0001359112295,
+    "fit_b": 0.0070005769353,
+    "fixed_a_fit_b": 0.0069988576759,
+    "max_df": 0.00136137658,
+    "max_same_tuples_at_any_b": 5,
+    "same_tuples": 1,
+    "rows": [
+      {
+        "name": "Λ(1330)",
+        "N": 25,
+        "selected": true,
+        "nmps": [
+          3,
+          -23,
+          -22,
+          -9
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null,
+        "b_bounds": [
+          0.0069787595772,
+          0.00697886233694
+        ]
+      },
+      {
+        "name": "Λ(1405)",
+        "N": 22,
+        "selected": true,
+        "nmps": [
+          2,
+          11,
+          24,
+          -15
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null,
+        "b_bounds": [
+          0.00700075787483,
+          0.00700093207882
+        ]
+      },
+      {
+        "name": "Λ(1520)",
+        "N": 37,
+        "selected": true,
+        "nmps": [
+          3,
+          7,
+          10,
+          9
+        ],
+        "forward": [
+          27,
+          38,
+          44,
+          23
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.0563499,
+        "dKB": 0.8022002,
+        "b_bounds": [
+          0.0070009129265,
+          0.0070009338391
+        ]
+      },
+      {
+        "name": "Λ(1670)",
+        "N": 54,
+        "selected": true,
+        "nmps": [
+          4,
+          4,
+          -25,
+          -7
+        ],
+        "forward": [
+          28,
+          35,
+          9,
+          8
+        ],
+        "same_tuple": true,
+        "dM_MeV": -0.0518581,
+        "dKB": 0.2322682,
+        "b_bounds": [
+          0.00700091249913,
+          0.00700095413458
+        ]
+      },
+      {
+        "name": "Λ(1690)",
+        "N": 55,
+        "selected": true,
+        "nmps": [
+          4,
+          5,
+          11,
+          -15
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null,
+        "b_bounds": [
+          0.00700361857274,
+          0.00700368825434
+        ]
+      },
+      {
+        "name": "Λ(1750)",
+        "N": 58,
+        "selected": true,
+        "nmps": [
+          4,
+          10,
+          -14,
+          -13
+        ],
+        "forward": [
+          28,
+          41,
+          20,
+          1
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.0637789,
+        "dKB": 1.1828183,
+        "b_bounds": [
+          0.00700088760189,
+          0.00700094543105
+        ]
+      },
+      {
+        "name": "Λ(1815)",
+        "N": 70,
+        "selected": true,
+        "nmps": [
+          5,
+          -5,
+          -26,
+          6
+        ],
+        "forward": [
+          29,
+          26,
+          7,
+          18
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.0749474,
+        "dKB": 1.5139864,
+        "b_bounds": [
+          0.00700205317005,
+          0.00700206667119
+        ]
+      },
+      {
+        "name": "Λ(1830)",
+        "N": 71,
+        "selected": true,
+        "nmps": [
+          5,
+          -4,
+          2,
+          23
+        ],
+        "forward": [
+          29,
+          28,
+          14,
+          7
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.0661212,
+        "dKB": 1.0279728,
+        "b_bounds": [
+          0.00697951285424,
+          0.00697951713982
+        ]
+      },
+      {
+        "name": "Λ(1860)",
+        "N": 73,
+        "selected": true,
+        "nmps": [
+          5,
+          1,
+          -23,
+          5
+        ],
+        "forward": [
+          29,
+          32,
+          11,
+          18
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.076459,
+        "dKB": 1.9505501,
+        "b_bounds": [
+          0.00700091527688,
+          0.00700092911568
+        ]
+      },
+      {
+        "name": "Λ(1870)",
+        "N": 74,
+        "selected": true,
+        "nmps": [
+          5,
+          3,
+          -32,
+          -13
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null,
+        "b_bounds": [
+          0.00700294586133,
+          0.00700299118688
+        ]
+      },
+      {
+        "name": "Λ(2010)",
+        "N": 87,
+        "selected": false,
+        "nmps": [
+          5,
+          11,
+          14,
+          33
+        ],
+        "forward": [
+          30,
+          8,
+          10,
+          61
+        ],
+        "same_tuple": false,
+        "dM_MeV": 0.6767516,
+        "dKB": -64.4085909
+      },
+      {
+        "name": "Λ(2020)",
+        "N": 88,
+        "selected": false,
+        "nmps": [
+          5,
+          12,
+          -4,
+          8
+        ],
+        "forward": [
+          30,
+          13,
+          19,
+          7
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.0719032,
+        "dKB": 0.8236774
+      },
+      {
+        "name": "Λ(2100)",
+        "N": 94,
+        "selected": true,
+        "nmps": [
+          6,
+          -1,
+          -32,
+          -12
+        ],
+        "forward": [
+          30,
+          30,
+          1,
+          1
+        ],
+        "same_tuple": false,
+        "dM_MeV": -0.065092,
+        "dKB": 0.3591409,
+        "b_bounds": [
+          0.00700170615965,
+          0.00700173954024
+        ]
+      },
+      {
+        "name": "Λ(2110)",
+        "N": 84,
+        "selected": false,
+        "nmps": [
+          6,
+          0,
+          3,
+          1
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null
+      },
+      {
+        "name": "Λ(2350)",
+        "N": 116,
+        "selected": false,
+        "nmps": [
+          6,
+          16,
+          -7,
+          -8
+        ],
+        "forward": null,
+        "same_tuple": false,
+        "dM_MeV": null,
+        "dKB": null
+      },
+      {
+        "name": "Λ(2585)",
+        "N": 136,
+        "selected": true,
+        "nmps": [
+          8,
+          -23,
+          -24,
+          -6
+        ],
+        "forward": [
+          32,
+          9,
+          1,
+          52
+        ],
+        "same_tuple": false,
+        "dM_MeV": 0.4614957,
+        "dKB": -55.6408591,
+        "b_bounds": [
+          0.00699907992973,
+          0.00699909539527
+        ]
+      }
+    ]
+  },
   "mesons": {
     "n": 23,
     "hits": 23,

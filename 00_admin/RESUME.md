@@ -1,6 +1,15 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 86 vom 14.12.2026
+## Aktuell · Etappe 87 vom 14.12.2026
+
+[Λ-Kurve und Inversion](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Rechenwerte](../05_analysis/wessel_transfer_results.json)
+
+FIND-111 gilt für zwölf feste Tupel. Bei einer Gegenprobe zu anderen
+Tupeln die Massen- und Bandbreitenfenster vorher festlegen. Fälle mit
+und ohne (9) getrennt ausweisen. Die vier übrigen Λ-Zeilen mitführen.
+
+## Verlauf · Etappe 86 vom 14.12.2026
 
 [Wessel-Vergleich](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
 [Quellstellen und Abhängigkeiten](../03_notes/WESSEL_TESTS_2026-12-14.md) ·

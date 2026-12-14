@@ -1,6 +1,6 @@
 # Was bleibt von den Treffern, wenn wir die Quantenzahlen vertauschen?
 
-Etappen 83–86 · 14.12.2026 · [Prüfplan](../00_admin/WESSEL_TESTPLAN.md) ·
+Etappen 83–87 · 14.12.2026 · [Prüfplan](../00_admin/WESSEL_TESTPLAN.md) ·
 [Quellen, Formeln und Programme](../03_notes/WESSEL_TESTS_2026-12-14.md) ·
 [Michael Wessels Projekt im Stand 887848b](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md#L118-L183)
 
@@ -298,6 +298,56 @@ historisch eingesetzt wurde.
 [Alle zwölf Änderungsfolgen](../05_analysis/wessel_propagation_results.json) ·
 [Quellbelege und Abhängigkeiten](../03_notes/WESSEL_TESTS_2026-12-14.md)
 
+## 87 · Warum sechs richtige Nachkommastellen nicht genügen
+
+Für den Λ-Zweig stimmen **beide Steigungen auf sechs Nachkommastellen**
+überein. Wir konnten alle zwölf publizierten Besetzungen dieses Zweigs
+mit der Zielsuche nachrechnen. Die übrigen vier Λ-Zeilen bleiben in
+der [Ergebnisdatei](../05_analysis/wessel_transfer_results.json)
+sichtbar. Sie gehören nicht zur ausgewählten Kurve.
+
+| Rechnung für f(N) = a·N/(N+1) + b·N | a | b |
+|---|---:|---:|
+| Portformel mit P=q=0, Q=1, κ=0 | 0 | 0,0070009521 |
+| Beide Koeffizienten an die zwölf Punkte angepasst | −0,0001359112 | 0,0070005769 |
+| Nur b angepasst, a wie in der Formel fest | 0 | 0,0069988577 |
+
+Die ersten beiden Werte von b runden auf 0,007001. Der größte
+Abstand der angepassten Kurve zu den Punkten beträgt 0,00136138
+wie im [Protokoll](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/baryon_iter_consistency.txt#L50).
+Beim Vorwärtsrechnen aus N ergibt die Portformel aber nur bei
+**Λ(1670), N=54** genau das ausgewählte Tupel. Schon eine kleine
+Verschiebung von f kann die letzte ganzzahlige Besetzung ändern.
+
+### Kann eine andere Kurve alle zwölf Tupel erzeugen?
+
+Wir nehmen den ganzen zulässigen Restbereich je Tupel anstelle
+seines geometrischen Mittels. Aus W(N) = W₀·(1+f(N)) erhalten wir
+für jede Ordnung N einen schmalen Bereich für a/(N+1)+b.
+Bei N=22 reicht er von 0,0070007579 bis 0,0070009321.
+Bei N=55 beginnt er erst bei 0,0070036186.
+
+Bei festem a=0 liegen höchstens fünf Bereiche übereinander.
+Für freies a und b prüfen wir die Teilmengen der zwölf Zeilen.
+Für jedes Paar muss die Untergrenze der einen Zeile nach Abzug
+von a/(N+1) unter der entsprechend verschobenen Obergrenze der
+anderen liegen. Jede solche Ungleichung begrenzt a von einer Seite.
+Überlappen diese Grenzen, existiert auch ein gemeinsames b.
+Die Endpunkte werden aus dem Port numerisch ermittelt. Die anschließende
+Elimination erfolgt mit rationalen Zahlen.
+
+**Auch mit zwei frei gewählten Parametern sind höchstens fünf der
+zwölf Tupel gemeinsam möglich.** Für N=22, 37, 54, 58 und 73 liefert
+der Rechner ein konkretes Beispiel und zerlegt W(N) noch einmal
+vorwärts. Wenn wir jedes Intervall auf beiden Seiten um 10⁻¹⁰
+verbreitern, bleibt die Obergrenze fünf. Zusätzliche Einschränkungen
+aus (9) können diese Zahl nur senken.
+
+Die Aussage gilt für die zwölf ausgewählten Tupel bei festem W₀,
+dem Restintervall des Ports und z=0. Andere Besetzungen mit ähnlicher
+Masse und Bandbreite sind eine eigene Frage. Der [Quellenvergleich](../03_notes/WESSEL_TESTS_2026-12-14.md)
+trennt die beiden Suchprogramme.
+
 ## Abgleich mit den elf Punkten in Wessels Überblick
 
 | Punkt | Was wir eigenständig prüfen konnten | Grenze |
@@ -306,7 +356,7 @@ historisch eingesetzt wurde.
 | 4 · Empfindlichkeit | Drei Einzelraster und drei Paarraster | Weitere Strukturvarianten und die vollständige historische Kalibrierung offen |
 | 5 · Korrekturen | Ladungsbeitrag in J0060, [Zeitvergleich](RESONANCE_CROSSCHECK_2026-12-14.md), N₃-Probe | Herkunft aller früheren Programmfehler offen |
 | 6 · Mesonen | 23 neutrale Zieltreffer samt Kurvenprüfung | Nur drei Gruppen mit mehr als zwei Punkten |
-| 7 · Baryonen | [145 Klassifikationen und Massensuche](RESONANCE_CROSSCHECK_2026-12-14.md), getrennte Δ-Probe | Die 18 Sektoren und die vollständige Λ-Kurvenherleitung sind nicht unabhängig bestätigt |
+| 7 · Baryonen | [145 Klassifikationen und Massensuche](RESONANCE_CROSSCHECK_2026-12-14.md), getrennte Δ-Probe | Λ-Steigung bestätigt, höchstens fünf der zwölf Tupel auf einer gemeinsamen Kurve. Die vollständige iterative Gruppierung der 18 Sektoren bleibt offen |
 | 8 · Anhang B | 24/24 Grundzahlen im Programmfenster, bei W₀ 20/21 im gemischten und 16/21 im rein absoluten Fenster | Die Schleife über sechs Nᵢ in fünf Sektoren ergibt 30 Prüfungen. 24 bestehen, vier liegen im weiteren Fenster, zwei außerhalb. Die Kurzangabe 26/29 ist damit nicht reproduziert. |
 | 9–10 · Teilchensuche | Beide Gruppen und Zufallssummen reproduziert, exakte Vertauschung und N-Kontrolle ergänzt | Retrospektiv, kein unabhängiger Prognosetest |
 | 11 · Dichte | 18 Ausgaben und alternative Suchräume getrennt geprüft | Erst nach Wiederaufnahme des vorgesehenen Tupels lässt sich dessen Eindeutigkeit prüfen |
