@@ -1,6 +1,6 @@
 # Verstaendnis vor externer Bewertung
 
-Forschungsstand vom 14.12.2026 nach Etappe 78.
+Forschungsstand vom 14.12.2026 nach Etappe 79.
 Ausdrueckliche Nutzerreihenfolge: erst die Theorie verstehen,
 danach neuere Arbeiten auf Widerlegung und moegliche neue Ansaetze pruefen.
 Das laufende Projekt beginnt bei Alpha/Massenformel; daraus darf kein bereits
@@ -30,6 +30,11 @@ Ergänzung zur Massenformel: Etappe 38 bestätigt die algebraische Kette;
 Unterschied zum H010-Elektronfall. 47/48 grenzen den Xi-Integerfehler und
 seine bedingten Folgen ein. Diese lokalen Erfolge schließen die offenen
 Herleitungs-, Auswahl- und Kalibrierungsfragen nicht.
+
+## Grundlagen nach Etappe 79
+
+Die [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) trennt die ursprüngliche Datenübernahme von
+den abgeleiteten Differenzen und kennzeichnet die Übereinstimmung von H005 und H013.
 
 ## Offene Quellenfragen nach Etappe 78
 

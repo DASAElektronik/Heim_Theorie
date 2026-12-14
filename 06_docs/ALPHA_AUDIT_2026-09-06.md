@@ -10,12 +10,12 @@ auch unter Rundungsintervallen widerspruechlich. Das problematische
 
 ## Umfang und Quellen
 
-- [1982 IGW-Wiedergabe](../01_sources/heim_primary/Massenformel_nach_B_Heim_1982.pdf),
+- [1982 IGW-Wiedergabe](https://burkhardheim.de/assets/Massenformel_nach_B_Heim_1982.pdf),
   PDF-Seiten 3-5: (V), Alpha-Block, (IX).
-- [1989 IGW-Wiedergabe](../01_sources/heim_primary/Erweiterte_Massenformel_Nach_Heim_1989.pdf),
+- [1989 IGW-Wiedergabe](https://burkhardheim.de/assets/Erweiterte_Massenformel_Nach_Heim_1989.pdf),
   PDF-Seite 3 / Druckseite 12: Fortsetzungsverweis; PDF-Seite 9 / Druckseite 18:
   (B58)-(B62).
-- [Elementarstrukturen der Materie 2](../01_sources/heim_primary/Burkhard%20Heim%20-%201996%20-%20Elementarstrukuren%20der%20Materie%202.pdf),
+- [Elementarstrukturen der Materie 2](https://heim-theory.com/wp-content/uploads/2025/10/RH2-Elementarstrukuren_Materie_2.pdf#page=308),
   PDF-Folios 307-309 / Druckseiten 301-303: Gleichung (105) und Zahlenpaar.
 
 Die IGW-Dokumente sind Wiedergaben von 2002/2003. Die Bezeichnungen 1982 und

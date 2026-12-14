@@ -4,7 +4,10 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 78 vom 14.12.2026
+## Stand nach Etappe 79 vom 14.12.2026
+
+Die [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) vergleicht die beiden frühen Massentabellen
+und überprüft die Übergänge zu den späteren Rechnungen.
 
 Der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) verwendet die
 [η-Eingaben](alpha_audit/eta_prime_inputs.json) und die Koeffizienten

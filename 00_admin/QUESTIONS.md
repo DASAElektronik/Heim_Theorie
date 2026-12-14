@@ -1,6 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 78
+## Aktuelle Anschlussfragen nach Etappe 79
+
+[Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md). Aus welcher Rechenfassung stammen die 16 in H005
+und H013 identischen Massen? Lässt sich die Datierung des englischen
+Anhangs unabhängig vom Titel des Vortrags belegen?
+
+## Rechenfragen nach Etappe 78
 
 [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md). Welche ungerundete Umrechnung
 wurde verwendet? Welche Zwischensummen stehen vor der Wahl von w und d

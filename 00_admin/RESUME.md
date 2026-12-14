@@ -1,6 +1,22 @@
 # Wiedereinstieg
 
-## Aktuell · Etappen 77–78 vom 14.12.2026
+## Aktuell · Etappe 79 vom 14.12.2026
+
+[Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) · [Berichte nach Themen](../06_docs/README.md) ·
+[Prüfbefehle](../scripts/README.md) · [Nächste Schritte](TODO.md)
+
+Die erste Vergleichstabelle verwendet jetzt durchgehend Heimwert minus
+Referenzwert. Die falschen Vorzeichen der alten Tabelle gehen in keinen
+der späteren Rechner als Eingabe ein. Die 16 Zahlen im englischen
+Anhang H005 sind mit den entsprechenden Werten in H013 identisch.
+Beide Fundstellen bei der Bewertung gemeinsam behandeln.
+
+Die letzte physikalische Fragestellung bleibt die Zonenauswahl der
+Etappen 77 und 78. Die Projektprüfung fügt dem Register der 94 fachlichen
+Befunde keine neue Aussage über die Gültigkeit der Theorie hinzu.
+Alle folgenden Abschnitte dokumentieren frühere Arbeitsstände.
+
+## Verlauf · Etappen 77–78 vom 14.12.2026
 
 [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) · [Prüfplan](RESONANCE_SCALE_PLAN.md) ·
 [Zahlen](../05_analysis/resonance_scale.json). 94 Befundgruppen, 552 Tests bestanden.
@@ -255,11 +271,10 @@ gespeicherte Kalibrierungsrechnung sind erfolgreich geprüft.
   dort auf S. 137 genannte 38-seitige Massenmanuskript. Den GINIT-Wert für
   gamma nicht aufgrund der Zahlenähnlichkeit als Buchwert übernehmen.
 
-## Abschluss des Audits am 30.11.2026
+## Zwischenstand am 30.11.2026
 
-Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) bündelt
-die Befunde der Etappen bis 55 und die offenen Fragen. Die
-Dezemberarbeiten ergänzen diesen Stand ab Etappe 56.
+Die Etappen 54 und 55 betreffen den Messvergleich und die W-/Z-Rechnung.
+Die Untersuchung läuft seit Dezember mit Etappe 56 weiter.
 
 ## Etappe 55 – W-/Z-Rechnung mit festen Resonanzordnungen
 

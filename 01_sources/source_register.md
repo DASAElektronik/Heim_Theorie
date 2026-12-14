@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Erneute Prüfung der Startdaten vom 14.12.2026
+
+[Etappe 79](../03_notes/GRUNDLAGEN_QUELLEN_2026-12-14.md) vergleicht H005,
+H013, H004 und H008 mit den Eingaben der ersten Residualtabelle. Die
+Fundstellen für die sieben Referenzwerte von M001 und M002 sind einzeln belegt.
+
 ## Rundungsbereiche der Resonanzen vom 14.12.2026
 
 Der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) prüft die Konstanten
@@ -405,8 +411,8 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | H001 | Archiv / Quelle | burkhardheim.de Dateien-Uebersicht mit Heim-Unterlagen, DESY/Northeim-Unterlagen, Massenformel-Dateien und PDFs | https://burkhardheim.de/assets/index.php | gefunden |
 | H002 | Primaer/nahe Quelle | `ZNA-1977-32a-0233 Heim Vorschlag einheitliche Beschreibung E-Teilchen.pdf` | https://burkhardheim.de/assets/ZNA-1977-32a-0233%20Heim%20Vorschlag%20einheitliche%20Beschreibung%20E-Teilchen.pdf | zu pruefen |
 | H003 | Primaer/nahe Quelle | `Elementarstrukturen der Materie 1` PDF im Archiv | https://burkhardheim.de/assets/Burkhard%20Heim%20-%201998%20-%20Elementarstrukuren%20der%20Materie%201.pdf | zu pruefen |
-| H004 | Primaer/nahe Quelle | `Elementarstrukturen der Materie 2` PDF im Archiv | https://burkhardheim.de/assets/Burkhard%20Heim%20-%201996%20-%20Elementarstrukuren%20der%20Materie%202.pdf | zu pruefen |
-| H005 | Vortrag / Uebersetzung | `Basic thoughts on a unified field theory of matter and gravity 1976` | https://burkhardheim.de/assets/Burkhard%20Heim%20-%20Basic%20thoughts%20on%20a%20unified%20field%20theory%20of%20matter%20and%20gravity%201976.pdf | gefunden |
+| H004 | Primaer/nahe Quelle | `Elementarstrukturen der Materie 2` PDF im Archiv | https://heim-theory.com/wp-content/uploads/2025/10/RH2-Elementarstrukuren_Materie_2.pdf | zu pruefen |
+| H005 | Vortrag / Uebersetzung | `Basic thoughts on a unified field theory of matter and gravity 1976` | https://heim-theory.com/wp-content/uploads/2025/11/Burkhard-Heim-Basic-thoughts-on-a-unified-field-theory-of-matter-and-gravity-1976.pdf | gefunden |
 | H006 | Tabelle / Arbeitsdatei | `Massenformel_nach_B_Heim_1982.pdf` | https://burkhardheim.de/assets/Massenformel_nach_B_Heim_1982.pdf | zu pruefen |
 | H007 | Tabelle / Arbeitsdatei | `Erweiterte_Massenformel_Nach_Heim_1989.pdf` | https://burkhardheim.de/assets/Erweiterte_Massenformel_Nach_Heim_1989.pdf | zu pruefen |
 | H008 | Spreadsheet | `Heim_1989_Massenformel_0.4.xlsm` | https://burkhardheim.de/assets/Heim_1989_Massenformel_0.4.xlsm | [Etappe 76](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md) prüft D68 und D117–D121 sowie den Git-Blob von S012 |

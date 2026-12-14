@@ -1,5 +1,15 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 79, Grundlagen und Projektstruktur
+
+[Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md). Die erste Residualtabelle wird aus belegten Eingaben
+neu berechnet. Sämtliche 16 H005-Massen stimmen mit H013 überein.
+Neue Gegenproben betreffen auch die frühen α-Zweige, die Reihenfolge
+der η-Indizes und die Weitergabe der Ladung. Die Novemberzusammenfassung
+entfällt. Die Einzelarbeiten bleiben erhalten. Im sauberen Export bestanden alle
+561 Tests, darunter neun neue. Die frühere ausführliche
+Startseite steht in der [Chronik](CHRONIK.md) und unter [Ansichten](../07_outputs/README.md).
+
 ## 14.12.2026 – Etappen 77–78, Energieskala und letzte Zonen
 
 [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) nach dem [Prüfplan](RESONANCE_SCALE_PLAN.md).
@@ -121,8 +131,7 @@ unterschiedliche Skalen. S009 ergänzt die Überlieferung der Tabelle.
 
 ## 14.12.2026 – Zusammenführung mit dem Novemberstand
 
-Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md)
-aus Commit d26226f enthält die Etappen 54 und 55. Die beiden Nachträge
+Der Novemberstand in Commit d26226f enthält die Etappen 54 und 55. Die beiden Nachträge
 vom 14. Dezember wurden ursprünglich lokal ebenfalls als 54 und 55
 geführt und bei der Zusammenführung als 56 und 57 eingeordnet.
 Die Testzahlen unten beziehen sich auf die damaligen lokalen Läufe.
@@ -149,7 +158,7 @@ e₀/e⁻ verträglich, e⁻ absolut um 13,56 eV zu hoch. Neutrale Gegenprobe
 mit exakter unterer Schranke. Keine originale F_S-Arbeitstabelle belegt.
 Sieben neue Tests, 396 insgesamt bestanden. 59 alte Befunde erhalten.
 
-## 30.11.2026 – Etappen 54 und 55, Abschluss des Audits
+## 30.11.2026 – Etappen 54 und 55, Messvergleich und W-/Z-Kandidaten
 
 [Messvergleich](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und
 [W-/Z-Rechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) aus d26226f.

@@ -1,14 +1,13 @@
 # TODO
 
-Der Audit wurde am 30. November 2026 abgeschlossen. Diese Liste hält
-frühere Aufgaben und offene Quellenfragen fest.
-[Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) ·
-[Wiedereinstieg](RESUME.md)
+Laufende Untersuchung · [Wiedereinstieg](RESUME.md) ·
+[Berichte nach Themen](../06_docs/README.md) · [Offene Fragen](QUESTIONS.md)
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md)
-aus den Etappen 77–78 mit 94 Befundgruppen und 552 bestandenen Tests.
+Nach der [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) bleibt der
+[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) der Ausgangspunkt
+für die letzte offene Rechenfrage. Die älteren Phasenlisten sind historisch.
 
 ### Offene nächste Aufgaben
 
@@ -20,6 +19,8 @@ aus den Etappen 77–78 mit 94 Befundgruppen und 552 bestandenen Tests.
 - [x] Intervalle für b und gemeinsamen Δ-Bereich in beiden Fassungen prüfen.
 - [x] Formeln für a, b und C in H008 prüfen und den Faktor zehn testen.
 - [x] Skalenvergleich und direkte Zonenauswahl für 22 Mesonen prüfen.
+- [x] Den ersten Vergleich, die 14 Formeleinträge und 49 Entscheidungen erneut prüfen.
+- [ ] Versionsweg der gemeinsamen H005/H013-Tabelle und Datierung des Anhangs klären.
 - [ ] Ungerundetes U und Rest vor d bei K⁰ mit N=161 im Originalprogramm suchen.
 - [ ] Historische Zwischenergebnisse zu o⁺⁺ und Ausdruck für N=302 suchen.
 - [ ] Programmbelege zu Resten über eins und historische Einzelausgabe für 15 / 8 suchen.

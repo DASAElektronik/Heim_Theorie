@@ -37,6 +37,14 @@ The adjacent `(B4)` alpha-constant definition is context/dependency for the alph
 
 `source_checked`
 
+## Relationship to the later reconstruction
+
+The transcription above records the IGW wording. In the [comparison with
+J0060](../../../03_notes/WESSEL_SOURCES_2026-12-14.md), the charge contribution
+is `4 q μ α₋`, outside the factor `α₊`. The [cross-check](../../../tests/test_foundations.py)
+keeps these interpretations distinct. The file label 1989 does not establish
+the date of the underlying computation.
+
 ## Audit Notes
 
 - Source-checked against `1989_erweiterte_massenformel/page-02.png` by two worker packets plus Critic review.

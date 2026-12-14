@@ -3,7 +3,12 @@
 Isolierter, reproduzierbarer Konsistenztest der 1982/1989-Alpha-Bloecke in den
 lokalen IGW-Wiedergaben. Python >= 3.10; nur Standardbibliothek erforderlich.
 
-## Etappe45: begrenzte Archivprüfung (aktueller Stand)
+Dieser Ordner enthält inzwischen auch Eingaben zu Massen, Resonanzen und
+Lebensdauern. [Aktuelle Übersicht](../README.md) ·
+[Prüfung der frühen Eingaben](../../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md).
+Die nachfolgenden Abschnitte sind datierte Zwischenstände.
+
+## Etappe45: begrenzte Archivprüfung
 
 [Bericht](../../06_docs/FS_ARCHIVE_2026-10-18.md): H016 gesichert und
 Schlussseiten geprüft; ursprüngliche Kalibrierung weiterhin offen.

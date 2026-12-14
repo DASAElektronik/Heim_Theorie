@@ -131,7 +131,7 @@ Dies ist eine unmittelbare, veröffentlichte Autorenquelle. Auf Druckseite 238 /
 
 **Burkhard Heim:** *Basic thoughts on a unified field theory of matter and gravity*, Vortrag bei MBB, Ottobrunn, 25.11.1976; vorliegende Web-/PDF-Fassung Version 1.2d_en (2009).
 
-- Editor-hosted PDF: <https://burkhardheim.de/assets/Burkhard%20Heim%20-%20Basic%20thoughts%20on%20a%20unified%20field%20theory%20of%20matter%20and%20gravity%201976.pdf>
+- [Archive copy of the PDF](https://heim-theory.com/wp-content/uploads/2025/11/Burkhard-Heim-Basic-thoughts-on-a-unified-field-theory-of-matter-and-gravity-1976.pdf) (link updated 2026-12-14, SHA-256 unchanged)
 - lokale Datei: `01_sources/heim_primary/Burkhard Heim - Basic thoughts on a unified field theory of matter and gravity 1976.pdf`
 
 Der Quellenstatus ist gemischt: Das Dokument gibt einen Heim-Vortrag wieder, bezeichnet sich aber als Transkript nach Tonbändern mit späteren „correction and remarks“ von Wilfried Kugel, Illustrationen/Index und Satz von Olaf Posdzech sowie englischer Übersetzung von Jim Graham und John Reed. Für Heims Aussageebene wurde daher nur der deutsch gesetzte Vortragstext herangezogen; die englische Übersetzung und die späteren Illustrationen sind editorische Schichten.

@@ -23,7 +23,7 @@ Registrierte Herkunftslinks:
 - H007: https://heim-theory.com/wp-content/uploads/2026/03/F_Erweiterte_Massenformel_nach_Heim-1989.pdf
 - H013: https://heim-theory.com/wp-content/uploads/2026/07/J0033-Heim_Ausgewaehlte-Ergebnisse-b.pdf
 - H014: https://heim-theory.com/wp-content/uploads/2026/07/J0032-Heim_Ausgewaehlte-Ergebnisse-a.pdf
-- H004: https://burkhardheim.de/assets/Burkhard%20Heim%20-%201996%20-%20Elementarstrukuren%20der%20Materie%202.pdf
+- H004: https://heim-theory.com/wp-content/uploads/2025/10/RH2-Elementarstrukuren_Materie_2.pdf
 - S005: https://heim-theory.com/wp-content/uploads/2026/03/D_Zur_Herleitung_Der_Heimschen_Massenformel.pdf
 
 H007 wurde zusaetzlich mit dem Webwerkzeug geoeffnet, ausschliesslich als

@@ -1,8 +1,33 @@
 # Skripte
 
-## Prüfstand nach Etappe 78 vom 14.12.2026
+## Prüfstand nach Etappe 79 vom 14.12.2026
 
-552 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+561 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+Projektwurzel. Mit Python 3.13 kann NumPy
+in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
+installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
+In einem Git-Arbeitsverzeichnis werden die von Git erfassten Pfade geprüft.
+Ein sauberer ZIP-Export funktioniert auch ohne Git.
+
+```powershell
+py -3.13 -B -X utf8 scripts/check_repository.py
+py -3.13 -B -X utf8 scripts/check_repository.py --impact audit_alpha
+py -3.13 -B -X utf8 scripts/check_repository.py --full
+```
+
+Die kurze Prüfung kontrolliert lokale Verweise, den Berichtsindex,
+CSV- und JSON-Strukturen, Formel- und Befundregister sowie alle 13
+[frühen Residuen](../05_analysis/initial_mass_residuals.csv).
+`--impact MODUL` listet Skripte mit direktem oder indirektem Importpfad
+auf. Die Abfrage erfasst keine über Dateien übertragenen Zahlen.
+`--full` führt zusätzlich alle `audit_*.py`, die Grafik zur Buchskala,
+beide HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
+Ergebnis auf die Konsole. Die Fallprüfung dazu steht in `test_book_wz.py`.
+Die privaten Quellkopien sind hierfür entbehrlich. Wo vorhanden, prüft
+`--verify-sources` zusätzlich die lokalen Dateien.
+
+### Einzelaufrufe und Neuerzeugung
+
 Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
 Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
@@ -10,6 +35,7 @@ Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
 ```powershell
 py -3.13 -B -m unittest discover -s tests
 py -3.13 -B scripts/validate_finding_register.py
+py -3.13 -B scripts/audit_initial_masses.py --check
 py -3.13 -B scripts/audit_neutrino_table.py --check
 py -3.13 -B scripts/audit_calibration_1982.py --check
 py -3.13 -B scripts/audit_book_mass_scale.py --check
@@ -48,10 +74,12 @@ Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 Die [zweite Ansicht](../07_outputs/Resonanzvergleich.html) liest beim
 Erzeugen Resonanzsuche, Anregung, Δ-Intervalle und Lebensdauern ein.
 
-### Rechner der Etappen 40–76
+### Rechner der Etappen 40–79
 
 | Skript | Prüfbereich |
 |---|---|
+| `check_repository.py` | Verzeichnisse, Querverweise und vollständiger Prüflauf |
+| `audit_initial_masses.py` | H005 und H013 sowie 13 Differenzen mit einheitlichem Vorzeichen |
 | `heim_extended.py` | Gemeinsame Formeln des Vergleichs mit S012 einschließlich der additiven Ladungsmasse |
 | `audit_resonance_search.py` | 181 Zustände, Suchgrenzen und feste Vorwärtsrechnung |
 | `audit_extended_lifetimes.py` | 18 positive Zeitreferenzen und die zwei Varianten in b₂ |

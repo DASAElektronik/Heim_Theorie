@@ -1,6 +1,18 @@
 # Rohdaten und Referenzdaten
 
-Fuer den ersten Test brauchen wir vor allem kuratierte Referenzwerte:
+[Erste Referenzwerte](reference_particle_masses_start.csv) ·
+[Quellwerte](initial_mass_sources.csv) ·
+[Fundstellen und Umrechnung](../03_notes/GRUNDLAGEN_QUELLEN_2026-12-14.md) ·
+[Neu berechnete Differenzen](../05_analysis/initial_mass_residuals.csv)
+
+Für die erste Auswahl sind sieben Referenzwerte festgehalten. Die
+Quellwerte enthalten zusätzlich zwölf Zeilen aus dem englischen Anhang
+für den Vergleich mit H013. Für diese zwölf werden keine neuen
+Messwerte eingesetzt. Die Referenzen sind auf die damaligen Ausgaben
+von CODATA und PDG festgelegt.
+
+## Ursprünglicher Datenplan
+
 
 - Teilchenmassen, Lebensdauern, Breiten und Unsicherheiten aus PDG.
 - Naturkonstanten aus NIST/CODATA.

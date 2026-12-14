@@ -2,6 +2,15 @@
 
 Ziel: Alle Formeln aus Heim-Quellen und Rekonstruktionen so katalogisieren, dass Herleitung, Provenienz, Status und spaetere Implementierung getrennt bleiben.
 
+## Geltungsbereich
+
+Die 14 Katalogeinträge und 49 Normalisierungsentscheidungen gehören zur
+frühen Quellenprüfung. Spätere Rechnungen sind in der
+[Rekonstruktionsübersicht](../README.md) belegt. Bei der Übernahme
+einer Formel ist ihre Fassung entscheidend, etwa für den
+[Ladungsterm B3](formulas/HT-F-1989-MASS.md) oder die
+[Reihenfolge der η-Indizes](../../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md).
+
 ## Warum das sinnvoll ist
 
 Die Massenformel ist kein einzelner Ausdruck, sondern ein Netzwerk aus:
