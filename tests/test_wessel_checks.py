@@ -285,3 +285,43 @@ class LambdaChecks(unittest.TestCase):
         self.assertEqual(transfer.curve_cover(boxes)["count"], 3)
         diagonal = [(i, 1/(i+1)-.0001, 1/(i+1)+.0001) for i in range(1, 7)]
         self.assertEqual(transfer.curve_cover(diagonal)["count"], 6)
+
+    def test_alternative_counts(self):
+        result = stored("transfer")["lambda_alternatives"]
+        self.assertEqual(result["first_excluded_u"], 33)
+        for group, n, maximum, legal in (("twelve", 361, 8, 116), ("sixteen", 441, 9, 132)):
+            sample = result["summary"][group]
+            self.assertEqual(sample["open"]["candidates"], n)
+            self.assertEqual(sample["open"]["maximum"], maximum)
+            self.assertEqual(sample["restricted"]["candidates"], legal)
+            self.assertEqual(sample["restricted"]["maximum"], 4)
+            self.assertEqual(sample["restricted"]["formula_orders"], [54, 94])
+
+    def test_alternative_candidates_and_limit(self):
+        result = stored("transfer")["lambda_alternatives"]
+        rows = {r.name: r for r in transfer.exc.base.inputs() if r.k == 2 and r.P == 0}
+        c = eq.coefficients(2, 0)
+        shift = eq.shift(2, 0, 1, 0)
+        self.assertGreater(eq.energy(c, result["first_excluded_u"], 0, 0, 0)+shift,
+                           max(r.mass for r in rows.values())+2)
+        for r in result["rows"]:
+            target = rows[r["name"]]
+            for s in r["candidates"]:
+                z = s["z"]
+                self.assertLess(abs(eq.energy(c, *z)+shift-target.mass), 2)
+                self.assertLessEqual(abs(c.n3*z[2]/2-z[3]-target.kb), .5)
+                self.assertLess(s["left"], s["right"])
+
+    def test_alternative_envelope_independent_sweep(self):
+        result = stored("transfer")["lambda_alternatives"]
+        for key in ("open", "restricted"):
+            # Sweep one endpoint at a time, closing intervals before opening
+            # others. Count distinct orders, never the number of tuples.
+            events = sorted((s[field], direction, r["N"]) for r in result["rows"]
+                            for s in r["candidates"] if key == "open" or not s["failed"]
+                            for field, direction in (("left", 1), ("right", -1)))
+            active, highest = {}, 0
+            for _, direction, n in events:
+                active[n] = active.get(n, 0)+direction
+                highest = max(highest, sum(x > 0 for x in active.values()))
+            self.assertEqual(highest, result["summary"]["sixteen"][key]["maximum"])

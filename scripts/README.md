@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 87 vom 14.12.2026
+## Prüfstand nach Etappe 88 vom 14.12.2026
 
-652 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+655 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.

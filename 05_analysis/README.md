@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 87 vom 14.12.2026
+## Stand nach Etappe 88 vom 14.12.2026
 
 Zum [Wessel-Vergleich](../06_docs/WESSEL_TESTS_2026-12-14.md) gehören
 [Grundmassen und Dichte](wessel_ground_results.json),

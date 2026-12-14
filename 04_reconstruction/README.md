@@ -4,7 +4,7 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 87 vom 14.12.2026
+## Stand nach Etappe 88 vom 14.12.2026
 
 Die [neuen Referenzzahlen](alpha_audit/wessel_tests.json) ergänzen
 [Wessels Teilchen und Resonanzen](alpha_audit/wessel_inputs.json).

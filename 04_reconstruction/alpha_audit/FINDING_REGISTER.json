@@ -2769,6 +2769,30 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
       "next_check": "Alle Tupel innerhalb des ursprünglichen Vergleichsfensters ohne Auswahl nach der Zielnähe prüfen."
+    },
+    {
+      "finding_id": "FIND-112",
+      "kind": "own_diagnostic",
+      "claim": "Bei allen alternativen Λ-Besetzungen im Fenster treffen mit einem gemeinsamen b höchstens acht der zwölf markierten Zeilen, mit (9a–d) höchstens vier. Der Formelwert trifft N=54 und 94. Für alle 16 ergeben sich neun, vier und zwei.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 887848b, baryon_iter_consistency.txt 75–90, g_tables.py Tabelle V. H013 PDF 16–25. Prüfplan b309e28.",
+      "assumptions": "Portprofil mit festem a=0, P=q=κ=z=0 und Q=1. Massenabstand unter 2 MeV, Differenz der Bandbreite höchstens 0,5.",
+      "scope": "Zustandswahl bei allen positiven Restintervallen. Jede Ordnung zählt höchstens einmal.",
+      "not_established": "Geltungsbereich der Schranken und Zuordnung der Zustände außerhalb des Portprofils bleiben offen.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_transfer.py",
+        "05_analysis/wessel_transfer_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
+      "next_check": "Rechenunterlagen für Λ(1405) und Λ(1690) auf Zonengrenzen, W(N) und K_B prüfen."
     }
   ]
 }

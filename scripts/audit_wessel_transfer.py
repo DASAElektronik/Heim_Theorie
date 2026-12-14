@@ -299,9 +299,81 @@ def lambda_curve():
                 rows=rows)
 
 
+def lambda_alternatives():
+    """Exhaust all nonnegative shifted occupations at fixed Q=1, kappa=q=P=0."""
+    rows = [r for r in exc.base.inputs() if r.k == 2 and r.P == 0]
+    group = read("wessel_tests")["lambda_Q1_nmps"]
+    W = eq.weight(2, 0, 1, 0, 0)
+    _, slope = eq.excitation(2, 0, 0, 0)
+    offset = eq.shift(2, 0, 1, 0)
+    c = eq.coefficients(2, 0)
+    m0 = ground.Ground(next(r for r in read("wessel_inputs")["ground"] if r[0] == "LAMBDA")).mass
+    limit = 1
+    while eq.energy(c, limit, 0, 0, 0)+offset <= max(r.mass for r in rows)+2:
+        limit += 1
+    u, v, w, mass0, bandwidth = exc.base.grid(2, 0, u_limit=limit)
+    # Strictly open lower endpoints imply that probing between edges suffices.
+    result = []
+    for r in rows:
+        center = bandwidth-r.kb
+        candidates = []
+        # Include both d at a possible tie. The two sets are disjoint.
+        for d in (np.floor(center), np.floor(center)+1):
+            delta = mass0+4*eq.UNIT*d+offset-r.mass
+            good = (abs(delta) < 2) & (d >= 0) & (abs(center-d) <= .5)
+            for i in np.flatnonzero(good):
+                z = tuple(int(a[i]) for a in (u, v, w, d))
+                origin, low, high, room = exc.selection.interval(2, 0, z)
+                if low >= min(high, room):
+                    continue
+                failed = exc.base.zone_checks(2, 0, z)["failed"]
+                if 2*eq.UNIT*c.n1*z[0]**3 > m0:
+                    failed.append("9a")
+                left, right = [((origin+s)/W-1)/r.N for s in (low, min(high, room))]
+                candidates.append(dict(z=z, left=left, right=right, failed=failed))
+        result.append(dict(name=r.name, N=r.N, selected=r.name in group, candidates=candidates))
+
+    def envelope(subset, strict):
+        pools = {r["N"]: [s for s in r["candidates"] if not strict or not s["failed"]]
+                 for r in subset}
+        edges = sorted({s[k] for states in pools.values() for s in states for k in ("left", "right")})
+
+        def hits(b):
+            orders = []
+            for n, states in pools.items():
+                z, _ = eq.decompose(2, 0, W*(1+b*n))
+                if any(cand["z"] == z for cand in states):
+                    orders.append(n)
+            return orders
+
+        best = []
+        witness = None
+        for x, y in zip(edges, edges[1:]):
+            b = (x+y)/2
+            orders = [n for n, states in pools.items()
+                      if any(s["left"] < b < s["right"] for s in states)]
+            if len(orders) > len(best):
+                best, witness = orders, b
+        if best and hits(witness) != best:
+            raise ArithmeticError("Forward verification of the extremum failed")
+        return dict(n=len(subset), available=sum(bool(p) for p in pools.values()),
+                    candidates=sum(map(len, pools.values())), formula_orders=hits(slope),
+                    maximum=len(best), witness_b=round(witness, 15) if best else None, example_orders=best)
+
+    outputs = {}
+    for key, subset in (("twelve", [r for r in result if r["selected"]]), ("sixteen", result)):
+        outputs[key] = dict(open=envelope(subset, False), restricted=envelope(subset, True))
+    for r in result:
+        for cand in r["candidates"]:
+            for key in ("left", "right"):
+                cand[key] = round(cand[key], 15)
+    return dict(first_excluded_u=limit, summary=outputs, rows=result)
+
+
 def calculate():
     states = [ground.Ground(r) for r in read("wessel_inputs")["ground"]]
-    return dict(lambda_curve=lambda_curve(), mesons=mesons(), neutral={e: neutral(e) for e in ("H013", "H014")},
+    return dict(lambda_curve=lambda_curve(), lambda_alternatives=lambda_alternatives(),
+                mesons=mesons(), neutral={e: neutral(e) for e in ("H013", "H014")},
                 scales={p: compare_scales(states, p == "H013") for p in ("S012", "H013")},
                 order25=dict(port=forward(states, frozenset()), reading=forward(states, exc.ALL)))
 

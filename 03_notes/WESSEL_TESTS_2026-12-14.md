@@ -116,3 +116,35 @@ unterscheidet Einzelwirkung und erneute Auswahl. Die Aussage zur
 Massenänderung setzt feste Besetzungen und die 2006er Einheit voraus.
 Eine Erklärung des abweichenden Koeffizienten folgt aus der Gegenprobe
 allein nicht.
+
+## Λ · Rundung und Inversion
+
+Nachtrag zur Kontrolle der siebten Aussage in der
+[Projektübersicht](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md#L148-L156).
+Die zwölf `lambda_Q1_nmps` sind die vier ganzzahligen Einträge
+der Zeilen mit Q=1 aus [baryon_iter_consistency.txt](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/baryon_iter_consistency.txt#L73-L90).
+P, N, Bandbreite und Masse kommen aus dem bisherigen Datensatz.
+Der iterative Lauf gibt vier weiteren Λ-Zeilen Q=5.
+Die [separate Klassifikation](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/baryon_z0_classification.txt#L50-L65)
+vergibt dort Q=1 und z≠0. Nur die Mitgliedschaft der zwölf
+verglichenen Zeilen und ihre Besetzungen werden gleichgesetzt.
+
+[Die Rückrechnung](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/resonance_consistency_baryons.py#L62-L85)
+verwendet die geometrische Mitte des Restintervalls und passt zwei
+Koeffizienten mit kleinsten Quadraten an.
+[anregung_ab_initio.py](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/anregung_ab_initio.py#L227-L233)
+übernimmt b bereits auf vier Stellen gerundet. Für den Vergleich auf
+sechs Stellen bestimmen wir deshalb beide Zahlen aus den Formeln neu.
+Als Kontrolle dient der [protokollierte maximale Rest](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/python/baryon_iter_consistency.txt#L50).
+Die [Intervallprobe](../scripts/audit_wessel_transfer.py) nutzt (11),
+(14) und (16) bei festem W₀ des Ports, Q=1, κ=0 und z=0. Schranken
+zu den Eingaben stehen in den [Anmerkungen zu (9) und (16)](RESONANCE_SELECTION_SOURCES_2026-12-14.md).
+
+Für die Alternativprobe gelten die [vorher festgehaltenen Grenzen](../00_admin/WESSEL_TESTPLAN.md).
+Bei (9a) stammt M₀ aus der zugehörigen Λ-Grundrechnung des
+2006er Profils, die weiteren Grenzen werden einzeln an den
+verschobenen Besetzungen geprüft. Die 441 Kandidaten verwenden
+die Intervallgrenzen aus (16) vor der Ausgabe auf 15 Nachkommastellen.
+Auch die vier zusätzlichen Zeilen werden hier mit Q=1 untersucht.
+Das entspricht der z-Klassifikation, beim iterativen Lauf hatten
+sie Q=5.

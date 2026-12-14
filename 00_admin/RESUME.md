@@ -1,6 +1,16 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 87 vom 14.12.2026
+## Aktuell · Etappe 88 vom 14.12.2026
+
+[Λ bei alternativen Besetzungen](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Intervalle und Beispiele](../05_analysis/wessel_transfer_results.json)
+
+FIND-112. Die 16 Λ-Zeilen lassen bei festem a=0 und (9) höchstens
+vier gemeinsame Treffer zu. Die Formel trifft zwei. Für Λ(1405) und
+Λ(1690) gezielt nach der Anwendung von (9b,c) und nach den tatsächlichen
+Werten von W(N) und K_B suchen. Frühe und späte Fassungen getrennt halten.
+
+## Verlauf · Etappe 87 vom 14.12.2026
 
 [Λ-Kurve und Inversion](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
 [Rechenwerte](../05_analysis/wessel_transfer_results.json)

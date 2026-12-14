@@ -6,7 +6,7 @@ Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, 
 
 ## Rechner und Suchtests S012 vom 14.12.2026
 
-[Quellen der Etappen 83–87](../03_notes/WESSEL_TESTS_2026-12-14.md)
+[Quellen der Etappen 83–88](../03_notes/WESSEL_TESTS_2026-12-14.md)
 zu S012 im Stand `887848b`. Die Belege unterscheiden Prüfpläne,
 implementierte Grenzen, numerische Referenzen und spätere
 Aussagen. Der Abgleich mit H013, H014, H021 und S006 hält die

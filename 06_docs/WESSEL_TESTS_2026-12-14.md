@@ -1,6 +1,6 @@
 # Was bleibt von den Treffern, wenn wir die Quantenzahlen vertauschen?
 
-Etappen 83–87 · 14.12.2026 · [Prüfplan](../00_admin/WESSEL_TESTPLAN.md) ·
+Etappen 83–88 · 14.12.2026 · [Prüfplan](../00_admin/WESSEL_TESTPLAN.md) ·
 [Quellen, Formeln und Programme](../03_notes/WESSEL_TESTS_2026-12-14.md) ·
 [Michael Wessels Projekt im Stand 887848b](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md#L118-L183)
 
@@ -347,6 +347,52 @@ Die Aussage gilt für die zwölf ausgewählten Tupel bei festem W₀,
 dem Restintervall des Ports und z=0. Andere Besetzungen mit ähnlicher
 Masse und Bandbreite sind eine eigene Frage. Der [Quellenvergleich](../03_notes/WESSEL_TESTS_2026-12-14.md)
 trennt die beiden Suchprogramme.
+
+## 88 · Retten andere Besetzungen den Λ-Zweig?
+
+Wir lassen die zuvor ausgewählten Tupel ganz fallen. Jede ganzzahlige
+Besetzung mit weniger als 2 MeV Massenabstand und höchstens 0,5
+Abstand in K_B ist als Alternative zugelassen, sofern ein Rest nach
+(16) existiert. Diese Fenster und der feste Wert a=0 stehen im
+[Nachtrag zum Prüfplan](../00_admin/WESSEL_TESTPLAN.md) in `b309e28`.
+Gerechnet wird mit dem Portprofil bei Q=1 und κ=q=P=z=0.
+
+| Auswahl | Tupel im Fenster | Zeilen mit mindestens einem Tupel | Formelwert von b | Bestmögliches gemeinsames b |
+|---|---:|---:|---:|---:|
+| Zwölf markierte Λ-Zeilen | 361 | 12 | 2 | 8 |
+| Dieselben mit (9a–d) | 116 | 7 | 2 | **4** |
+| Alle 16 Λ-Zeilen | 441 | 16 | 2 | 9 |
+| Alle 16 mit (9a–d) | 132 | 10 | 2 | **4** |
+
+Bei u=33 übersteigt schon der erste Massenterm mit dem konstanten
+Zusatz sämtliche Zielmassen samt Toleranz. Die Restkapazitäten der
+ersten und zweiten Zone begrenzen v und w. Aus |N₃w/2−d−K_B| ≤ 0,5
+folgen je Tripel höchstens zwei Kandidaten für d. Eine frei gewählte
+Obergrenze für die letzte Zone ist damit entbehrlich.
+
+Für jedes Tupel folgt aus dem Restintervall ein Bereich für b.
+Wir prüfen zwischen allen aufeinanderfolgenden Intervallgrenzen,
+wie viele **verschiedene Zeilen** gleichzeitig erreichbar sind.
+Wegen der offenen Untergrenzen kann an einer Grenze selbst kein
+höheres Maximum entstehen. Eine zweite Zählung mit sortierten
+Eintritts- und Austrittswerten bestätigt das Ergebnis. Die
+angegebenen Beispiele werden durch Zerlegung von W(N) geprüft.
+
+Mit b aus dem Port treffen N=54 und 94. Bei N=94 trifft ein
+anderes Tupel als das zuvor ausgewählte. Mit den zusätzlichen
+Schranken und b≈0,007000925443343 treffen N=37, 54, 71 und 94.
+Diese Steigung ist **nachträglich gewählt**. Bei N=22, 55, 58, 70
+und 73 bleibt in den zwölf markierten Zeilen unter (9) gar kein
+Tupel im Fenster. Bei Λ(1405) verletzen alle drei
+Möglichkeiten (9b) und (9c). Bei Λ(1690) verletzen beide Möglichkeiten
+(9c). Selbst ein Weglassen von (9d) würde diesen beiden Zeilen
+also nicht helfen. Die strenge Anwendung von (9) auf alle Anregungen bleibt eine
+eigene Annahme. Der Vergleich ohne diese Annahme steht daneben.
+
+[Alle 441 Kandidaten, Intervalle und Beispiele](../05_analysis/wessel_transfer_results.json)
+stehen unter `lambda_alternatives`. Die letzte Spalte variiert nur b.
+Die Zahl fünf aus Etappe 87 galt für andere Bedingungen, nämlich
+feste Tupel bei zwei freien Parametern.
 
 ## Abgleich mit den elf Punkten in Wessels Überblick
 
