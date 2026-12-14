@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 72 vom 14.12.2026
+## Stand nach Etappe 75 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,9 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [eta_product_results.json](eta_product_results.json) | Δ-Bereich für a und b, Nachkommastellen beider Fassungen und Gegenprobe mit Σ |
+| [slope_intervals.json](slope_intervals.json) | Intervalle für alle 181 Zeilen und Vergleich mit der Grenzordnung |
+| [order_limit_results.json](order_limit_results.json) | 21 Grenzen aus (15a) bei reellen und ganzzahligen Besetzungen |
 | [excitation_reading.json](excitation_reading.json) | Festes N mit getrennten Lesarten von (14) und Rückrechnung der letzten Zone |
 | [resonance_selection.json](resonance_selection.json) | Alle 181 Portzustände, 61 veränderte Ladungen und frühere Zulässigkeitsprüfung |
 | [lifetime_sources.json](lifetime_sources.json) | Zeitspalten und Bezugsdaten aus H013, S006 und S012 |

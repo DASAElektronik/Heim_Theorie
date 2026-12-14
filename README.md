@@ -66,6 +66,11 @@ wie sich die Suche und die Rechnung bei festem N unterscheiden.
 [Quellenvergleich und Korrektur von (14a)](06_docs/RESONANCE_SELECTION_2026-12-14.md) ·
 [Ursprünglicher Vergleich](06_docs/RESONANCE_CROSSCHECK_2026-12-14.md)
 
+[Eine Steigung für zwölf Δ-Zustände](07_outputs/Resonanzvergleich.html#delta)
+Mit dem Schieberegler lässt sich der gemeinsame Bereich der zwölf Zeilen
+prüfen. Ein Schalter zeigt, wie sich die Nachkommastellen in zwei
+Tabellenfassungen unterscheiden. [Rechnung und Grenzen](06_docs/DELTA_INTERVALL_2026-12-14.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -104,8 +109,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 72 vom 14.12.2026** sind 85 Befundgruppen dokumentiert.
-Alle 522 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 75 vom 14.12.2026** sind 89 Befundgruppen dokumentiert.
+Alle 538 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -149,7 +154,16 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 72
+## Forschungsabschlüsse bis Etappe 75
+
+14.12.2026, Etappen 73–75.
+[Welche Rechnung passt zu den zwölf Δ-Zeilen?](06_docs/DELTA_INTERVALL_2026-12-14.md)
+Die Rechnung führt zu einer überprüfbaren Abweichung zwischen den
+Typoskripten und der Ausgabe von 2003. Bei N=134 und 137 stehen
+die Nachkommastellen in vertauschter Reihenfolge. Die Hypothese
+zum η-Produkt benötigt eine aus den Daten zurückgerechnete Steigung.
+Nur fünf Besetzungen erfüllen alle Zonengrenzen. Die Grenzordnung
+in Anhang B liegt außerhalb des gemeinsamen Bereichs.
 
 14.12.2026, Etappen 69–72.
 [Wie Gleichung (14a) die Resonanzmassen verändert](06_docs/RESONANCE_SELECTION_2026-12-14.md).

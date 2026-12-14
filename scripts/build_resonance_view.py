@@ -21,6 +21,9 @@ def render():
                              ("control", "omega", "together", "printed_scale")}
         del entry["last_zone"]
     data["forward"] = forward
+    product = json.loads((ROOT / "05_analysis/eta_product_results.json").read_text(encoding="utf-8"))
+    data["delta"] = {**product["delta"], **product["summary"]["DELTA_++"],
+                     "manuscripts": product["manuscripts"]["delta"]["rows"]}
     block = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     return template.replace("<!--LOGO-->", logo).replace("/*DATA*/null", block.replace("<", r"\u003c"))
 

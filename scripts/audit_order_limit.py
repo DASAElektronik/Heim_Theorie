@@ -89,6 +89,8 @@ def calculate():
             summary[case][tag] = {
                 "floor": sum(r[case][tag]["floor"] == r["target"] for r in rows),
                 "nearest": sum(r[case][tag]["nearest"] == r["target"] for r in rows),
+                "within_percent": sum(abs(r[case][tag]["difference"]) <= .01*r["target"]
+                                      for r in rows if r[case][tag]["solution"] is not None),
                 "within_one": sum(abs(r[case][tag]["difference"]) < 1 for r in rows
                                   if r[case][tag]["solution"] is not None)}
     return dict(summary=summary, rows=rows)

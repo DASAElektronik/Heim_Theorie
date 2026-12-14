@@ -2060,6 +2060,145 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_excitation_reading.py --check",
       "next_check": "Die gedruckte Grenzordnung mit (15a) gegen die Steigungen prüfen."
+    },
+    {
+      "finding_id": "FIND-086",
+      "kind": "conditional_conflict",
+      "claim": "Mit reellen Zonengrenzen und abschließendem Abrunden trifft (15a) aus 21 Grundzuständen genau Ω⁻ und Ξ⁰. Für o⁺⁺ folgt 3311,8106 bei gedruckten 35510.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 17–18, 20–23, 50–51, 57–60. H014 PDF 50. S012 als Gegenprobe.",
+      "assumptions": "z=0, α und W₀ aus Anhang B, (14) in der Lesart von Etappe 72, beide K⁰ mit identischer Grenze einmal gezählt.",
+      "scope": "Keine Resonanzmasse als Eingabe. Bei Abrundung nach jeder Zone keine genaue Übereinstimmung. 16 von 21 reellen Werten innerhalb eines nachträglich betrachteten Prozents.",
+      "not_established": "Historische Zwischenwerte und Rundungsentscheidungen bleiben offen.",
+      "evidence_paths": [
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/heim_extended.py",
+        "scripts/audit_excitation_reading.py",
+        "scripts/audit_order_limit.py",
+        "tests/test_order_limits.py",
+        "00_admin/ORDER_LIMIT_PLAN.md",
+        "05_analysis/order_limit_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_order_limit.py --check",
+      "next_check": "Für die Grenzordnung und die Tabellenzeilen das jeweils benötigte b vergleichen."
+    },
+    {
+      "finding_id": "FIND-087",
+      "kind": "own_diagnostic",
+      "claim": "Bei festem a haben 150 von 181 Zeilen mindestens ein b-Intervall. 22 schneiden das Intervall ihrer Grenzordnung. Keine Familie erfüllt alle ihre Zeilen und die Grenze zugleich.",
+      "source_ids": [
+        "H013",
+        "S006",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 17–25, 50–60. S006 IV und V. S012 g_tables.py, Vergleichsstände aus Etappe 69.",
+      "assumptions": "Gedruckte W₀ und Nᵢ, alle zehn P=0-Mesonen als η, z=0. Fenster ±0,1 MeV und ±0,5 bei K_B. Nichtnegative Besetzungen mit Rest nach (16).",
+      "scope": "Ohne zusätzliche Zonengrenzen für die Resonanzen. Bei Σ auch ±0,5 MeV geprüft. Die reelle Lösung aus (15a) wird am Ende abgerundet.",
+      "not_established": "Keine Vorhersage aus unabhängigen Daten und keine Optimierung der Konstanten.",
+      "evidence_paths": [
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/heim_extended.py",
+        "scripts/audit_excitation_reading.py",
+        "scripts/audit_order_limit.py",
+        "tests/test_order_limits.py",
+        "00_admin/ORDER_LIMIT_PLAN.md",
+        "05_analysis/order_limit_results.json",
+        "00_admin/SLOPE_INTERVAL_PLAN.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/audit_resonance_selection.py",
+        "scripts/audit_slope_intervals.py",
+        "05_analysis/slope_intervals.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_slope_intervals.py --check",
+      "next_check": "Bei Δ prüfen, ob eine gleichzeitige Veränderung von a und b alle zwölf Zeilen erklärt."
+    },
+    {
+      "finding_id": "FIND-088",
+      "kind": "own_diagnostic",
+      "claim": "Für zwölf Δ-Zeilen ergibt jeweils eine Kombination aller Besetzungen einen gemeinsamen Bereich in a und b. Die Produkthypothese liefert darin ein a. Die Grenzordnung schließt den Bereich aus.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S006",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 20–23, 40, 55, 57–60. H014 PDF 14–16, 30, 46. S006 PDF 7. S012 g_tables.py.",
+      "assumptions": "Nachträglich η₁₁η₁₂ in (14a) eingesetzt. Steigung aus denselben Daten rückgerechnet. q=2, k=2, P=Q=3. Beide Fassungen separat.",
+      "scope": "84 bzw. 168 Kombinationen. Bei b rund 0,001653218759 zwölf Fenstertreffer, fünf mit (9a–d), L=35516,071743. Keine gemeinsame Steigung je Σ-Gruppe.",
+      "not_established": "In (14a) steht nur η₁₁. Die Formel für b reproduziert den rückgerechneten Wert nicht. Keine unabhängige physikalische Vorhersage.",
+      "evidence_paths": [
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/heim_extended.py",
+        "scripts/audit_excitation_reading.py",
+        "scripts/audit_order_limit.py",
+        "tests/test_order_limits.py",
+        "00_admin/ORDER_LIMIT_PLAN.md",
+        "05_analysis/order_limit_results.json",
+        "00_admin/SLOPE_INTERVAL_PLAN.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/audit_resonance_selection.py",
+        "scripts/audit_slope_intervals.py",
+        "05_analysis/slope_intervals.json",
+        "00_admin/ETA_PRODUCT_PLAN.md",
+        "scripts/audit_eta_product.py",
+        "05_analysis/eta_product_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_product.py --check",
+      "next_check": "Historische Ausgabe für a, b, W₀ und die vier Zonen bei o⁺⁺ prüfen."
+    },
+    {
+      "finding_id": "FIND-089",
+      "kind": "version_difference",
+      "claim": "Die theoretischen Δ-Massen bei N=134 und 137 stehen in H013 und H014 mit vertauschten Nachkommablöcken gegenüber S006 und S012.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S006",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 55, Druck 52. H014 PDF 46, Druck 40c. S006 PDF 7. S012 g_tables.py 287–288.",
+      "assumptions": "Vergleich nach N, K_B und Zeilenbezeichnung. Ursprüngliche Eingaben erhalten. Zweite Intervallsuche mit 1949,3571 und 1965,2695 MeV.",
+      "scope": "Am selben Punkt aus FIND-088 fallen die Beträge der beiden Abweichungen von 85 und 90 auf je unter 3 keV. Der gemeinsame Bereich bleibt gleich.",
+      "not_established": "Die unterschiedliche Reihenfolge ist direkt belegt. Entstehungszeit und Ursache des Tauschs bleiben offen.",
+      "evidence_paths": [
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/heim_extended.py",
+        "scripts/audit_excitation_reading.py",
+        "scripts/audit_order_limit.py",
+        "tests/test_order_limits.py",
+        "00_admin/ORDER_LIMIT_PLAN.md",
+        "05_analysis/order_limit_results.json",
+        "00_admin/SLOPE_INTERVAL_PLAN.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/audit_resonance_selection.py",
+        "scripts/audit_slope_intervals.py",
+        "05_analysis/slope_intervals.json",
+        "00_admin/ETA_PRODUCT_PLAN.md",
+        "scripts/audit_eta_product.py",
+        "05_analysis/eta_product_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_product.py --check",
+      "next_check": "Maschinenausgabe mit den ursprünglichen N=134, 137 und 302 vergleichen."
     }
   ]
 }

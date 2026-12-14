@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell sind die [Rechnungen zu (14)](../06_docs/RESONANCE_SELECTION_2026-12-14.md)
-aus den Etappen 69–72 mit 85 Befundgruppen und 522 bestandenen Tests.
+Aktuell sind die [Rechnungen zur Δ-Reihe](../06_docs/DELTA_INTERVALL_2026-12-14.md)
+aus den Etappen 73–75 mit 89 Befundgruppen und 538 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -16,7 +16,9 @@ aus den Etappen 69–72 mit 85 Befundgruppen und 522 bestandenen Tests.
 - [x] Restintervalle und (9b–d) vor der Auswahl je Q, (9a) im Familienprofil prüfen.
 - [x] Ladungsspalten am Original prüfen. Ξ hat nur ± in der Überschrift.
 - [x] Zeitbezüge, Exponenten und Formeln (14a–14b₁) vergleichen.
-- [ ] Grenzordnungen aus H013 PDF 60 unabhängig von Resonanzmassen testen.
+- [x] Grenzordnungen aus H013 PDF 60 unabhängig von Resonanzmassen testen.
+- [x] Intervalle für b und gemeinsamen Δ-Bereich in beiden Fassungen prüfen.
+- [ ] Historische Zwischenergebnisse zu o⁺⁺ und Ausdruck für N=302 suchen.
 - [ ] Programmbelege zu Resten über eins und historische Einzelausgabe für 15 / 8 suchen.
 
 - [x] η(6) und η(373) mit festem N aus (108–110) prüfen.

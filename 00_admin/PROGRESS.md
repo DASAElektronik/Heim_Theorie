@@ -1,5 +1,16 @@
 # Fortschritt
 
+## 14.12.2026 – Etappen 73–75, Grenzordnung und Δ-Reihe
+
+[Auswertung](../06_docs/DELTA_INTERVALL_2026-12-14.md) ·
+[Grafik](../07_outputs/Resonanzvergleich.html#delta).
+Pläne 41e8f8d, a28e93f und 920fa0c. Alle 21 Grenzordnungen und
+181 Intervallmengen geprüft. Bei Δ ergeben 84 bzw. 168 Kombinationen
+denselben Bereich. Die zwei auffälligen Abweichungen führten zur
+Quellenkontrolle der Nachkommastellen. Beide Fassungen getrennt
+erhalten. Zusätzliche Dezimalrechnung mit 50 Stellen.
+FIND-086 bis FIND-089. 16 neue Tests, 538 bestanden.
+
 ## 14.12.2026 – Etappen 69–72, Spalten, Zeitangaben und Anregung
 
 [Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md) ·

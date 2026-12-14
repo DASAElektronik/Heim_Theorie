@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 72 vom 14.12.2026
+## Prüfstand nach Etappe 75 vom 14.12.2026
 
-522 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+538 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
 Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
@@ -29,6 +29,9 @@ py -3.13 -B scripts/audit_extended_lifetimes.py --check
 py -3.13 -B scripts/audit_resonance_selection.py --check
 py -3.13 -B scripts/audit_time_sources.py --check
 py -3.13 -B scripts/audit_excitation_reading.py --check
+py -3.13 -B scripts/audit_order_limit.py --check
+py -3.13 -B scripts/audit_slope_intervals.py --check
+py -3.13 -B scripts/audit_eta_product.py --check
 py -3.13 -B scripts/build_resonance_view.py --check
 ```
 
@@ -41,9 +44,9 @@ Die fertige [HTML-Datei](../07_outputs/Heims_Theorie.html) direkt im
 Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 
 Die [zweite Ansicht](../07_outputs/Resonanzvergleich.html) liest beim
-Erzeugen Resonanzsuche, Anregung und Lebensdauern ein.
+Erzeugen Resonanzsuche, Anregung, Δ-Intervalle und Lebensdauern ein.
 
-### Rechner der Etappen 40–72
+### Rechner der Etappen 40–75
 
 | Skript | Prüfbereich |
 |---|---|
@@ -53,7 +56,10 @@ Erzeugen Resonanzsuche, Anregung und Lebensdauern ein.
 | `audit_resonance_selection.py` | Ladungen, frühere Grenzen je Q, vollständige Suche im Fenster |
 | `audit_time_sources.py` | Exponenten der Tabellenzeiten und engere Schwellen |
 | `audit_excitation_reading.py` | Varianten von (14) bei festem N und Diagnose der letzten Zone |
-| `build_resonance_view.py` | Offline-Ansicht aus `resonance_view.html` und drei Ergebnisdateien |
+| `audit_order_limit.py` | Grenzordnung (15a) aus 21 Grundzuständen |
+| `audit_slope_intervals.py` | Alle mit den Zahlenfenstern und der Zonenzerlegung vereinbaren Steigungen |
+| `audit_eta_product.py` | Nachträgliche Produkthypothese, Bereich für a und b, Vergleich zweier Tabellenfassungen |
+| `build_resonance_view.py` | Offline-Ansicht aus `resonance_view.html` und vier Ergebnisdateien |
 | `audit_eta_prime.py` | Tabelle IV bei N=144, sechs Rechenwege und Gegenproben an zehn P=0-Zeilen |
 | `audit_eta_grid.py` | Alle Zwischenpunkte des feinen η-Rasters, Zonenvergleich und Ordnungsprüfung |
 | `audit_meson_stars.py` | Sternpaare der Mesonen, historische Kontrollen und feineres η-Raster aus Band I |

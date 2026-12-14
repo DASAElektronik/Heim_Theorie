@@ -4,7 +4,12 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 72 vom 14.12.2026
+## Stand nach Etappe 75 vom 14.12.2026
+
+Die [Eingabe zu (15a)](alpha_audit/order_limit_inputs.json) enthält
+W₀, die Grenzordnung und die benötigten Nᵢ aus Anhang B sowie
+zwei gesonderte Δ-Massen aus den Typoskripten.
+[Belege](../03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md)
 
 Der [Quellenabgleich](alpha_audit/resonance_sources.json) trennt
 Ladungsänderungen, Grundmassen und Zeitspalten von der unveränderten

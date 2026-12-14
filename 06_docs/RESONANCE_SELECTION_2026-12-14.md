@@ -191,6 +191,7 @@ gedruckten Theoriezeit kann also gleichzeitig weit vom Bezugswert liegen.
 [Rechenbefehle](../scripts/README.md) ·
 [Tests](../tests/test_resonance_selection.py)
 
-Eine unabhängige interne Kontrolle bietet die in Anhang B gedruckte
-Grenzordnung L(N). Mit (15a) ließe sich die für jede Familie nötige
-Steigung untersuchen, ohne eine Resonanzzeile nach ihrer Masse auszuwählen.
+Die [Etappen 73–75](DELTA_INTERVALL_2026-12-14.md) prüfen die in
+Anhang B gedruckte Grenzordnung mit (15a). Dort ist auch der
+Unterschied der Δ-Massen bei N=134 und 137 zwischen den Typoskripten
+und der Ausgabe von 2003 belegt. Hier bleiben die Zielmassen des Ports erhalten.

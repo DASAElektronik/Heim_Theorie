@@ -53,9 +53,31 @@ background:linear-gradient(to right,transparent 8.71%,#ddf2f3 8.71% 24.62%,trans
  #note{padding:12px}#lifetimes{padding:12px 8px}.clock{grid-template-columns:57px 1fr 70px;gap:4px;font-size:13px}
  .clock strong{font-size:12px}.ticks span:nth-child(odd){display:none}
 }
+#slopeBox{padding:18px 22px 8px;border-radius:10px;background:white;border:1px solid var(--rule)}
+#slopeBox h2{font-size:23px}#slopeBox button{font-size:14px}
+.slopeRow{display:grid;grid-template-columns:110px 1fr 115px 108px;align-items:center;gap:12px;min-height:33px;border-bottom:1px solid #e8eef2}
+.slopeRow>span:nth-last-child(-n+2){text-align:right}
+.track{height:32px;position:relative;background:linear-gradient(to right,#f5f8fa var(--low),#dcf3f5 var(--low) var(--high),#f5f8fa var(--high))}
+.track b{position:absolute;height:8px;top:12px;background:var(--sea)}
+.track:after{content:"";position:absolute;background:#be5504;width:2px;top:0;bottom:0;left:var(--marker)}
+.miss .track b{background:#a9bfcd}.miss{color:#516779}
+.slopeRow input{width:100%;margin:0;accent-color:#b04a00;cursor:pointer}
+#slopeLine{margin-top:10px;padding-block:6px;border:0}
+#slopeLine span{color:#49627a;font-size:14px}#swapLine{display:block;margin:14px 0 8px}
+#caption{max-width:96ch}#slopeCount{color:var(--sea);font-weight:600}
+@media(max-width:720px){
+ #slopeBox{padding:12px 9px}.slopeRow{grid-template-columns:75px 1fr 74px 65px;gap:4px;font-size:13px}
+ #slopeLine span{font-size:12px}#slopeBox h2{font-size:20px}
+}
+@media(max-width:430px){
+ nav{width:100%;justify-content:space-between;gap:2px}
+ nav button{font-size:clamp(11px,3.55vw,14px);padding-inline:0}
+ .slopeRow{grid-template-columns:57px 1fr 56px 49px;gap:3px;font-size:12px}
+ #slopeLine span{font-size:11px}#swapLine{font-size:14px}
+}
 </style></head>
 <body><header><div><div class="brand"><!--LOGO-->Heims Theorie</div>
-<nav aria-label="Ansicht"><button data-mode="mesons">Mesonen</button><button data-mode="baryons">Baryonen</button><button data-mode="life">Lebensdauern</button></nav>
+<nav aria-label="Ansicht"><button data-mode="mesons">Mesonen</button><button data-mode="baryons">Baryonen</button><button data-mode="delta">Δ-Reihe</button><button data-mode="life">Lebensdauern</button></nav>
 </div></header>
 <main><h1 id="heading"></h1><p id="lede"></p>
 <section id="search">
@@ -68,9 +90,21 @@ background:linear-gradient(to right,transparent 8.71%,#ddf2f3 8.71% 24.62%,trans
 <table><thead><tr><th>Rechenweg</th><th>Q / κ</th><th>Zonen</th><th>K<sub>B</sub></th><th>ΔM in MeV</th><th id="measure">|Δf| &lt; 0,05</th><th>Grenzen</th></tr></thead><tbody id="results"></tbody></table>
 <p id="note"></p></div>
 <div id="forwardNotes"><p class="small">Alle drei Rechnungen verwenden dieselben Ladungsspalten und die feste Grundfamilie. „Nur (14a)“ ändert den Faktor vor P² von (1−(k−1)/4)/k auf 1/k−1/4. Die dritte Rechnung berücksichtigt auch die neu gelesenen Zeichen und Klammern in (14a₁) und (14b₁). Die Druckwerte ändern zusätzlich α, μ, α₊ und die Umrechnung aus J0033.</p>
-<p class="small">Für „Treffer“ müssen Masse und Bandbreite höchstens 0,1 MeV und 0,5 vom Tabellenwert abweichen. „Grenzen“ prüft (9b–d) separat. Eine Lücke bedeutet, dass es keine nichtnegative vierte Zone gibt. Der Vergleich betrifft theoretische Tabellenwerte.</p></div>
+<p class="small">Für „Treffer“ müssen Masse und Bandbreite höchstens 0,1 MeV und 0,5 vom Tabellenwert abweichen. „Grenzen“ prüft (9b–d) separat. Eine Lücke bedeutet, dass es keine nichtnegative vierte Zone gibt. Die theoretischen Vergleichsmassen folgen der Ausgabe von 2003 im Port. Für N = 134 und 137 zeigt die Δ-Reihe auch die abweichenden Werte der Typoskripte.</p></div>
 <div id="portNotes"><p class="small">Die beiden Suchen verwenden Heims Tabellenmasse und Bandbreite als Zielwerte. Die Rechnung mit festem N wählt die Zonen aus der Anregung der Grundfamilie. Die Spalte „Grenzen“ prüft (9b–d) und das Restintervall von (16). ΔM ist die berechnete Masse abzüglich des Tabellenwerts.</p>
-<p class="small">Nachbildung des Vergleichsprojekts mit seinen Standardkonstanten. Die Klasse z = 0 bezeichnet hier einen kleinen Abstand zwischen rückgerechneter und erwarteter Anregung. Sie bleibt eine rechnerische Zuordnung. Der Port liest die Σ-Spalten in umgekehrter Reihenfolge und setzt bei Δ die Ladung null. Im Menü „Formel (14)“ gelten die Angaben der Typoskripte.</p></div>
+<p class="small">Nachbildung des Vergleichsprojekts mit seinen Standardkonstanten. Die Klasse z = 0 bezeichnet hier einen kleinen Abstand zwischen rückgerechneter und erwarteter Anregung. Sie bleibt eine rechnerische Zuordnung. Der Port liest die Σ-Spalten in umgekehrter Reihenfolge und setzt bei Δ die Ladung null. Im Menü „Formel (14)“ gelten für Σ und Δ die Ladungen der Typoskripte.</p></div>
+</section>
+<section id="delta" hidden>
+<div id="slopeBox">
+<div class="line"><h2><label for="slope">Steigung b</label> <output id="slopeValue" for="slope"></output></h2>
+<span id="slopeCount" aria-live="polite"></span><button id="resetSlope">Zur Mitte</button></div>
+<div class="slopeRow" id="slopeLine"><span>Ordnung N</span><input id="slope" type="range" min="-2000" max="2000" step="1" value="0"><span>ΔM in keV</span><span>Grenzen</span></div>
+<div id="strips"></div>
+<label id="swapLine"><input type="checkbox" id="swap"> Bei N = 134 und 137 die beiden Heim-Typoskripte zum Vergleich verwenden</label>
+<p id="caption" class="small"></p>
+</div>
+<p class="small">Jeder Balken zeigt einen Ausschnitt der Steigungen, die bei festem a die jeweilige Tabellenzeile innerhalb von 0,1 MeV und 0,5 bei K<sub>B</sub> treffen. Die helle Fläche ist allen zwölf gemeinsam. Orange markiert den gewählten Wert. Ein Strich in den Zahlenfeldern bedeutet, dass die gezeigte Besetzung bei diesem b nicht entsteht.</p>
+<p class="small">Das Produkt η₁₁η₁₂ in (14a) ist eine aus den Daten entwickelte Hypothese. Auf dem Blatt steht η₁₁. Die Steigung b ist aus den Tabellen zurückgerechnet. Die separat geprüften Schranken (9a–d) sind nur bei fünf der zwölf Besetzungen erfüllt. Auch die gedruckte Grenzordnung 35.510 liegt außerhalb des gemeinsamen Bereichs.</p>
 </section>
 <section id="life" hidden>
 <div id="lifetimes"><div class="line"><h2>Berechnung geteilt durch Referenzwert</h2>
@@ -149,16 +183,40 @@ function populate(index){
  $("state").selectedIndex=index??rows.findIndex(r=>r.name===focus);
  show();
 }
+function deltaView(){
+ const d=data.delta,mid=d.b_midpoint,x=Number($("slope").value),b=mid+x*1e-12;
+ const at=value=>Math.min(100,Math.max(0,50+25e9*(value-mid)));
+ const limits=d.intersection[0],swapped=$("swap").checked;
+ $("heading").textContent="Eine Steigung für zwölf Δ-Zustände";
+ $("lede").textContent="Verschiebe die orange Linie. Bei a = "+fmt(d.a,10)+" liegen alle zwölf Balken in einem schmalen Bereich übereinander. Bei zwei Zeilen sind die Nachkommastellen in der Ausgabe von 2003 gegenüber den Typoskripten vertauscht.";
+ $("slopeValue").textContent=fmt(b,12);
+ $("slope").setAttribute("aria-valuetext",fmt(b,12));
+ const root=$("strips");
+ for(const [key,val] of [["low",limits[0]],["high",limits[1]],["marker",b]])root.style.setProperty("--"+key,at(val)+"%");
+ let hits=0;
+ root.innerHTML=d.rows.map(r=>{
+   const [lo,hi,closed]=r.interval,ok=b>lo&&(b<hi||(closed&&b===hi));
+   const alt=(r.N===134||r.N===137)&&d.manuscripts.find(s=>s.N===r.N);
+   const v=1000*(swapped&&alt?alt.dM:r.dM);
+   if(ok)hits++;
+   return '<div class="slopeRow '+(ok?"":"miss")+'"><span>'+r.N+'</span><div class="track"><b style="left:'+at(lo)+'%;width:'+(at(hi)-at(lo))+'%"></b></div><span class="'+(alt&&ok&&!swapped?'bad':'')+'">'+(ok?fmt(v,2):'–')+'</span><span class="'+(ok&&r.failed.length?'bad':'')+'">'+(ok?r.failed.join(", ")||"erfüllt":"–")+'</span></div>';
+ }).join("");
+ $("slopeCount").textContent=hits+" von 12 im Fenster";
+ $("caption").textContent=swapped?"J0033 und J0032 geben 1.949,3571 und 1.965,2695 MeV an. Mit diesen Werten betragen die Abweichungen −2,60 und −2,68 keV. Beide Besetzungen verletzen weiter (9b).":"In der Ausgabe von 2003 und im Port stehen 1.949,2695 und 1.965,3571 MeV. Beide Fassungen ergeben dasselbe gemeinsame Intervall. Es bleibt auch ohne diese zwei Zeilen erhalten.";
+}
+$("slope").oninput=$("swap").onchange=deltaView;
+$("resetSlope").onclick=()=>{$("slope").value=0;deltaView()};
 function route(){
  const tag=location.hash.slice(1);
- group=tag==="life"?"life":tag.endsWith("baryons")?"baryons":"mesons";
- if(group!=="life")$("view").value=tag.startsWith("formula")||!tag?"source":"port";
+ group=["life","delta"].includes(tag)?tag:tag.endsWith("baryons")?"baryons":"mesons";
+ if(!["life","delta"].includes(group))$("view").value=tag.startsWith("formula")||!tag?"source":"port";
  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===group));
- $("search").hidden=group==="life";$("life").hidden=group!=="life";
+ $("search").hidden=["life","delta"].includes(group);$("life").hidden=group!=="life";$("delta").hidden=group!=="delta";
+ if(group==="delta")return deltaView();
  if(group==="life")return times();
  populate();
 }
-function target(mode){return (mode!=="life"&&$("view").value==="source"?"formula-":"")+mode}
+function target(mode){return (!["life","delta"].includes(mode)&&$("view").value==="source"?"formula-":"")+mode}
 $("view").onchange=()=>{
  history.replaceState(null,"","#"+target(group));
  populate($("state").selectedIndex);

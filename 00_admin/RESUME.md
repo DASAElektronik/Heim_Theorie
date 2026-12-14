@@ -1,6 +1,27 @@
 # Wiedereinstieg
 
-## Aktuell · Etappen 69–72 vom 14.12.2026
+## Aktuell · Etappen 73–75 vom 14.12.2026
+
+[Bericht](../06_docs/DELTA_INTERVALL_2026-12-14.md) ·
+[Δ-Reihe mit Schieberegler](../07_outputs/Resonanzvergleich.html#delta) ·
+[Quellen](../03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md).
+89 Befundgruppen, 538 Tests bestanden.
+
+- FIND-086 prüft (15a) ohne Resonanzmassen. Bei reellen Grenzen
+  und Abrunden am Ende stimmen Ω⁻ und Ξ⁰ mit der Druckzahl überein.
+- FIND-087 bestimmt aus allen 181 Zeilen erlaubte b-Intervalle.
+  Keine Familie trifft bei festem a alle Zeilen samt Grenzordnung.
+- FIND-088 grenzt den Bereich für a und b bei Δ ein. Das Produkt
+  η₁₁η₁₂ in (14a) ist unsere nachträgliche Hypothese. Mit rückgerechnetem
+  b treffen alle zwölf Zeilen das Zahlenfenster. Fünf erfüllen (9a–d).
+  Die Druckzahl 35510 bleibt außerhalb. Die Vorwärtsrechnung bleibt separat.
+- FIND-089 belegt vertauschte Nachkommastellen bei N=134 und 137
+  zwischen Typoskripten und IGW 2003. Beide Fassungen separat gerechnet.
+- Nächste Belege wären ein historischer Rechenlauf für o⁺⁺ mit a, b,
+  W₀, N₃ und Zonenausgabe sowie ein Ausdruck zu N=302. Die Formel
+  für b erklärt den gemeinsamen Bereich noch nicht.
+
+## Verlauf · Etappen 69–72 vom 14.12.2026
 
 [Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md) ·
 [Interaktiv](../07_outputs/Resonanzvergleich.html#formula-mesons) ·

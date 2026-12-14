@@ -1,6 +1,14 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 72
+## Aktuelle Anschlussfragen nach Etappe 75
+
+[Grenzordnung und Δ-Reihe](../06_docs/DELTA_INTERVALL_2026-12-14.md).
+Welche Werte von a, b und N₃ sind im Programm für o⁺⁺ dokumentiert?
+Sind 35510 und die Δ-Tabelle mit derselben Programmfassung berechnet?
+Gibt es einen historischen Ausdruck zu N=134, 137 und 302?
+Auf welche Anregungen beziehen sich die Grenzen (9a–d)?
+
+## Verlauf nach Etappe 72
 
 [Neue Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md).
 Welche Schranken des Anhangs B stimmen mit (15a) überein?

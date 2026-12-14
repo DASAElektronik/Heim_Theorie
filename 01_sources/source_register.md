@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Grenzordnung und Δ-Massen vom 14.12.2026
+
+[Etappen 73–75](../03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md)
+prüfen Anhang B von H013 und belegen den Unterschied bei N=134 und
+137 zwischen H013 und H014 einerseits und S006 und S012 andererseits.
+
 ## Spalten und Anregung vom 14.12.2026
 
 [Etappen 69–72](../03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md)
