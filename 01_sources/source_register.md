@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Spalten und Anregung vom 14.12.2026
+
+[Etappen 69–72](../03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md)
+vergleichen H013, H014, S006 und S012. Die Quelldatei von S006 stimmt
+mit dem Git-Blob der Portvorlage überein. PDF 8 belegt die Σ-Reihenfolge.
+
 ## Original und Programmvergleich vom 14.12.2026
 
 [Etappen 66–68](../03_notes/WESSEL_SOURCES_2026-12-14.md) prüfen

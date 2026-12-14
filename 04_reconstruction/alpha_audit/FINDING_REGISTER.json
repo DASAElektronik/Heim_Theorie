@@ -1944,6 +1944,122 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_extended_lifetimes.py --check",
       "next_check": "Ursprung der engeren Prozentangaben und zugehörige Referenzfassung klären."
+    },
+    {
+      "finding_id": "FIND-082",
+      "kind": "source_output_mismatch",
+      "claim": "H013, H014 und S006 führen Σ in der Reihenfolge +, neutral, −. Bei 2620 steht links 27, bei 3000 links −85. Die Typoskripte geben q=2 für Δ an. S012 weicht ab.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S006",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 40, 50, 55–56. H014 PDF 30, 46–47. S006 PDF 7–8. S012 g_tables.py 272–324 und Ergebnisliste der Baryonen.",
+      "assumptions": "Die Positionsnummern der Tabellenspalten bleiben fest. Ξ⁻ bei ε=+1 ist eine eigene Zuordnung aus Tabelle I.",
+      "scope": "Zweite Serie mit 61 veränderten Ladungen und einer korrigierten Bandbreite. FIND-080 behält seine Bezeichnung aus S012.",
+      "not_established": "Kein explizites Einzelvorzeichen in der ±-Spalte für Ξ und keine eindeutige historische Programmlogik.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SELECTION_PLAN.md",
+        "03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_SELECTION_2026-12-14.md",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_resonance_selection.py",
+        "scripts/audit_resonance_search.py",
+        "scripts/audit_resonance_selection.py",
+        "05_analysis/resonance_selection.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_selection.py --check",
+      "next_check": "Vorzeichen mit einer erhaltenen historischen Zustandsliste abgleichen."
+    },
+    {
+      "finding_id": "FIND-083",
+      "kind": "own_diagnostic",
+      "claim": "Bei gleicher Anregungsfunktion und korrigierten Spalten steigt die Zahl der zugleich in beiden Fenstern liegenden, erreichbaren und nach (9b–d) zulässigen kleinen Δf-Fälle durch frühere Prüfung von 9 auf 17.",
+      "source_ids": [
+        "H013",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 17, 23–25. Etappe 70 und freie vierte Zone der Etappe 67.",
+      "assumptions": "Fünf Q pro Gruppe und zwei κ, 0<W₀≤10⁸, 0,1 MeV und 0,5 bei K_B, |Δf|<0,05.",
+      "scope": "Die vollständige Fenstersuche bestätigt die 17. Mit W(N) selbst bleiben 4 Mesonen und 2 Baryonen.",
+      "not_established": "Die 17 sind keine Ableitung der Spinänderung. Negative Bandbreiten sind als historische Ausgaben belegt.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SELECTION_PLAN.md",
+        "03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_SELECTION_2026-12-14.md",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_resonance_selection.py",
+        "scripts/audit_resonance_search.py",
+        "scripts/audit_resonance_selection.py",
+        "05_analysis/resonance_selection.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_selection.py --check",
+      "next_check": "Gespeicherte Zwischenergebnisse zu negativen Bandbreiten suchen."
+    },
+    {
+      "finding_id": "FIND-084",
+      "kind": "version_difference",
+      "claim": "Der Spaltenfaktor 10⁻⁸ s fehlt bei vier o-Zeiten in der separaten Tabellenabschrift von S012. Bei Σ⁰ liefern H013, S006 und S012 drei verschiedene Tabellenzeiten.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S006",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 50–51. H014 PDF 42. S006 PDF 3. S012 g_tables.py 79–106, particle.py 86–120 und heim_lifetime.py 45–90.",
+      "assumptions": "Zeit in Sekunden aus Spalten- und Zellenexponent. Längere K⁰-Zeit. Gemeinsame Δ-Referenz des Ports.",
+      "scope": "Die fraglichen Tabellenwerte gehen nicht in den Zeitlauf ein. Bei der 15er-Liste fallen Ω⁻ und Δ⁻ über die Grenze. Die alte Ladungsmasse und die Logarithmusrundung ändern die Zählung nicht.",
+      "not_established": "Der Entstehungsweg der Zahl 8 bleibt ungeklärt. Keine aktuelle Messprüfung.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SELECTION_PLAN.md",
+        "03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_SELECTION_2026-12-14.md",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_resonance_selection.py",
+        "scripts/audit_extended_lifetimes.py",
+        "scripts/audit_time_sources.py",
+        "05_analysis/lifetime_sources.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_time_sources.py --check",
+      "next_check": "Alte Einzelausgabe und Herkunft der vier o-Grundzustände prüfen."
+    },
+    {
+      "finding_id": "FIND-085",
+      "kind": "local_contradiction",
+      "claim": "In (14a) folgt bei 3ω=4c der Faktor 1/k−1/4 vor P². S012 hat (1−(k−1)/4)/k. Die Korrektur allein verbessert die gemeinsamen Vorwärtstreffer von 8 auf 13.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 16, 20–22. H014 PDF 14–16. S012 anregung_ab_initio.py 134–140.",
+      "assumptions": "Feste Familien und Ordnung, Quellenbelegung der Etappe 69, Portkonstanten und Port-N₃, z=0. Getrennte zusätzliche Lesarten aus den Scans.",
+      "scope": "Mit den weiteren Lesarten 55 Massen und 17 gemeinsame Treffer. Davon erfüllen 13 auch (9a–d). Für Σ und Δ kein Massentreffer.",
+      "not_established": "Kein vollständiger historischer Nachbau. Die weiteren Lesarten haben einen anderen Belegstatus als die algebraische Umformung.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SELECTION_PLAN.md",
+        "03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_SELECTION_2026-12-14.md",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_resonance_selection.py",
+        "00_admin/EXCITATION_READING_PLAN.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/audit_resonance_selection.py",
+        "scripts/audit_resonance_search.py",
+        "scripts/audit_excitation_reading.py",
+        "05_analysis/excitation_reading.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_excitation_reading.py --check",
+      "next_check": "Die gedruckte Grenzordnung mit (15a) gegen die Steigungen prüfen."
     }
   ]
 }

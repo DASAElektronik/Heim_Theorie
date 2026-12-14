@@ -1,6 +1,27 @@
 # Wiedereinstieg
 
-## Aktuell · Etappen 66–68 vom 14.12.2026
+## Aktuell · Etappen 69–72 vom 14.12.2026
+
+[Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md) ·
+[Interaktiv](../07_outputs/Resonanzvergleich.html#formula-mesons) ·
+[Quellen](../03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md).
+85 Befundgruppen, 522 Tests bestanden.
+
+- FIND-082 korrigiert die Σ-Reihenfolge und K_B=27 links bei 2620.
+  Die −85 gehört zu Σ(3000)⁺. Bei Δ steht q=2 im Begleittext.
+  Die zweite Ξ-Spalte ist für ε=+1 als −1 interpretiert.
+- FIND-083 prüft alle erreichbaren Punkte im Vergleichsfenster.
+  Frühe Grenzen bringen acht weitere kleine Δf-Werte mit (9b–d).
+  Die exakte Lage von W(N) ist das stärkere Kriterium.
+- FIND-084 trennt die Zeitreferenzen von der Tabellenabschrift.
+  Ω⁻ und Δ⁻ liegen außerhalb der 12 %. Die Herkunft der 8 bleibt offen.
+- FIND-085 belegt die algebraische Abweichung in (14a).
+  Bei festem N treffen 8, nach Korrektur 13, mit den weiteren Lesarten
+  17 von 181 Masse und Bandbreite. Davon erfüllen 13 auch (9a–d).
+- Nächste Quelle ist H013 Druck 57 / PDF 60, Grenzordnung nach (15a).
+  Negative letzte Indizes bleiben außerhalb der zulässigen Vorwärtsprobe.
+
+## Verlauf · Etappen 66–68 vom 14.12.2026
 
 [Bericht](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md) ·
 [Ansicht](../07_outputs/Resonanzvergleich.html) ·

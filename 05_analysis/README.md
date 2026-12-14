@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 68 vom 14.12.2026
+## Stand nach Etappe 72 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,9 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [excitation_reading.json](excitation_reading.json) | Festes N mit getrennten Lesarten von (14) und Rückrechnung der letzten Zone |
+| [resonance_selection.json](resonance_selection.json) | Alle 181 Portzustände, 61 veränderte Ladungen und frühere Zulässigkeitsprüfung |
+| [lifetime_sources.json](lifetime_sources.json) | Zeitspalten und Bezugsdaten aus H013, S006 und S012 |
 | [resonance_search_results.json](resonance_search_results.json) | Drei Suchbereiche und die Rechnung mit festem N für 181 Zustände |
 | [extended_lifetime_results.json](extended_lifetime_results.json) | 18 Vergleichszeiten, beide Werte von c/ω in b₂ und Abweichungen |
 | [eta_prime_results.json](eta_prime_results.json) | N=144 in zwei Fassungen, Vergleich der zehn P=0-Zeilen und bedingte Rundungsgrenzen |

@@ -1,5 +1,15 @@
 # Fortschritt
 
+## 14.12.2026 – Etappen 69–72, Spalten, Zeitangaben und Anregung
+
+[Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md) ·
+[Vergleich](../07_outputs/Resonanzvergleich.html#formula-mesons).
+Pläne 0f2430c und 4677b91. Die Quellenspalten und die bisherige
+Portbelegung sind getrennt nachgerechnet. Der Faktor in (14a) ist
+algebraisch überprüft. Sensitivität gegenüber weiteren Lesarten,
+Rangfolge der Zonengrenzen und Zeiteinheiten dokumentiert.
+FIND-082 bis FIND-085. 19 neue Tests, 522 bestanden.
+
 ## 14.12.2026 – Etappen 66–68, Originalbeleg und Vergleich mit S012
 
 [Bericht](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md) ·

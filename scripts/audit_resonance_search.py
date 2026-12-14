@@ -39,12 +39,12 @@ def inputs():
 
 
 @lru_cache(maxsize=12)
-def grid(k, q, m_limit=None, p_limit=None):
+def grid(k, q, m_limit=None, p_limit=None, *, u_limit=None):
     """Enumerate exactly the positive capacities for the first three indices."""
     c = eq.coefficients(k, q)
     a, b, rho = c.weights
     indices = []
-    for u in range(LIMITS[k][0]):
+    for u in range(u_limit or LIMITS[k][0]):
         capacity = a*((u+1)**3-u**3)
         vmax = ceil(sqrt(capacity/b))
         for v in range(min(vmax, m_limit or vmax)):

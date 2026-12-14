@@ -4,6 +4,10 @@ Etappen 66–68 · 14.12.2026 · [Vergleichsansicht](../07_outputs/Resonanzvergl
 [Quellen](../03_notes/WESSEL_SOURCES_2026-12-14.md) ·
 [Prüfplan](../00_admin/RESONANCE_CROSSCHECK_PLAN.md)
 
+**Nachtrag zu den Ladungen.** Die Namen in diesem Vergleich folgen
+dem Port. Der linke Eintrag −85 gehört im Original zu Σ(3000)⁺.
+[Abgleich und korrigierte Vorwärtsprobe](RESONANCE_SELECTION_2026-12-14.md)
+
 **Bei η′ schließt die Standardgrenze den passenden Zustand aus.**
 Die Gegenrechnung bestätigt alle 181 veröffentlichten Zuordnungen
 von Michael Wessels Projekt im Stand [887848b](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md).

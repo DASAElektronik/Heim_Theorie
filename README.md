@@ -63,7 +63,8 @@ und die gedruckten Konstanten. [Rechnung und Rundung](06_docs/ETA_PRIME_2026-12-
 [Mesonen, Baryonen und Lebensdauern vergleichen](07_outputs/Resonanzvergleich.html)
 Die zusätzliche Offline-Ansicht zeigt für jeden der 181 Zustände,
 wie sich die Suche und die Rechnung bei festem N unterscheiden.
-[Ergebnisse und Grenzen](06_docs/RESONANCE_CROSSCHECK_2026-12-14.md)
+[Quellenvergleich und Korrektur von (14a)](06_docs/RESONANCE_SELECTION_2026-12-14.md) ·
+[Ursprünglicher Vergleich](06_docs/RESONANCE_CROSSCHECK_2026-12-14.md)
 
 ## Ziel
 
@@ -103,8 +104,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 68 vom 14.12.2026** sind 81 Befundgruppen dokumentiert.
-Alle 503 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 72 vom 14.12.2026** sind 85 Befundgruppen dokumentiert.
+Alle 522 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -148,7 +149,14 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 68
+## Forschungsabschlüsse bis Etappe 72
+
+14.12.2026, Etappen 69–72.
+[Wie Gleichung (14a) die Resonanzmassen verändert](06_docs/RESONANCE_SELECTION_2026-12-14.md).
+Die direkte Umformung verbessert bei festem N die Treffer in beiden
+Vergleichsfenstern von 8 auf 13. Weitere Lesarten führen zu 17 von
+181, davon erfüllen 13 alle vier Zonengrenzen. Bei Σ und Δ bleiben
+große Abweichungen. Die Vergleichsseite enthält jetzt beide Rechenwege.
 
 14.12.2026, Etappen 66–68.
 [Vergleich mit der Rekonstruktion von Michael Wessel](06_docs/RESONANCE_CROSSCHECK_2026-12-14.md).

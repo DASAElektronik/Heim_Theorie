@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 68 vom 14.12.2026
+## Stand nach Etappe 72 vom 14.12.2026
+
+Der [Quellenabgleich](alpha_audit/resonance_sources.json) trennt
+Ladungsänderungen, Grundmassen und Zeitspalten von der unveränderten
+Portreihe. [Belege](../03_notes/RESONANCE_SELECTION_SOURCES_2026-12-14.md)
 
 Der [Vergleichsdatensatz](alpha_audit/wessel_inputs.json) enthält
 die Zielwerte und Prüfwerte zu 181 Resonanzzuständen und die 21

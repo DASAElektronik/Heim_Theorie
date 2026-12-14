@@ -7,15 +7,17 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist der [Vergleich mit S012](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md)
-aus den Etappen 66–68 mit 81 Befundgruppen und 503 bestandenen Tests.
+Aktuell sind die [Rechnungen zu (14)](../06_docs/RESONANCE_SELECTION_2026-12-14.md)
+aus den Etappen 69–72 mit 85 Befundgruppen und 522 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
 - [x] J0060, alle 36 Mesonen-, 145 Baryonen- und 18 Zeitvergleiche prüfen.
-- [ ] Erreichbare Intervalle und (9) vor der Auswahl je Q anwenden.
-- [ ] Vorzeichen der Ξ-Spalten und negative K_B am Original prüfen.
-- [ ] Bezugsdaten für die engeren Zeitangaben des Vergleichsprojekts klären.
+- [x] Restintervalle und (9b–d) vor der Auswahl je Q, (9a) im Familienprofil prüfen.
+- [x] Ladungsspalten am Original prüfen. Ξ hat nur ± in der Überschrift.
+- [x] Zeitbezüge, Exponenten und Formeln (14a–14b₁) vergleichen.
+- [ ] Grenzordnungen aus H013 PDF 60 unabhängig von Resonanzmassen testen.
+- [ ] Programmbelege zu Resten über eins und historische Einzelausgabe für 15 / 8 suchen.
 
 - [x] η(6) und η(373) mit festem N aus (108–110) prüfen.
 - [x] η(21) mit den erreichbaren Programmzweigen aus H015 und H010

@@ -1,6 +1,13 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 68
+## Aktuelle Anschlussfragen nach Etappe 72
+
+[Neue Auswertung](../06_docs/RESONANCE_SELECTION_2026-12-14.md).
+Welche Schranken des Anhangs B stimmen mit (15a) überein?
+Welche Klammerungen und Konstanten nutzte Heim für Σ und Δ?
+Wie wurden Restwerte über eins im historischen Programm verarbeitet?
+
+## Verlauf nach Etappe 68
 
 Stand vom 14.12.2026 nach dem [Vergleich mit S012](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md).
 

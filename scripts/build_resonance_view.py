@@ -1,4 +1,4 @@
-"""Build the portable side-by-side view from the two stored result files."""
+"""Build the portable side-by-side view from the stored result files."""
 import argparse
 import json
 from pathlib import Path
@@ -14,6 +14,13 @@ def render():
     for key, name in (("states", "resonance_search"), ("times", "extended_lifetime")):
         path = ROOT / "05_analysis" / (name+"_results.json")
         data[key] = json.loads(path.read_text(encoding="utf-8"))
+    path = ROOT / "05_analysis/excitation_reading.json"
+    forward = json.loads(path.read_text(encoding="utf-8"))
+    for entry in forward["rows"]:
+        entry["profiles"] = {name: entry["profiles"][name] for name in
+                             ("control", "omega", "together", "printed_scale")}
+        del entry["last_zone"]
+    data["forward"] = forward
     block = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     return template.replace("<!--LOGO-->", logo).replace("/*DATA*/null", block.replace("<", r"\u003c"))
 
