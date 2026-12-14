@@ -56,6 +56,10 @@ der Druckwerte von Heims Vorschlag für ein feineres Resonanzraster.
 Vergleiche jeden der 2.486 zusätzlichen η-Punkte mit seinen Nachbarn.
 [Formeln und Nachweis des Anstiegs](06_docs/ETA_GRID_2026-12-14.md)
 
+[Wie kommt Heim bei η′(958) auf 28?](07_outputs/Heims_Theorie.html#etaPrime)
+Vergleiche bei N=144 die beiden Manuskripte, den Tabellenwert N₃=2
+und die gedruckten Konstanten. [Rechnung und Rundung](06_docs/ETA_PRIME_2026-12-14.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -94,8 +98,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 64 vom 14.12.2026** sind 75 Befundgruppen dokumentiert.
-Alle 482 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 65 vom 14.12.2026** sind 77 Befundgruppen dokumentiert.
+Alle 491 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -139,7 +143,13 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 64
+## Forschungsabschlüsse bis Etappe 65
+
+14.12.2026, Etappe 65.
+[η′(958) bei N=144](06_docs/ETA_PRIME_2026-12-14.md).
+FIND-076 reproduziert K_B=28 mit N₃=2. Die kleinste Abweichung
+von der theoretischen Masse beträgt 128 eV. FIND-077 vergleicht
+alle zehn P=0-Zeilen und ihre Unterstreichungen. 491 Tests.
 
 14.12.2026, Etappe 64.
 [Das feinere Raster und die erweiterte Formel](06_docs/ETA_GRID_2026-12-14.md).

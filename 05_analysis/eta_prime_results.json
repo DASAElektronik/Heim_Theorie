@@ -1,0 +1,2233 @@
+{
+  "target_N": 144,
+  "editions": {
+    "H013": {
+      "profiles": {
+        "formula": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221239697729",
+            "inverse_alpha": "137.0359807982764174",
+            "mu_e31": "2.2590218742148827",
+            "N3": "1.9571855627151196",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0060246316119204",
+            "b": "0.0035330874873732",
+            "unit_MeV": "0.0023217950974928",
+            "bound_9a": "118184.4222413585852501"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              2
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              1
+            ],
+            "T": "9905.0060246316119204",
+            "delta": "0.4127617858182839",
+            "residual_11": "0.1006553332143081",
+            "terms": [
+              213444,
+              22100,
+              "743.7305138317454590",
+              8
+            ],
+            "phi": "6.7039741795399587",
+            "MeV": "548.6458339198673562",
+            "K_B": "16.5932628457936365",
+            "floor_K_B": 16,
+            "margins": {
+              "9a": "108923.4222413585852501",
+              "9b": 3736,
+              "9c": "439.0673715420636353",
+              "9d": "16.5932628457936365"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": false,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                0
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                -1
+              ],
+              "T": "14874.3319290451133630",
+              "delta": "0.8885167298168078",
+              "residual_11": "0.1114832701831922",
+              "terms": [
+                360000,
+                45760,
+                "1373.9442650260139795",
+                0
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.2815958174256830",
+              "K_B": "25.4434123152965552",
+              "floor_K_B": 25,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 2384,
+                "9c": "680.5139337434965051",
+                "9d": "25.4434123152965552"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                62,
+                1
+              ],
+              "nmps": [
+                21,
+                29,
+                60,
+                0
+              ],
+              "T": "14909.3271818930957675",
+              "delta": "0.6544294489270590",
+              "residual_11": "0.0621018616467302",
+              "terms": [
+                360000,
+                45760,
+                "7644.7668079652572704",
+                4
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.8504480352590360",
+              "K_B": "59.6727524441687085",
+              "floor_K_B": 59,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 2384,
+                "9c": "-887.1917019913143176",
+                "9d": "59.6727524441687085"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                32,
+                14
+              ],
+              "nmps": [
+                21,
+                30,
+                30,
+                13
+              ],
+              "T": "14944.3224347410781720",
+              "delta": "0.0074657376362580",
+              "residual_11": "0.0019378249152372",
+              "terms": [
+                360000,
+                50116,
+                "2066.7879542271663281",
+                56
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "957.1339968684797442",
+              "K_B": "17.3149690034419141",
+              "floor_K_B": 17,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 1295,
+                "9c": "572.3030114432084180",
+                "9d": "17.3149690034419141"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "-3.2354794050668420",
+              "printed_K_B": 10,
+              "KB_match": false,
+              "MeV": "691.9282533165127734",
+              "printed_MeV": "691.7094",
+              "difference_eV": "218853.3165127734046710",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.8654174119506702",
+              "printed_K_B": 51,
+              "KB_match": false,
+              "MeV": "784.1014675811737267",
+              "printed_MeV": "783.9033",
+              "difference_eV": "198167.5811737266977130",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "17.3149690034419141",
+              "printed_K_B": 28,
+              "KB_match": false,
+              "MeV": "957.1339968684797442",
+              "printed_MeV": "956.8400",
+              "difference_eV": "293996.8684797441824086",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.9143711254302393",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.5932775923105915",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-20922.4076894085334083",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "64.5657163509565076",
+              "printed_K_B": 63,
+              "KB_match": false,
+              "MeV": "1019.7810192265883429",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "150419.2265883429134495",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "24.4220050966541150",
+              "printed_K_B": 26,
+              "KB_match": false,
+              "MeV": "1274.7389522087156657",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "193752.2087156657155476",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "25.4005978780116748",
+              "printed_K_B": 27,
+              "KB_match": false,
+              "MeV": "1286.3702224817163134",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "197422.4817163134430385",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.1803864153925842",
+              "printed_K_B": 82,
+              "KB_match": false,
+              "MeV": "1415.0296925851493171",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "842392.5851493171037388",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.9143711254302393",
+              "printed_K_B": 2,
+              "KB_match": false,
+              "MeV": "1517.8483389079014187",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "-11861.0920985812970926",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "61.3730513831745459",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.9254820914100568",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "912982.0914100568053862",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 0
+        },
+        "table_N3": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221239697729",
+            "inverse_alpha": "137.0359807982764174",
+            "mu_e31": "2.2590218742148827",
+            "N3": "2.0000000000000000",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0060246316119204",
+            "b": "0.0035330874873732",
+            "unit_MeV": "0.0023217950974928",
+            "bound_9a": "118184.4222413585852501"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              15
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              14
+            ],
+            "T": "9905.0060246316119204",
+            "delta": "0.0060246316119204",
+            "residual_11": "0.0007133153871651",
+            "terms": [
+              213444,
+              22100,
+              "760.0000000000000000",
+              60
+            ],
+            "phi": "5.0661200987831711",
+            "MeV": "548.8005389165860494",
+            "K_B": "4.0000000000000000",
+            "floor_K_B": 4,
+            "margins": {
+              "9a": "108923.4222413585852501",
+              "9b": 3736,
+              "9c": "435.0000000000000000",
+              "9d": "4.0000000000000000"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": true,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                2
+              ],
+              "T": "14874.3319290451133630",
+              "delta": "0.3319290451133630",
+              "residual_11": "0.0359503960580793",
+              "terms": [
+                360000,
+                45760,
+                "1404.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.3792406167097383",
+              "K_B": "23.0000000000000000",
+              "floor_K_B": 23,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 2384,
+                "9c": "673.0000000000000000",
+                "9d": "23.0000000000000000"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                61,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                59,
+                2
+              ],
+              "T": "14909.3271818930957675",
+              "delta": "0.3271818930957675",
+              "residual_11": "0.0406975480756748",
+              "terms": [
+                360000,
+                45760,
+                "7564.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.6814984172651050",
+              "K_B": "58.0000000000000000",
+              "floor_K_B": 58,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 2384,
+                "9c": "-867.0000000000000000",
+                "9d": "58.0000000000000000"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                31,
+                3
+              ],
+              "nmps": [
+                21,
+                30,
+                29,
+                2
+              ],
+              "T": "14944.3224347410781720",
+              "delta": "0.3224347410781720",
+              "residual_11": "0.0454447000932703",
+              "terms": [
+                360000,
+                50116,
+                "1984.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "956.8396212179339737",
+              "K_B": "28.0000000000000000",
+              "floor_K_B": 28,
+              "margins": {
+                "9a": "104360.4222413585852501",
+                "9b": 1295,
+                "9c": "593.0000000000000000",
+                "9d": "28.0000000000000000"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "10.0000000000000000",
+              "printed_K_B": 10,
+              "KB_match": true,
+              "MeV": "691.7091954450413709",
+              "printed_MeV": "691.7094",
+              "difference_eV": "-204.5549586291252931",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.0000000000000000",
+              "printed_K_B": 51,
+              "KB_match": true,
+              "MeV": "783.9030351762836599",
+              "printed_MeV": "783.9033",
+              "difference_eV": "-264.8237163400722156",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 49,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "28.0000000000000000",
+              "printed_K_B": 28,
+              "KB_match": true,
+              "MeV": "956.8396212179339737",
+              "printed_MeV": "956.8400",
+              "difference_eV": "-378.7820660263362071",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.0000000000000000",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.6045528997123614",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-9647.1002876385913293",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "63.0000000000000000",
+              "printed_K_B": 63,
+              "KB_match": true,
+              "MeV": "1019.6302478345280218",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "-352.1654719781557037",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "26.0000000000000000",
+              "printed_K_B": 26,
+              "KB_match": true,
+              "MeV": "1274.5447751784525056",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "-424.8215474944316307",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "27.0000000000000000",
+              "printed_K_B": 27,
+              "KB_match": true,
+              "MeV": "1286.1723250266962193",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "-474.9733037807321794",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.0000000000000000",
+              "printed_K_B": 82,
+              "KB_match": true,
+              "MeV": "1414.1868195220567222",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "-480.4779432778302331",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.0000000000000000",
+              "printed_K_B": 2,
+              "KB_match": true,
+              "MeV": "1517.8596142153031886",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "-585.7846968113550136",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "72.0000000000000000",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.0026848318871174",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "-9815.1681128826213349",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 8
+        },
+        "printed": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221100000000",
+            "inverse_alpha": "137.0360409500000000",
+            "mu_e31": "2.2590213400000000",
+            "N3": "2.0000000000000000",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0059910700000000",
+            "b": "0.0035330859018105",
+            "unit_MeV": "0.0023217927781722",
+            "bound_9a": "118184.5402999408730595"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              15
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              14
+            ],
+            "T": "9905.0059910700000000",
+            "delta": "0.0059910700000000",
+            "residual_11": "0.0007468769990855",
+            "terms": [
+              213444,
+              22100,
+              "760.0000000000000000",
+              60
+            ],
+            "phi": "5.0661200987831711",
+            "MeV": "548.7999907009444871",
+            "K_B": "4.0000000000000000",
+            "floor_K_B": 4,
+            "margins": {
+              "9a": "108923.5402999408730595",
+              "9b": 3736,
+              "9c": "435.0000000000000000",
+              "9d": "4.0000000000000000"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": true,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                2
+              ],
+              "T": "14874.3296485344537495",
+              "delta": "0.3296485344537495",
+              "residual_11": "0.0382309067176928",
+              "terms": [
+                360000,
+                45760,
+                "1404.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.3782962450297514",
+              "K_B": "23.0000000000000000",
+              "floor_K_B": 23,
+              "margins": {
+                "9a": "104360.5402999408730595",
+                "9b": 2384,
+                "9c": "673.0000000000000000",
+                "9d": "23.0000000000000000"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                61,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                59,
+                2
+              ],
+              "T": "14909.3248855588513111",
+              "delta": "0.3248855588513111",
+              "residual_11": "0.0429938823201312",
+              "terms": [
+                360000,
+                45760,
+                "7564.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.6805397585702922",
+              "K_B": "58.0000000000000000",
+              "floor_K_B": 58,
+              "margins": {
+                "9a": "104360.5402999408730595",
+                "9b": 2384,
+                "9c": "-867.0000000000000000",
+                "9d": "58.0000000000000000"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                31,
+                3
+              ],
+              "nmps": [
+                21,
+                30,
+                29,
+                2
+              ],
+              "T": "14944.3201225832488727",
+              "delta": "0.3201225832488727",
+              "residual_11": "0.0477568579225696",
+              "terms": [
+                360000,
+                50116,
+                "1984.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "956.8386653980875614",
+              "K_B": "28.0000000000000000",
+              "floor_K_B": 28,
+              "margins": {
+                "9a": "104360.5402999408730595",
+                "9b": 1295,
+                "9c": "593.0000000000000000",
+                "9d": "28.0000000000000000"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "10.0000000000000000",
+              "printed_K_B": 10,
+              "KB_match": true,
+              "MeV": "691.7085044730516129",
+              "printed_MeV": "691.7094",
+              "difference_eV": "-895.5269483871096864",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.0000000000000000",
+              "printed_K_B": 51,
+              "KB_match": true,
+              "MeV": "783.9022521087119695",
+              "printed_MeV": "783.9033",
+              "difference_eV": "-1047.8912880304882828",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 49,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "28.0000000000000000",
+              "printed_K_B": 28,
+              "KB_match": true,
+              "MeV": "956.8386653980875614",
+              "printed_MeV": "956.8400",
+              "difference_eV": "-1334.6019124386028030",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.0000000000000000",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.6035613530516022",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-10638.6469483977698197",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "63.0000000000000000",
+              "printed_K_B": 63,
+              "KB_match": true,
+              "MeV": "1019.6292292909756113",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "-1370.7090243887269785",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "26.0000000000000000",
+              "printed_K_B": 26,
+              "KB_match": true,
+              "MeV": "1274.5435019920540306",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "-1698.0079459694115472",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "27.0000000000000000",
+              "printed_K_B": 27,
+              "KB_match": true,
+              "MeV": "1286.1710402251402365",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "-1759.7748597634590945",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.0000000000000000",
+              "printed_K_B": 82,
+              "KB_match": true,
+              "MeV": "1414.1854068424407660",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "-1893.1575592340272996",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.0000000000000000",
+              "printed_K_B": 2,
+              "KB_match": true,
+              "MeV": "1517.8580979733843099",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "-2102.0266156900598645",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "72.0000000000000000",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.0010226026531094",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "-11477.3973468906446930",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 8
+        }
+      },
+      "sensitivity": {
+        "required_alpha_plus": [
+          "0.0183221345983136",
+          "0.0183221365131725"
+        ],
+        "overlap": false
+      }
+    },
+    "H014": {
+      "profiles": {
+        "formula": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221239697729",
+            "inverse_alpha": "137.0360189448601289",
+            "mu_e31": "2.2590274282069077",
+            "N3": "1.9571855627151196",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0060246316119204",
+            "b": "0.0035330864818524",
+            "unit_MeV": "0.0023217974946035",
+            "bound_9a": "118180.2545044349586387"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              2
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              1
+            ],
+            "T": "9905.0060246316119204",
+            "delta": "0.4127617858182839",
+            "residual_11": "0.1006553332143081",
+            "terms": [
+              213444,
+              22100,
+              "743.7305138317454590",
+              8
+            ],
+            "phi": "-0.8000000000000000",
+            "MeV": "548.6289776545205052",
+            "K_B": "16.5932628457936365",
+            "floor_K_B": 16,
+            "margins": {
+              "9a": "108919.2545044349586387",
+              "9b": 3736,
+              "9c": "439.0673715420636353",
+              "9d": "16.5932628457936365"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": false,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                0
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                -1
+              ],
+              "T": "14874.3305147691129207",
+              "delta": "0.8871024538163655",
+              "residual_11": "0.1128975461836345",
+              "terms": [
+                360000,
+                45760,
+                "1373.9442650260139795",
+                0
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.2825717625746774",
+              "K_B": "25.4434123152965552",
+              "floor_K_B": 25,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 2384,
+                "9c": "680.5139337434965051",
+                "9d": "25.4434123152965552"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                62,
+                1
+              ],
+              "nmps": [
+                21,
+                29,
+                60,
+                0
+              ],
+              "T": "14909.3257576574051812",
+              "delta": "0.6530052132364727",
+              "residual_11": "0.0635260973373165",
+              "terms": [
+                360000,
+                45760,
+                "7644.7668079652572704",
+                4
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.8514390218525178",
+              "K_B": "59.6727524441687085",
+              "floor_K_B": 59,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 2384,
+                "9c": "-887.1917019913143176",
+                "9d": "59.6727524441687085"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                32,
+                15
+              ],
+              "nmps": [
+                21,
+                30,
+                30,
+                14
+              ],
+              "T": "14944.3210005456974418",
+              "delta": "0.0060315422555277",
+              "residual_11": "0.0007064047435577",
+              "terms": [
+                360000,
+                50116,
+                "2066.7879542271663281",
+                60
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "957.1442722404827682",
+              "K_B": "16.3149690034419141",
+              "floor_K_B": 16,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 1295,
+                "9c": "572.3030114432084180",
+                "9d": "16.3149690034419141"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "-3.2354794050668420",
+              "printed_K_B": 10,
+              "KB_match": false,
+              "MeV": "691.9289676899071824",
+              "printed_MeV": "691.7094",
+              "difference_eV": "219567.6899071824035861",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.8654174119506702",
+              "printed_K_B": 51,
+              "KB_match": false,
+              "MeV": "784.1022771177467344",
+              "printed_MeV": "783.9033",
+              "difference_eV": "198977.1177467343792325",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "16.3149690034419141",
+              "printed_K_B": 28,
+              "KB_match": false,
+              "MeV": "957.1442722404827682",
+              "printed_MeV": "956.8400",
+              "difference_eV": "304272.2404827681681340",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.9143711254302393",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.5943023838631584",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-19897.6161368415752518",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "64.5657163509565076",
+              "printed_K_B": 63,
+              "KB_match": false,
+              "MeV": "1019.7820720878131403",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "151472.0878131403383263",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "24.4220050966541150",
+              "printed_K_B": 26,
+              "KB_match": false,
+              "MeV": "1274.7402682983360995",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "195068.2983360994567888",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "25.4005978780116748",
+              "printed_K_B": 27,
+              "KB_match": false,
+              "MeV": "1286.3715505799084255",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "198750.5799084255127405",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.1803864153925842",
+              "printed_K_B": 82,
+              "KB_match": false,
+              "MeV": "1415.0311535163366713",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "843853.5163366712526941",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.9143711254302393",
+              "printed_K_B": 2,
+              "KB_match": false,
+              "MeV": "1517.8499059930216843",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "-10294.0069783156621868",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "59.3730513831745459",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.9457754045978647",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "933275.4045978647007999",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 0
+        },
+        "table_N3": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221239697729",
+            "inverse_alpha": "137.0360189448601289",
+            "mu_e31": "2.2590274282069077",
+            "N3": "2.0000000000000000",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0060246316119204",
+            "b": "0.0035330864818524",
+            "unit_MeV": "0.0023217974946035",
+            "bound_9a": "118180.2545044349586387"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              15
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              14
+            ],
+            "T": "9905.0060246316119204",
+            "delta": "0.0060246316119204",
+            "residual_11": "0.0007133153871651",
+            "terms": [
+              213444,
+              22100,
+              "760.0000000000000000",
+              60
+            ],
+            "phi": "-3.3164128595600677",
+            "MeV": "548.7816429753911117",
+            "K_B": "4.0000000000000000",
+            "floor_K_B": 4,
+            "margins": {
+              "9a": "108919.2545044349586387",
+              "9b": 3736,
+              "9c": "435.0000000000000000",
+              "9d": "4.0000000000000000"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": true,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                2
+              ],
+              "T": "14874.3305147691129207",
+              "delta": "0.3305147691129207",
+              "residual_11": "0.0373646720585217",
+              "terms": [
+                360000,
+                45760,
+                "1404.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.3802166626709866",
+              "K_B": "23.0000000000000000",
+              "floor_K_B": 23,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 2384,
+                "9c": "673.0000000000000000",
+                "9d": "23.0000000000000000"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                61,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                59,
+                2
+              ],
+              "T": "14909.3257576574051812",
+              "delta": "0.3257576574051812",
+              "residual_11": "0.0421217837662611",
+              "terms": [
+                360000,
+                45760,
+                "7564.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.6824892294284901",
+              "K_B": "58.0000000000000000",
+              "floor_K_B": 58,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 2384,
+                "9c": "-867.0000000000000000",
+                "9d": "58.0000000000000000"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                31,
+                3
+              ],
+              "nmps": [
+                21,
+                30,
+                29,
+                2
+              ],
+              "T": "14944.3210005456974418",
+              "delta": "0.3210005456974418",
+              "residual_11": "0.0468788954740005",
+              "terms": [
+                360000,
+                50116,
+                "1984.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "956.8406090960338173",
+              "K_B": "28.0000000000000000",
+              "floor_K_B": 28,
+              "margins": {
+                "9a": "104356.2545044349586387",
+                "9b": 1295,
+                "9c": "593.0000000000000000",
+                "9d": "28.0000000000000000"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "10.0000000000000000",
+              "printed_K_B": 10,
+              "KB_match": true,
+              "MeV": "691.7099095922719913",
+              "printed_MeV": "691.7094",
+              "difference_eV": "509.5922719912655388",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.0000000000000000",
+              "printed_K_B": 51,
+              "KB_match": true,
+              "MeV": "783.9038445079874056",
+              "printed_MeV": "783.9033",
+              "difference_eV": "544.5079874055686135",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 49,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "28.0000000000000000",
+              "printed_K_B": 28,
+              "KB_match": true,
+              "MeV": "956.8406090960338173",
+              "printed_MeV": "956.8400",
+              "difference_eV": "609.0960338173483611",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.0000000000000000",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.6055777029059903",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-8622.2970940097412792",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "63.0000000000000000",
+              "printed_K_B": 63,
+              "KB_match": true,
+              "MeV": "1019.6313005400906236",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "700.5400906236446327",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "26.0000000000000000",
+              "printed_K_B": 26,
+              "KB_match": true,
+              "MeV": "1274.5460910675970900",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "891.0675970900283130",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "27.0000000000000000",
+              "printed_K_B": 27,
+              "KB_match": true,
+              "MeV": "1286.1736529205713722",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "852.9205713721586091",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.0000000000000000",
+              "printed_K_B": 82,
+              "KB_match": true,
+              "MeV": "1414.1882795830294432",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "979.5830294431522206",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.0000000000000000",
+              "printed_K_B": 2,
+              "KB_match": true,
+              "MeV": "1517.8611813120645162",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "981.3120645161717857",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "72.0000000000000000",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.0044028123866436",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "-8097.1876133563503072",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 8
+        },
+        "printed": {
+          "parameters": {
+            "eta": "0.9899896408193424",
+            "theta": "7.9399126669144200",
+            "alpha_plus": "0.0183221100000000",
+            "inverse_alpha": "137.0360239000000000",
+            "mu_e31": "2.2590274100000000",
+            "N3": "2.0000000000000000",
+            "a3": "48.6502047773360425",
+            "W0": "9905.0059910700000000",
+            "b": "0.0035330863512379",
+            "unit_MeV": "0.0023217957056274",
+            "bound_9a": "118180.3455639756764854"
+          },
+          "ground": {
+            "N": 0,
+            "x": [
+              21,
+              25,
+              19,
+              15
+            ],
+            "nmps": [
+              18,
+              22,
+              17,
+              14
+            ],
+            "T": "9905.0059910700000000",
+            "delta": "0.0059910700000000",
+            "residual_11": "0.0007468769990855",
+            "terms": [
+              213444,
+              22100,
+              "760.0000000000000000",
+              60
+            ],
+            "phi": "-3.3164128595600677",
+            "MeV": "548.7812201317776052",
+            "K_B": "4.0000000000000000",
+            "floor_K_B": 4,
+            "margins": {
+              "9a": "108919.3455639756764854",
+              "9b": 3736,
+              "9c": "435.0000000000000000",
+              "9d": "4.0000000000000000"
+            },
+            "passes_9": true
+          },
+          "ground_matches_table_I": true,
+          "nearby": [
+            {
+              "N": 142,
+              "x": [
+                24,
+                32,
+                26,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                24,
+                2
+              ],
+              "T": "14874.3302806590615977",
+              "delta": "0.3302806590615977",
+              "residual_11": "0.0375987821098446",
+              "terms": [
+                360000,
+                45760,
+                "1404.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "945.3794882345392001",
+              "K_B": "23.0000000000000000",
+              "floor_K_B": 23,
+              "margins": {
+                "9a": "104356.3455639756764854",
+                "9b": 2384,
+                "9c": "673.0000000000000000",
+                "9d": "23.0000000000000000"
+              },
+              "passes_9": true
+            },
+            {
+              "N": 143,
+              "x": [
+                24,
+                32,
+                61,
+                3
+              ],
+              "nmps": [
+                21,
+                29,
+                59,
+                2
+              ],
+              "T": "14909.3255221350409048",
+              "delta": "0.3255221350409048",
+              "residual_11": "0.0423573061305375",
+              "terms": [
+                360000,
+                45760,
+                "7564.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "959.6817497812039384",
+              "K_B": "58.0000000000000000",
+              "floor_K_B": 58,
+              "margins": {
+                "9a": "104356.3455639756764854",
+                "9b": 2384,
+                "9c": "-867.0000000000000000",
+                "9d": "58.0000000000000000"
+              },
+              "passes_9": false
+            },
+            {
+              "N": 144,
+              "x": [
+                24,
+                33,
+                31,
+                3
+              ],
+              "nmps": [
+                21,
+                30,
+                29,
+                2
+              ],
+              "T": "14944.3207636110202118",
+              "delta": "0.3207636110202118",
+              "residual_11": "0.0471158301512305",
+              "terms": [
+                360000,
+                50116,
+                "1984.0000000000000000",
+                12
+              ],
+              "phi": "0.0000000000000000",
+              "MeV": "956.8398718375160099",
+              "K_B": "28.0000000000000000",
+              "floor_K_B": 28,
+              "margins": {
+                "9a": "104356.3455639756764854",
+                "9b": 1295,
+                "9c": "593.0000000000000000",
+                "9d": "28.0000000000000000"
+              },
+              "passes_9": true
+            }
+          ],
+          "checks": [
+            {
+              "name": "ε",
+              "N": 49,
+              "K_B": "10.0000000000000000",
+              "printed_K_B": 10,
+              "KB_match": true,
+              "MeV": "691.7093766205127967",
+              "printed_MeV": "691.7094",
+              "difference_eV": "-23.3794872033150730",
+              "mass_match": true,
+              "passes_9": true,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 48,
+              "below_peak": false,
+              "peak_9_N": 48,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(783)",
+              "N": 64,
+              "K_B": "51.0000000000000000",
+              "printed_K_B": 51,
+              "KB_match": true,
+              "MeV": "783.9032404995653012",
+              "printed_MeV": "783.9033",
+              "difference_eV": "-59.5004346988482192",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 62,
+              "below_peak": false,
+              "peak_9_N": 49,
+              "below_peak_9": false
+            },
+            {
+              "name": "η′(958)",
+              "N": 144,
+              "K_B": "28.0000000000000000",
+              "printed_K_B": 28,
+              "KB_match": true,
+              "MeV": "956.8398718375160099",
+              "printed_MeV": "956.8400",
+              "difference_eV": "-128.1624839901066775",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 143,
+              "below_peak": true,
+              "peak_9_N": 142,
+              "below_peak_9": false
+            },
+            {
+              "name": "S*(993)",
+              "N": 170,
+              "K_B": "0.0000000000000000",
+              "printed_K_B": -1,
+              "KB_match": false,
+              "MeV": "992.6048128870003652",
+              "printed_MeV": "992.6142",
+              "difference_eV": "-9387.1129996348430677",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": false,
+              "peak_N": 162,
+              "below_peak": true,
+              "peak_9_N": 168,
+              "below_peak_9": false
+            },
+            {
+              "name": "ϕ(1019)",
+              "N": 153,
+              "K_B": "63.0000000000000000",
+              "printed_K_B": 63,
+              "KB_match": true,
+              "MeV": "1019.6305149005032148",
+              "printed_MeV": "1019.6306",
+              "difference_eV": "-85.0994967852411190",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 151,
+              "below_peak": false,
+              "peak_9_N": 146,
+              "below_peak_9": false
+            },
+            {
+              "name": "f(1270)",
+              "N": 253,
+              "K_B": "26.0000000000000000",
+              "printed_K_B": 26,
+              "KB_match": true,
+              "MeV": "1274.5451090127459006",
+              "printed_MeV": "1274.5452",
+              "difference_eV": "-90.9872540993736663",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 252,
+              "below_peak": true,
+              "peak_9_N": 251,
+              "below_peak_9": false
+            },
+            {
+              "name": "D(1285)",
+              "N": 255,
+              "K_B": "27.0000000000000000",
+              "printed_K_B": 27,
+              "KB_match": true,
+              "MeV": "1286.1726619065278827",
+              "printed_MeV": "1286.1728",
+              "difference_eV": "-138.0934721173456114",
+              "mass_match": false,
+              "passes_9": true,
+              "underlined": true,
+              "drops_previous": true,
+              "peak_N": 254,
+              "below_peak": true,
+              "peak_9_N": 253,
+              "below_peak_9": false
+            },
+            {
+              "name": "E(1420)",
+              "N": 272,
+              "K_B": "82.0000000000000000",
+              "printed_K_B": 82,
+              "KB_match": true,
+              "MeV": "1414.1871899319997998",
+              "printed_MeV": "1414.1873",
+              "difference_eV": "-110.0680002001932882",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 271,
+              "below_peak": false,
+              "peak_9_N": 259,
+              "below_peak_9": false
+            },
+            {
+              "name": "f′(1514)",
+              "N": 323,
+              "K_B": "2.0000000000000000",
+              "printed_K_B": 2,
+              "KB_match": true,
+              "MeV": "1517.8600117796741332",
+              "printed_MeV": "1517.8602",
+              "difference_eV": "-188.2203258668233387",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 322,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            },
+            {
+              "name": "ω(1675)",
+              "N": 342,
+              "K_B": "72.0000000000000000",
+              "printed_K_B": 71,
+              "KB_match": false,
+              "MeV": "1664.0031206746847316",
+              "printed_MeV": "1664.0125",
+              "difference_eV": "-9379.3253152684259969",
+              "mass_match": false,
+              "passes_9": false,
+              "underlined": false,
+              "drops_previous": false,
+              "peak_N": 341,
+              "below_peak": false,
+              "peak_9_N": 322,
+              "below_peak_9": false
+            }
+          ],
+          "mark_matches": {
+            "drops_previous": 9,
+            "below_peak": 10,
+            "below_peak_9": 6
+          },
+          "KB_matches": 8
+        }
+      },
+      "sensitivity": {
+        "required_alpha_plus": [
+          "0.0183221114966994",
+          "0.0183221134115558"
+        ],
+        "overlap": true
+      }
+    }
+  },
+  "zone_diagnostic": {
+    "rows": [
+      {
+        "N": 49,
+        "d": 0,
+        "required_d": 0,
+        "lower_open": "0.0035329702865417",
+        "upper_closed": "0.0035335543422485",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 64,
+        "d": 1,
+        "required_d": 1,
+        "lower_open": "0.0035327896742917",
+        "upper_closed": "0.0035331100839144",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 144,
+        "d": 3,
+        "required_d": 3,
+        "lower_open": "0.0035330462360641",
+        "upper_closed": "0.0035331193488576",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 170,
+        "d": 4,
+        "required_d": 5,
+        "lower_open": "0.0035330496731578",
+        "upper_closed": "0.0035330814695096",
+        "step_difference": "1.0000000000000000"
+      },
+      {
+        "N": 153,
+        "d": 3,
+        "required_d": 3,
+        "lower_open": "0.0035330768548446",
+        "upper_closed": "0.0035331456668855",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 253,
+        "d": 0,
+        "required_d": 0,
+        "lower_open": "0.0035330521860794",
+        "upper_closed": "0.0035331653035878",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 255,
+        "d": 0,
+        "required_d": 0,
+        "lower_open": "0.0035330562219167",
+        "upper_closed": "0.0035331684522290",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 272,
+        "d": 1,
+        "required_d": 1,
+        "lower_open": "0.0035330127397557",
+        "upper_closed": "0.0035330881302551",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 323,
+        "d": 2,
+        "required_d": 2,
+        "lower_open": "0.0035330547256649",
+        "upper_closed": "0.0035331002158993",
+        "step_difference": "0.0000000000000000"
+      },
+      {
+        "N": 342,
+        "d": 2,
+        "required_d": 3,
+        "lower_open": "0.0035330523874234",
+        "upper_closed": "0.0035330831717575",
+        "step_difference": "1.0000000000000000"
+      }
+    ],
+    "lower_N": 153,
+    "upper_N": 170,
+    "lower_open": "0.0035330768548446",
+    "upper_closed": "0.0035330814695096"
+  },
+  "step_half": {
+    "tolerance_MeV": "1/20000",
+    "multiples": {
+      "49": 74480,
+      "64": 84407,
+      "144": 103028,
+      "170": 106880,
+      "153": 109789,
+      "253": 137237,
+      "255": 138489,
+      "272": 152273,
+      "323": 163436,
+      "342": 179173
+    },
+    "lower_N": 323,
+    "upper_N": 342,
+    "lo_MeV": "30357203/3268720000",
+    "hi_MeV": "33280251/3583460000",
+    "overlap": false,
+    "signed_gap_eV": "767075/14641659214"
+  },
+  "step_whole": {
+    "tolerance_MeV": "1/10000",
+    "multiples": {
+      "49": 74480,
+      "64": 84407,
+      "144": 103028,
+      "170": 106880,
+      "153": 109789,
+      "253": 137237,
+      "255": 138489,
+      "272": 152273,
+      "323": 163436,
+      "342": 179173
+    },
+    "lower_N": 323,
+    "upper_N": 342,
+    "lo_MeV": "15178601/1634360000",
+    "hi_MeV": "8320063/895865000",
+    "overlap": true,
+    "signed_gap_eV": "-3899075/7320829607"
+  }
+}

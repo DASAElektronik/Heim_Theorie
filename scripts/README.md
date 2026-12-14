@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 64 vom 14.12.2026
+## Prüfstand nach Etappe 65 vom 14.12.2026
 
-482 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+491 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell
@@ -20,21 +20,23 @@ py -3.13 -B scripts/audit_eta_114.py --check
 py -3.13 -B scripts/audit_eta_107a.py --check
 py -3.13 -B scripts/audit_meson_stars.py --check
 py -3.13 -B scripts/audit_eta_grid.py --check
+py -3.13 -B scripts/audit_eta_prime.py --check
 py -3.13 -B scripts/build_eta_visual.py --check
 ```
 
 Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
 der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
 
-Für eine neue Ausgabe der letzten sieben Dateien in derselben Reihenfolge
+Für eine neue Ausgabe der letzten acht Dateien in derselben Reihenfolge
 jeweils `--write` verwenden. `heim_visual.html` ist die Vorlage.
 Die fertige [HTML-Datei](../07_outputs/Heims_Theorie.html) direkt im
 Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 
-### Rechner der Etappen 40–64
+### Rechner der Etappen 40–65
 
 | Skript | Prüfbereich |
 |---|---|
+| `audit_eta_prime.py` | Tabelle IV bei N=144, sechs Rechenwege und Gegenproben an zehn P=0-Zeilen |
 | `audit_eta_grid.py` | Alle Zwischenpunkte des feinen η-Rasters, Zonenvergleich und Ordnungsprüfung |
 | `audit_meson_stars.py` | Sternpaare der Mesonen, historische Kontrollen und feineres η-Raster aus Band I |
 | `audit_eta_107a.py` | Umbau am Nullrand, gemeinsame Zählung und exakte Prüfung des Exponentialterms in (108) |

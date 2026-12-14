@@ -5,10 +5,12 @@ import json
 
 if __package__:
     from . import audit_eta_107a as boundary, audit_eta_grid as grid, audit_meson_stars as stars
+    from . import audit_eta_prime as prime
     from . import audit_eta_114 as substitutions, audit_eta_resonance as eta, audit_eta_structure as structure
 else:
     import audit_eta_107a as boundary
     import audit_eta_grid as grid
+    import audit_eta_prime as prime
     import audit_meson_stars as stars
     import audit_eta_114 as substitutions
     import audit_eta_resonance as eta
@@ -16,6 +18,20 @@ else:
 
 TEMPLATE = eta.book.ROOT / "scripts/heim_visual.html"
 OUTPUT = eta.book.ROOT / "07_outputs/Heims_Theorie.html"
+
+
+def prime_panel():
+    result = json.loads(prime.OUTPUT.read_text(encoding="utf-8"))
+    panel = {}
+    for edition, entry in result["editions"].items():
+        panel[edition] = {}
+        for mode, profile in entry["profiles"].items():
+            check = next(c for c in profile["checks"] if c["N"] == result["target_N"])
+            panel[edition][mode] = dict(N3=profile["parameters"]["N3"], target=check,
+                                        x=profile["nearby"][-1]["x"],
+                                        points=[{k: row[k] for k in ("N", "MeV", "passes_9")}
+                                                for row in profile["nearby"]])
+    return panel
 
 
 def payload(precision=60):
@@ -47,7 +63,7 @@ def payload(precision=60):
                     gaps=gaps, massGap=bounds["mass_gap_62"],
                     stars=json.loads(stars.OUTPUT.read_text(encoding="utf-8")),
                     refined=dict(odd=zones[1::2], counts=fine["odd"], triples=fine["local_triples"]),
-                    eta107a=cases, stepKeV=edge["step_keV"][0],
+                    etaPrime=prime_panel(), eta107a=cases, stepKeV=edge["step_keV"][0],
                     eta114=json.loads(substitutions.OUTPUT.read_text(encoding="utf-8")),
                     roots=profiles["equation_105"]["summary"])
 

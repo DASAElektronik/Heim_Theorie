@@ -127,7 +127,28 @@ details .inside{padding:15px 0 7px;max-width:900px}
 .math{font:20px/1.48 var(--serif);overflow-wrap:anywhere}
 .steps{padding-left:22px}
 .steps li{margin:11px 0;padding-left:4px}
-#eta114,#stars,#raster{scroll-margin:12px}
+#eta114,#stars,#raster,#etaPrime{scroll-margin:12px}
+#primeChart .seg{margin:8px 0}
+#primeChart .plate{margin:16px 0;border-radius:8px}
+#primeValues{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px;padding:18px 8px;text-align:center}
+#primeValues strong{display:block;font:clamp(23px,3vw,32px) var(--serif)}
+#primeValues .exact{color:#7ee1ff}
+#primeValues .miss{color:#ffbc69}
+#primeZones{min-height:0;text-align:center}
+#primePlot{margin:16px 0;border-top:1px solid var(--rule);padding-top:12px}
+#primePlot svg{display:block;width:100%;height:auto}
+#primePoints{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+#primePoints span,#primePoints strong{display:block}
+#primePoints strong{font:clamp(17px,2.4vw,25px) var(--serif)}
+#primePoints .invalid{color:#923b0d}
+#primeStatus{margin-top:12px}
+#primeChart{margin-bottom:12px}
+@media(max-width:510px){
+ #primeChart{padding:10px 6px}
+ #primeChart button{font-size:14px;padding-inline:7px}
+ #primePoints{font-size:14px}
+ #primePoints .small{font-size:12px}
+}
 #fineChart{padding:18px 22px;margin-bottom:12px}
 #fineChart .seg{margin:12px 0}
 #fineTrack{background:var(--night);color:white;margin-block:16px;border-radius:8px;overflow:hidden;padding:15px 0 18px}
@@ -367,6 +388,27 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 </figure>
 <p id="fineTally"></p>
 <p class="small">Eigene Gegenrechnung mit den übrigen Eingaben aus Band II, den gedruckten Kehrwerten und fester η(0)-Skala, vor einem möglichen Umbau. Die kleinste Bandbreite ist das Minimum von β₂, β₃ und β₄. Positive Werte allein belegen keine messbare Resonanz. Die erweiterte Formel (B32) folgt einer anderen Vorschrift.</p>
+</div></details>
+<details id="etaPrime"><summary>Wie kommt Heim bei η′(958) auf die Bandbreite 28?</summary>
+<div class="inside">
+<p>Die erweiterte Rechnung hat eine eigene Nummerierung. Beide Manuskripte geben in Tabelle IV für <strong>N = 144</strong> die theoretische Masse <strong>956,8400 MeV</strong> an. Die Bandbreite K<sub>B</sub> zählt hier mögliche Schritte in der vierten Zone.</p>
+<figure id="primeChart" class="chart">
+<div class="line"><b>Manuskript</b><div class="seg" role="group" aria-label="Manuskript">
+<button data-edition="H013">H013 · J0033</button><button data-edition="H014">H014 · J0032</button></div></div>
+<div class="line"><b>Eingaben</b><div class="seg" role="group" aria-label="Rechenweg">
+<button data-prime="formula">Formel (8c)</button><button data-prime="table_N3">N₃ = 2 aus Tabelle</button><button data-prime="printed">Druckwerte</button></div></div>
+<div class="plate" aria-live="polite">
+<div id="primeValues"><div><small>Bandbreite K<sub>B</sub></small><strong id="primeKB"></strong></div>
+<div><small>Berechnet in MeV</small><strong id="primeMass"></strong></div>
+<div><small>Abweichung in eV</small><strong id="primeDiff"></strong></div></div>
+<div class="note"><span id="primeZones"></span> · K<sub>B</sub> = <span id="primeRule"></span></div></div>
+<p id="primePath"></p>
+<div id="primePlot"><div class="line"><b>Warum ist 144 unterstrichen?</b><span class="small">Massen in MeV · Ausschnitt</span></div>
+<svg id="primeLine" viewBox="0 0 600 87" aria-hidden="true"></svg>
+<div id="primePoints"></div></div>
+<figcaption id="primeStatus"></figcaption>
+</figure>
+<p class="small">Wir vergleichen mit der theoretischen Zahl in Tabelle IV. Eine halbe letzte Stelle entspricht ±50 eV. Die Eingaben selbst sind nur mit begrenzter Genauigkeit überliefert. Die Unterstreichung prüfen wir an der vollständigen Folge und getrennt an den nach (9) zulässigen Vorgängern.</p>
 </div></details>
 <details id="eta114"><summary>Kann ein anderer Spin oder eine andere Ladung die Lücke schließen?</summary>
 <div class="inside">
@@ -961,11 +1003,47 @@ data.ground.forEach(([name,id,charges,n,t],i)=>{
   $("bars").append(b);
 });
 window.addEventListener("resize",()=>{plot();intervals()});
+let primeEdition="H013",primeMode="table_N3";
+function primeView(){
+  press("[data-edition]","edition",primeEdition);
+  press("[data-prime]","prime",primeMode);
+  const p=data.etaPrime[primeEdition][primeMode],r=p.target;
+  const kb=Number(r.K_B),diff=Number(r.difference_eV);
+  $("primeKB").textContent=de(kb,Number.isInteger(kb)?0:5);
+  $("primeKB").className=r.KB_match?"exact":"miss";
+  $("primeMass").textContent=de(r.MeV,6);
+  $("primeDiff").textContent=(diff>0?"+":"")+de(diff,1);
+  $("primeDiff").className=r.mass_match?"exact":"miss";
+  const [,,w,d]=p.x;
+  $("primeZones").textContent="Zonen ("+p.x.join(", ")+")";
+  $("primeRule").textContent=(primeMode==="formula"?"("+p.N3.slice(0,8).replace(".",",")+"… / 2) × ":"")+w+" − "+d;
+  $("primePath").textContent={
+    formula:"In der gedruckten Formel (8c) bleibt bei q = 0 ein Exponentialterm erhalten. Dadurch ändern sich die dritte und die vierte Zone.",
+    table_N3:"Wir setzen nur N₃ auf den Tabellenwert 2. Die dritte Zone setzt die Obergrenze für die vierte. Nach Abzug der belegten Schritte bleiben 28.",
+    printed:"Wir verwenden N₃ = 2 und übernehmen zusätzlich W₀, μ, α⁻¹ und α₊ als gedruckte Dezimalzahlen. "+
+      (primeEdition==="H014"?"Hier könnte allein die Rundung des gedruckten α₊ die Differenz erklären.":"Die Rundung von α₊ allein reicht hier nicht aus.")
+  }[primeMode];
+  const masses=p.points.map(point=>Number(point.MeV));
+  const min=Math.min(...masses),max=Math.max(...masses);
+  const xy=masses.map((m,i)=>[100+200*i,74-59*(m-min)/(max-min)]);
+  $("primeLine").innerHTML='<polyline fill="none" stroke="#246580" stroke-width="2.5" points="'+
+    xy.map(a=>a.join(",")).join(" ")+'"/>'+xy.map(([x,y],i)=>
+    '<circle cx="'+x+'" cy="'+y+'" r="6" stroke-width="3" stroke="'+(i===1?"#a34812":"#00698b")+
+    '" fill="'+(i===1?"white":"#00698b")+'"/>').join("");
+  $("primePoints").innerHTML=p.points.map(a=>'<div class="'+(a.passes_9?"":"invalid")+'">N = '+
+    a.N+'<strong>'+de(a.MeV,3)+'</strong><span class="small">'+(a.passes_9?"(9) erfüllt":"(9c) verletzt")+'</span></div>').join("");
+  $("primeStatus").textContent="Bei N = 144 fällt die Masse unter den bisherigen Höchstwert bei N = "+
+    r.peak_N+". Dieser Vorgänger verletzt die Grenze für Zone 3. Unter den zulässigen Vorgängern liegt das Maximum bei N = "+
+    r.peak_9_N+" und damit unter dem Wert bei 144.";
+}
+all("[data-edition]").forEach(b=>b.onclick=()=>{primeEdition=b.dataset.edition;primeView()});
+all("[data-prime]").forEach(b=>b.onclick=()=>{primeMode=b.dataset.prime;primeView()});
+primeView();
 function route(){
   const target=location.hash.slice(1);
   page(choices.some(s=>s.id===target)?target:"eta");
   if(target==="structure"||target==="eta107a")$(target).scrollIntoView();
-  if(target==="eta114"||target==="stars"||target==="raster"){$(target).open=true;$(target).scrollIntoView()}
+  if(target==="eta114"||target==="stars"||target==="raster"||target==="etaPrime"){$(target).open=true;$(target).scrollIntoView()}
 }
 window.addEventListener("hashchange",route);
 ground(0);refresh();route();

@@ -1,5 +1,15 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 65, η′(958) in Tabelle IV
+
+[Bericht](../06_docs/ETA_PRIME_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#etaPrime).
+Prüfplan 860b02f. FIND-076 trennt die beiden Fassungen und die
+Lesarten von (8c) bei festem N=144. Mazzones Schreiben und
+Mathcad-Ausgabe als S010 und S011 erfasst. FIND-077 vergleicht
+die zehn P=0-Zeilen. Die Rückrechnung der Energiestufen und des
+Intervalls für b erfolgte nach der Vorwärtsrechnung.
+Neun neue Tests, 491 bestanden.
+
 ## 14.12.2026 – Etappe 64, Verwendung des feineren Rasters
 
 [Bericht](../06_docs/ETA_GRID_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#raster).

@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist der [Vergleich der Anregerfunktionen](../06_docs/ETA_GRID_2026-12-14.md)
-aus Etappe 64 mit 75 Befundgruppen und 482 bestandenen Tests.
+Aktuell ist die [Rechnung zu η′(958)](../06_docs/ETA_PRIME_2026-12-14.md)
+aus Etappe 65 mit 77 Befundgruppen und 491 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -23,9 +23,12 @@ aus Etappe 64 mit 75 Befundgruppen und 482 bestandenen Tests.
   S. 374 mit Band I S. 297 vergleichen. Neun gedruckte Zweierblöcke.
 - [x] Rastervorschlag mit Manuskripten, GPROG, Excel und Mathcad
   vergleichen. Kein j=4 in den geprüften Programmwegen.
-- [ ] η′(958) in H013/H014 Tabelle IV bei festem N=144 prüfen.
-  K_B=28 und 956,8400 MeV gemeinsam testen. Fassung, Konstanten
-  und Ganzzahlregeln getrennt festlegen. Kein Wechsel der Ordnung.
+- [x] η′(958) in H013/H014 Tabelle IV bei festem N=144 prüfen.
+  K_B=28 mit N₃=2 reproduziert. Die Masse weicht um mindestens 128 eV ab.
+- [ ] Originalprotokolle zu N=170 und 342 suchen. Wie genau wurden b
+  und W₀ gespeichert? Was zeigen die letzten Zonen und ihre Restwerte?
+- [ ] Eine unabhängige Quelle für die Klammerung und den Faktor q
+  in Mazzones Vorschlag zu (8c) suchen.
 - [ ] Bei neuem Beleg für H003 S. 297 eine konkrete ungerade
   Ordnung und den zugehörigen f-Wert prüfen.
 - [ ] Eine historische Vergleichstabelle suchen, die Sternterme

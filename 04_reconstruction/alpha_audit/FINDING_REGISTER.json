@@ -1785,6 +1785,61 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_grid.py --check und py -3.13 -B scripts/build_eta_visual.py --check. Rationale Schranken und dezimale Gegenrechnung mit halben Ordnungen.",
       "next_check": "Ein datiertes Rechenblatt zu H003 mit ungerader neuer Ordnung, zugehöriger Anregung und begründeter Auswahl suchen."
+    },
+    {
+      "finding_id": "FIND-076",
+      "kind": "source_output_mismatch",
+      "claim": "Bei η′(958) und festem N=144 führen beide Fassungen mit N₃=2 zu K_B=31−3=28. Aus (8c) folgt N₃≈1,957186 und damit K_B≈17,315 bzw. 16,315. Alle sechs Wege verfehlen die gedruckte Masse um mehr als 50 eV.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S010",
+        "S011"
+      ],
+      "source_locator": "H013 PDF 3, 11, 13–25, 33, 36–37, 39–40, 50–51, 53 und 57–60. H014 PDF 3, 8–19, 28–29, 41–42, 44 und 48–50. S010 PDF 2–3, S011 PDF 1.",
+      "assumptions": "k=1, P=Q=κ=q=0, z=0, X=1. Je Fassung Formeln, isolierter Austausch von N₃ und Kontrolle mit vier weiteren Druckwerten. Vorzeichenwechsel nach (16). Ziel 956,8400 MeV mit halber letzter Stelle.",
+      "scope": "Die H014-Druckkontrolle verfehlt das Zentrum um 128,2 eV. Der Rundungsspielraum von α₊ genügt hier zur Überdeckung. Die H014-Formeln mit N₃=2 reproduzieren die η-Grundenergie aus S011 auf acht Nachkommastellen.",
+      "not_established": "Kein autorisiertes Erratum für (8c), keine gesicherten internen Konstanten, keine exakte Gleichheit in (11) und keine experimentelle Prüfung.",
+      "evidence_paths": [
+        "00_admin/ETA_PRIME_PLAN.md",
+        "03_notes/ETA_PRIME_SOURCES_2026-12-14.md",
+        "06_docs/ETA_PRIME_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/audit_alpha.py",
+        "scripts/audit_eta_prime.py",
+        "05_analysis/eta_prime_results.json",
+        "tests/test_eta_prime.py",
+        "scripts/build_eta_visual.py",
+        "scripts/heim_visual.html",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_prime.py --check und py -3.13 -B scripts/build_eta_visual.py --check. Vergleich mit 60 und 90 Dezimalstellen, separate Kontrolle von G, S und F.",
+      "next_check": "Nach einem weiteren Beleg für den zweiten Exponententerm in (8c) und den Wert N₃ bei anderen Ladungen suchen."
+    },
+    {
+      "finding_id": "FIND-077",
+      "kind": "own_diagnostic",
+      "claim": "Bei den zehn P=0-Zeilen treffen die Rechnungen mit N₃=2 acht Bandbreiten. Bei 170 und 342 weichen vierte Zone und Energiestufen um genau eins ab. Ein Vergleich mit dem ungefilterten bisherigen Maximum erfasst alle vier Unterstreichungen und die sechs übrigen Zeilen.",
+      "source_ids": [
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H013 PDF 17, 21–25, 39–40, 53. H014 PDF 15–19, 44. (9), (14d–e), (16), Tabelle IV.",
+      "assumptions": "Vergleich ab N=1 mit und ohne Filter (9) bei den Vorgängern. Zusätzliche Rückrechnung mit N₃=2 und einer gemeinsamen Stufe von 9,28718 keV innerhalb einer halben letzten Stelle. Beim Intervall für b bleiben u,v,w und W₀ aus der Formel fest.",
+      "scope": "Mit Filter (9) stimmen sechs Markierungsentscheidungen. Die Massenintervalle für 323 und 342 erzwingen bei ±50 eV unvereinbare Stufen. Bei ±100 eV gibt es eine Schnittmenge für alle zehn Zeilen.",
+      "not_established": "Die Rückrechnung ist nachträglich. Sie bestimmt weder die historische Rundungs- und Filterreihenfolge noch einen unabhängig begründeten Ersatz für b. Keine empirische Zuordnung.",
+      "evidence_paths": [
+        "00_admin/ETA_PRIME_PLAN.md",
+        "03_notes/ETA_PRIME_SOURCES_2026-12-14.md",
+        "06_docs/ETA_PRIME_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "scripts/audit_alpha.py",
+        "scripts/audit_eta_prime.py",
+        "05_analysis/eta_prime_results.json",
+        "tests/test_eta_prime.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_prime.py --check. Exakte Brüche für die Skalenintervalle und dezimale Grenzen für b.",
+      "next_check": "Rechenprotokolle zu 170 und 342 auf gespeicherte Stellen von b und W₀, letzte Restwerte und Anwendung von (9) prüfen."
     }
   ]
 }

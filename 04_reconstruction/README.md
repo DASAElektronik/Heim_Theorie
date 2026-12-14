@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 64 vom 14.12.2026
+## Stand nach Etappe 65 vom 14.12.2026
+
+Die [Eingaben zu η′(958)](alpha_audit/eta_prime_inputs.json) trennen
+H013 und H014. Die [Auswertung](../06_docs/ETA_PRIME_2026-12-14.md)
+verwendet S010 und S011 als Gegenproben.
 
 Der [Vergleich der Anregerfunktionen](../06_docs/ETA_GRID_2026-12-14.md)
 verwendet unveränderte H004-Eingaben und den Rastervorschlag aus H003.

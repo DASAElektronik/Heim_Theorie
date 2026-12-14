@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Erweiterte η′-Rechnung vom 14.12.2026
+
+[Etappe 65](../03_notes/ETA_PRIME_SOURCES_2026-12-14.md) vergleicht
+H013 und H014 mit zwei Dokumenten von Javier Mazzone. S010 schlägt
+einen Faktor q vor. S011 gibt einen Vergleichswert für η bei N=0.
+
 ## Anregerfunktionen vom 14.12.2026
 
 [Etappe 64](../03_notes/ETA_GRID_SOURCES_2026-12-14.md) vergleicht
@@ -406,6 +412,8 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | S007 | Nachlassbericht | Holger-Detlef Klein, Der Nachlass des Physikers Burkhard Heim, Northeimer Jahrbuch 2012 | https://burkhardheim.de/media/f/6ba56817-3265-5680-be07-3675c7a0f7a2 | Druck 127–128, 137, 143. Übersicht und Hinweise, keine Einsicht in die Kartons |
 | S008 | Archivfotos | Heim Unterlagen Northeim Fotos | https://burkhardheim.de/media/f/0c116ab4-3936-50f3-b36e-87efa12a2b14 | PDF 42, Foto der Bestandsübersicht. Ergänzt S007 |
 | S009 | Sekundärquelle | I. von Ludwiger, The Physics of Burkhard Heim and its Applications to Space Propulsion, Brighton 2001, M0046 | https://burkhardheim.de/media/f/1cebefc0-8bc4-5572-baa0-15fef52355c9 | PDF 1, 33–36. Tabellen 3a und 3b mit DESY-Zuschreibung |
+| S010 | Sekundärquelle | Javier Mazzone, Schreiben vom 17.11.2009 zu N₃ | https://burkhardheim.de/media/f/3048da6e-e831-5367-81ae-0771f7f12a67 | PDF 1–3. (8c) und offener Korrekturvorschlag mit q |
+| S011 | Sekundärquelle | Javier Mazzone, Heim Mass Calculator 1989, Mathcad-Ausgabe v1.0 vom 06.10.2009 | https://burkhardheim.de/media/f/fa7448a9-d0a9-5139-907e-fc08f40e940d | PDF 1. Konstanten, Grundzustand und W₀ |
 
 ## Messdaten und Referenzen
 

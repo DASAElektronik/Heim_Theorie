@@ -1,12 +1,13 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 64
+## Aktuelle Anschlussfragen nach Etappe 65
 
-Stand vom 14.12.2026 nach dem [Vergleich der Raster](../06_docs/ETA_GRID_2026-12-14.md).
+Stand vom 14.12.2026 nach der [η′-Rechnung](../06_docs/ETA_PRIME_2026-12-14.md).
 
-- Welche Fassung von (14) reproduziert für η′(958) in Tabelle IV
-  gleichzeitig N=144, K_B=28 und die gedruckte Masse? Lässt sich
-  die Unterstreichung mit den vorangehenden Werten prüfen?
+- Welche internen Werte von b und W₀ sowie welche letzten Zonen
+  sind für 170 und 342 belegt? In welcher Reihenfolge wurden (9)
+  und (14d) geprüft? Gibt es einen Beleg für die Vermutung aus S010
+  zum Faktor q in (8c)?
 - Gibt es eine Rechnung zu H003 S. 297 mit einer ungeraden neuen
   Ordnung? Welche Vergleichstabelle benennt die ursprünglichen
   Messwerte zu den Sternchen?

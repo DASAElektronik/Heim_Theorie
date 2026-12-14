@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 64 vom 14.12.2026
+## Aktuell · Etappe 65 vom 14.12.2026
+
+[η′(958) bei N=144](../06_docs/ETA_PRIME_2026-12-14.md) ·
+[Interaktiver Vergleich](../07_outputs/Heims_Theorie.html#etaPrime) ·
+[Quellen](../03_notes/ETA_PRIME_SOURCES_2026-12-14.md).
+77 Befundgruppen, 491 Tests bestanden.
+
+- FIND-076 reproduziert 28 mit N₃=2. (8c) gibt einen anderen Wert.
+  S010 erwägt einen Faktor q. H014 mit N₃=2 trifft Mazzones
+  Grundzustand S011. Die η′-Masse liegt in allen sechs Rechnungen
+  außerhalb der halben letzten Stelle. Eingaberundung bleibt relevant.
+- FIND-077 rekonstruiert alle Unterstreichungen durch das bisherige
+  Maximum ohne Filter (9). Bei N=170 und 342 weicht die Bandbreite
+  um eins ab. Das aus den Zeilen abgeleitete Intervall für b ist
+  eine nachträgliche Diagnose.
+- [Nächster Schritt](TODO.md) sind Originalbelege zu b, W₀ und den
+  letzten Zonenentscheidungen. Die beiden Scans bleiben getrennt.
+
+## Verlauf · Etappe 64 vom 14.12.2026
 
 [Die drei Raster](../06_docs/ETA_GRID_2026-12-14.md) ·
 [Zwischenpunkte](../07_outputs/Heims_Theorie.html#raster) ·
