@@ -1,8 +1,13 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 65
+## Aktuelle Anschlussfragen nach Etappe 68
 
-Stand vom 14.12.2026 nach der [η′-Rechnung](../06_docs/ETA_PRIME_2026-12-14.md).
+Stand vom 14.12.2026 nach dem [Vergleich mit S012](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md).
+
+- Wie ändert sich die Auswahl, wenn (9) vor dem Massenvergleich
+  geprüft wird? Welche Ladungsspalten ergeben sich für Ξ im Original?
+- Auf welchen Zeitwerten beruhen die Angaben 15 und 8 zu den
+  engeren Fehlergrenzen in der README von S012?
 
 - Welche internen Werte von b und W₀ sowie welche letzten Zonen
   sind für 170 und 342 belegt? In welcher Reihenfolge wurden (9)

@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 65 vom 14.12.2026
+## Aktuell · Etappen 66–68 vom 14.12.2026
+
+[Bericht](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md) ·
+[Ansicht](../07_outputs/Resonanzvergleich.html) ·
+[Quellen](../03_notes/WESSEL_SOURCES_2026-12-14.md).
+81 Befundgruppen, 503 Tests bestanden.
+
+- FIND-078 bestätigt den additiven Ladungsbeitrag an J0060, S. 704–709.
+- FIND-079 und FIND-080 reproduzieren alle 181 Klassifikationen
+  aus S012. Mit erweiterten inneren Grenzen wechseln 9 Mesonen,
+  die Baryonen bleiben unverändert. Die vierte Grenze erklärt die
+  Differenz von 36 bei Σ(3000)⁻. Negative Bandbreiten bleiben offen.
+- FIND-081 ergibt 17 von 18 Lebensdauern innerhalb Faktor drei und
+  13 von 18 innerhalb zwölf Prozent. Die engeren README-Zahlen
+  lassen sich mit der geprüften Referenzliste nicht bestätigen.
+- [Nächster Schritt](TODO.md) ist eine Prüfung der Kandidaten vor
+  der Zielauswahl und der offenen Vorzeichenfragen am Original.
+
+## Verlauf · Etappe 65 vom 14.12.2026
 
 [η′(958) bei N=144](../06_docs/ETA_PRIME_2026-12-14.md) ·
 [Interaktiver Vergleich](../07_outputs/Heims_Theorie.html#etaPrime) ·

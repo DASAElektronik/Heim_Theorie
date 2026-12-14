@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 65 vom 14.12.2026
+## Stand nach Etappe 68 vom 14.12.2026
+
+Der [Vergleichsdatensatz](alpha_audit/wessel_inputs.json) enthält
+die Zielwerte und Prüfwerte zu 181 Resonanzzuständen und die 21
+Grundzustände des Ports S012. [Quellen](../03_notes/WESSEL_SOURCES_2026-12-14.md)
 
 Die [Eingaben zu η′(958)](alpha_audit/eta_prime_inputs.json) trennen
 H013 und H014. Die [Auswertung](../06_docs/ETA_PRIME_2026-12-14.md)

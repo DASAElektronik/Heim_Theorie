@@ -1,5 +1,14 @@
 # Fortschritt
 
+## 14.12.2026 – Etappen 66–68, Originalbeleg und Vergleich mit S012
+
+[Bericht](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md) ·
+[Grafik](../07_outputs/Resonanzvergleich.html). Plan 8ced6ef.
+J0060 als H021 mit Seitenbildern geprüft. Eigene Rechnung für die
+Suchgrenzen und bei festem N. Die Öffnung der vierten Grenze ist
+eine nachträgliche Zusatzprobe. 21 Grundgewichte und 18 Zeitwerte
+kontrolliert. FIND-078 bis FIND-081. Zwölf neue Tests, 503 bestanden.
+
 ## 14.12.2026 – Etappe 65, η′(958) in Tabelle IV
 
 [Bericht](../06_docs/ETA_PRIME_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#etaPrime).

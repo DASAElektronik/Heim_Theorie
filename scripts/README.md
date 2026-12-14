@@ -1,8 +1,10 @@
 # Skripte
 
-## Prüfstand nach Etappe 65 vom 14.12.2026
+## Prüfstand nach Etappe 68 vom 14.12.2026
 
-491 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+503 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
+Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell
@@ -22,20 +24,30 @@ py -3.13 -B scripts/audit_meson_stars.py --check
 py -3.13 -B scripts/audit_eta_grid.py --check
 py -3.13 -B scripts/audit_eta_prime.py --check
 py -3.13 -B scripts/build_eta_visual.py --check
+py -3.13 -B scripts/audit_resonance_search.py --check
+py -3.13 -B scripts/audit_extended_lifetimes.py --check
+py -3.13 -B scripts/build_resonance_view.py --check
 ```
 
 Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
 der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
 
-Für eine neue Ausgabe der letzten acht Dateien in derselben Reihenfolge
+Für eine neue Ausgabe der letzten elf Dateien in derselben Reihenfolge
 jeweils `--write` verwenden. `heim_visual.html` ist die Vorlage.
 Die fertige [HTML-Datei](../07_outputs/Heims_Theorie.html) direkt im
 Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 
-### Rechner der Etappen 40–65
+Die [zweite Ansicht](../07_outputs/Resonanzvergleich.html) liest beim
+Erzeugen die Ergebnisse von Resonanzsuche und Lebensdauern ein.
+
+### Rechner der Etappen 40–68
 
 | Skript | Prüfbereich |
 |---|---|
+| `heim_extended.py` | Gemeinsame Formeln des Vergleichs mit S012 einschließlich der additiven Ladungsmasse |
+| `audit_resonance_search.py` | 181 Zustände, Suchgrenzen und feste Vorwärtsrechnung |
+| `audit_extended_lifetimes.py` | 18 positive Zeitreferenzen und die zwei Varianten in b₂ |
+| `build_resonance_view.py` | Offline-Ansicht aus `resonance_view.html` und den beiden Ergebnisdateien |
 | `audit_eta_prime.py` | Tabelle IV bei N=144, sechs Rechenwege und Gegenproben an zehn P=0-Zeilen |
 | `audit_eta_grid.py` | Alle Zwischenpunkte des feinen η-Rasters, Zonenvergleich und Ordnungsprüfung |
 | `audit_meson_stars.py` | Sternpaare der Mesonen, historische Kontrollen und feineres η-Raster aus Band I |

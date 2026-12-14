@@ -7,10 +7,15 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist die [Rechnung zu η′(958)](../06_docs/ETA_PRIME_2026-12-14.md)
-aus Etappe 65 mit 77 Befundgruppen und 491 bestandenen Tests.
+Aktuell ist der [Vergleich mit S012](../06_docs/RESONANCE_CROSSCHECK_2026-12-14.md)
+aus den Etappen 66–68 mit 81 Befundgruppen und 503 bestandenen Tests.
 
 ### Offene nächste Aufgaben
+
+- [x] J0060, alle 36 Mesonen-, 145 Baryonen- und 18 Zeitvergleiche prüfen.
+- [ ] Erreichbare Intervalle und (9) vor der Auswahl je Q anwenden.
+- [ ] Vorzeichen der Ξ-Spalten und negative K_B am Original prüfen.
+- [ ] Bezugsdaten für die engeren Zeitangaben des Vergleichsprojekts klären.
 
 - [x] η(6) und η(373) mit festem N aus (108–110) prüfen.
 - [x] η(21) mit den erreichbaren Programmzweigen aus H015 und H010

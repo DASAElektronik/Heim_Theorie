@@ -1840,6 +1840,110 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_prime.py --check. Exakte Brüche für die Skalenintervalle und dezimale Grenzen für b.",
       "next_check": "Rechenprotokolle zu 170 und 342 auf gespeicherte Stellen von b und W₀, letzte Restwerte und Anwendung von (9) prüfen."
+    },
+    {
+      "finding_id": "FIND-078",
+      "kind": "source_definition",
+      "claim": "In Band IV steht die Ladungsmasse als M_q=qμ₋ außerhalb des μ₊-Terms. Mit (192) folgt M_q=4qμα₋.",
+      "source_ids": [
+        "H021",
+        "S012"
+      ],
+      "source_locator": "H021 Druck 704, 705 und 709 / PDF 5, 6 und 10. S012 formulae.py, Zeilen 673–689.",
+      "assumptions": "Index ± in (192) nach dem Text und der ausgeschriebenen Summe auf S. 709 gelesen.",
+      "scope": "Primärbeleg für die additive Behandlung in dieser Fassung. Im Programm q als Betrag.",
+      "not_established": "Keine Datierung anderer Fassungen und keine Entscheidung über den Faktor in N₃.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_CROSSCHECK_PLAN.md",
+        "03_notes/WESSEL_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_CROSSCHECK_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_extended_comparison.py"
+      ],
+      "reproduction": "Die drei im Quellenblatt genannten Seitenbilder und den Ausdruck für den Ladungsanteil vergleichen.",
+      "next_check": "Überlieferung des Terms bis zur IGW-Fassung im Einzelnen vergleichen."
+    },
+    {
+      "finding_id": "FIND-079",
+      "kind": "own_diagnostic",
+      "claim": "Bei 36 Mesonenzuständen steigt die Zahl der Zuordnungen z=0 von 5 auf 12, wenn die zweite und dritte Suchgrenze durch die Kapazitäten der vorhergehenden Zonen ersetzt werden. Vier der zwölf bestehen zusätzlich (9b–d) und die Restprüfung.",
+      "source_ids": [
+        "S012",
+        "H013",
+        "H014"
+      ],
+      "source_locator": "S012 meson_z0_classification.txt Zeilen 11–46 und resonance_z0_classify_k1.py. H013 PDF 17, 25 und 53. H014 PDF 19 und 44.",
+      "assumptions": "Gleiche Ziele, Standardkonstanten und Bewertungsfunktion. Erste und letzte Suchgrenze bleiben im Hauptvergleich fest.",
+      "scope": "Alle 36 Klassifikationen und Abstände auf Druckgenauigkeit nachgerechnet. 8 Zugewinne und 1 Verlust. Bei festem N und Familienannahmen passen Masse und Bandbreite sechsmal.",
+      "not_established": "Die Klassifikation ist keine Vorhersage des Spins. Keine Prüfung von (9a) oder empirischer Teilchenidentität.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_CROSSCHECK_PLAN.md",
+        "03_notes/WESSEL_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_CROSSCHECK_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_extended_comparison.py",
+        "scripts/audit_resonance_search.py",
+        "05_analysis/resonance_search_results.json",
+        "scripts/build_resonance_view.py",
+        "scripts/resonance_view.html",
+        "07_outputs/Resonanzvergleich.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_search.py --check",
+      "next_check": "Kandidaten innerhalb der zulässigen Restintervalle vor dem Vergleich der Massen prüfen."
+    },
+    {
+      "finding_id": "FIND-080",
+      "kind": "own_diagnostic",
+      "claim": "Bei den 145 Baryonenzuständen bleiben 26 Zuordnungen z=0 unter Erweiterung der beiden inneren Suchgrenzen erhalten. Bei Σ(3000)⁻ begrenzt die vierte Zone K_B auf mindestens −49 gegenüber −85 in der Tabelle.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 baryon_z0_classification.txt Zeilen 10–154 und resonance_wscan_baryons.py Zeilen 40–185. H013 (9d) und (16).",
+      "assumptions": "Ladungszuordnung des Vergleichsprojekts. Nachträgliche Zusatzprobe ohne feste vierte Grenze, gleicher Suchfehler je Q.",
+      "scope": "Der Zusatzlauf erreicht bei Σ(3000)⁻ etwa −85,305 und verletzt (9d). Bei festem N scheitern 42 letzte Zonen an einem Rest über eins.",
+      "not_established": "Keine Berechtigung negativer Bandbreiten und keine eindeutige historische Vorschrift für Restwerte über eins.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_CROSSCHECK_PLAN.md",
+        "03_notes/WESSEL_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_CROSSCHECK_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_extended_comparison.py",
+        "scripts/audit_resonance_search.py",
+        "05_analysis/resonance_search_results.json",
+        "scripts/build_resonance_view.py",
+        "scripts/resonance_view.html",
+        "07_outputs/Resonanzvergleich.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_search.py --check",
+      "next_check": "Die Ladungskonvention bei Ξ und negative Bandbreiten direkt an den Originaltabellen prüfen."
+    },
+    {
+      "finding_id": "FIND-081",
+      "kind": "positive_reproduction",
+      "claim": "Von 18 positiven Zeitreferenzen im Port liegen 17 innerhalb Faktor drei. Wird c/ω nur an beiden Stellen von b₂ auf 1 gesetzt, bleiben 16. Höchstens 12 Prozent Abstand erreichen jeweils 13 Fälle.",
+      "source_ids": [
+        "S012"
+      ],
+      "source_locator": "S012 particle.py 100–120, lifetime.py 42–423, MANUSCRIPT_FINDINGS.md Abschnitt 10, README 1638–1675.",
+      "assumptions": "Grundzustände mit Port-Rundung und Standardkonstanten. Vier Δ-Einträge mit gleichem Zeitbezug. Direkte Verhältnisprüfung.",
+      "scope": "Die Zählung für Faktor drei stimmt überein. Für 12 und 1 Prozent ergeben sich 13 und 7 gegenüber 15 und 8 in der README.",
+      "not_established": "Keine aktualisierte Datenauswahl oder unabhängige Bestätigung der physikalischen Gültigkeit.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_CROSSCHECK_PLAN.md",
+        "03_notes/WESSEL_SOURCES_2026-12-14.md",
+        "06_docs/RESONANCE_CROSSCHECK_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_inputs.json",
+        "scripts/heim_extended.py",
+        "tests/test_extended_comparison.py",
+        "scripts/audit_extended_lifetimes.py",
+        "05_analysis/extended_lifetime_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_extended_lifetimes.py --check",
+      "next_check": "Ursprung der engeren Prozentangaben und zugehörige Referenzfassung klären."
     }
   ]
 }

@@ -4,6 +4,11 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Original und Programmvergleich vom 14.12.2026
+
+[Etappen 66–68](../03_notes/WESSEL_SOURCES_2026-12-14.md) prüfen
+den Ladungsbeitrag in H021 und die Resonanz- und Zeitrechnung in S012.
+
 ## Erweiterte η′-Rechnung vom 14.12.2026
 
 [Etappe 65](../03_notes/ETA_PRIME_SOURCES_2026-12-14.md) vergleicht
@@ -398,6 +403,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | H018 | B. Heim, Typoskript J0023 | Zur Beschreibung der Elementarkorpuskeln, Schlussblatt 25.2.1982 | https://burkhardheim.de/media/f/edcd2fc8-6f47-5347-aebf-34c5d96148be | PDF 1–3 und 8, Kopplungspaar wie GINIT |
 | H019 | B. Heim, Typoskript J0043 mit Annotationen | Zur Beschreibung der Elementarkorpuskeln, Schlussblatt 25.2.1982 | https://burkhardheim.de/media/f/19926377-7432-5079-9177-d2a5553c36aa | PDF 1–3, 5 und 8, Kopplungspaar wie H004. Reihenfolge der Bearbeitungen offen |
 | H020 | B. Heim, Typoskript J0031, undatiert | Bemerkungen zu Elementarstrukturen der Materie Band II | https://burkhardheim.de/media/f/002abef9-302c-5d47-80f6-3f428b518ad8 | Insbesondere Druck 30 / PDF 32 zum empirischen Ursprung von (111) |
+| H021 | Burkhard Heim, Typoskript J0060 | Synmetronik der Welt, Band IV, Kapitel XII | https://burkhardheim.de/media/f/69aed247-b7d3-57f4-872f-f81b5680b035 | Druck 704, 705 und 709, PDF 5, 6 und 10. Additive Ladungsmasse |
 
 ## Einordnung und Rekonstruktion
 
@@ -414,6 +420,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | S009 | Sekundärquelle | I. von Ludwiger, The Physics of Burkhard Heim and its Applications to Space Propulsion, Brighton 2001, M0046 | https://burkhardheim.de/media/f/1cebefc0-8bc4-5572-baa0-15fef52355c9 | PDF 1, 33–36. Tabellen 3a und 3b mit DESY-Zuschreibung |
 | S010 | Sekundärquelle | Javier Mazzone, Schreiben vom 17.11.2009 zu N₃ | https://burkhardheim.de/media/f/3048da6e-e831-5367-81ae-0771f7f12a67 | PDF 1–3. (8c) und offener Korrekturvorschlag mit q |
 | S011 | Sekundärquelle | Javier Mazzone, Heim Mass Calculator 1989, Mathcad-Ausgabe v1.0 vom 06.10.2009 | https://burkhardheim.de/media/f/fa7448a9-d0a9-5139-907e-fc08f40e940d | PDF 1. Konstanten, Grundzustand und W₀ |
+| S012 | Sekundärquelle und numerische Rekonstruktion | Michael Wessel, Heim’s Mass Formula — Inspected, Git 887848b | https://github.com/lambdamikel/heim-mass-formula-reconsidered/tree/887848bf39902f4c40bf82693da422f9faa2e479 | Tabellen, Suchläufe, Grundzustände und Zeitreferenzen. Vergleich mit eigener Umsetzung |
 
 ## Messdaten und Referenzen
 

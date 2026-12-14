@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heims Theorie · Resonanzvergleich</title>
+<style>
+:root{--ink:#0b233d;--sea:#00698b;--cyan:#7ee1ff;--gold:#ffbc69;--paper:#f5f8fa;--rule:#ccdce5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+main,header>div,footer{margin:auto;width:min(94%,1060px)}
+header{background:white;border-bottom:1px solid var(--rule)}
+header>div,nav,.line,.brand,.pick,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header>div,.line{justify-content:space-between}.brand{font:600 23px Cambria,Georgia,serif;padding-block:14px}
+.brand svg{height:39px;width:36px}button,select{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #adc1ce;border-radius:6px;min-height:40px;padding:6px 12px}
+button:hover,select:hover{color:var(--sea);border-color:var(--sea)}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;color:#485d70;padding:19px 6px}
+nav button[aria-pressed=true]{color:var(--sea);border-color:currentColor;font-weight:600}
+:focus-visible{outline:3px solid #c05000;outline-offset:3px}
+h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(30px,4vw,47px)/1.12 Cambria,Georgia,serif;letter-spacing:-.02em}
+h2{font-size:25px}h1{margin-top:30px}
+#lede{color:#405974;max-width:76ch;margin:10px 0 23px}
+.pick{gap:7px}select{max-width:100%;font-weight:600}.pick button{padding-inline:14px}
+#detail{background:white;border:1px solid var(--rule);border-radius:11px;overflow:hidden;margin-top:12px}
+.band{padding:18px 24px;color:white;background:var(--ink)}
+#reference{color:#c3dfec}.legend{gap:20px;font-size:14px;justify-content:center}
+.legend i{display:inline-block;width:10px;height:10px;background:var(--tint);margin-right:7px}
+#plot{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 12px;column-gap:5%}
+.zone{text-align:center}.bars{height:150px;display:flex;gap:6%;justify-content:center;align-items:end;border-bottom:1px solid #53718b;
+background:repeating-linear-gradient(to top,transparent 0 29px,#ffffff15 29px 30px)}
+.bars span{width:24%;background:repeating-linear-gradient(to top,var(--tint) 0 4px,transparent 4px 5px);position:relative}
+.bars b{position:absolute;left:50%;bottom:100%;color:var(--tint);transform:translateX(-50%);font-size:15px}
+.zone small{display:block;color:#c3dfec;margin-top:5px}
+table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:12px 14px;border-bottom:1px solid var(--rule)}th{font-weight:600}th:first-child{text-align:left}
+thead{color:#4a6078;font-size:14px;background:#edf4f8}.ok{color:#006353}.bad{color:#993d0a}
+#note{padding:16px 21px;max-width:92ch}.small,footer{color:#49627a;font-size:14px}.small{margin-top:12px;max-width:93ch}
+footer{padding-block:24px}a{color:var(--sea)}[hidden]{display:none!important}
+#lifetimes{background:white;border:1px solid var(--rule);border-radius:10px;padding:18px 22px}
+#lifetimes .line{margin-bottom:16px}.clock{display:grid;grid-template-columns:100px 1fr 106px;gap:12px;align-items:center;min-height:29px}
+.clock strong{text-align:right;font-size:14px}.clock div{height:29px;position:relative;border-bottom:1px solid #eef2f6;
+background:linear-gradient(to right,transparent 8.71%,#ddf2f3 8.71% 24.62%,transparent 24.62%)}
+.clock div:before{content:"";position:absolute;left:16.667%;height:100%;border-left:1px solid #43858d}
+.clock i{position:absolute;width:10px;height:10px;border-radius:50%;background:currentColor;top:50%;transform:translate(-50%,-50%)}
+.clock .ticks{background:none;color:#49627a;font-size:12px}.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:last-child{transform:translateX(-100%)}.ticks:before{display:none}
+@media(max-width:770px){
+ header>div{gap:0}.brand{padding-bottom:2px}nav button{padding:10px 2px;font-size:15px}
+ td,th{padding:10px 6px}table{font-size:14px}.band{padding:14px 10px}#plot{column-gap:2%}
+}
+@media(max-width:620px){
+ nav{gap:10px}nav button{font-size:14px}h1{margin-top:20px}.legend{gap:9px;font-size:12px}
+ #plot{grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:9px}
+ .bars{height:114px}.bars b{font-size:13px}.bars span{max-height:90px}
+ thead{display:none}tbody{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ tr,td,th{display:block;text-align:left}th,td{font-size:14px;padding:7px 4px;text-align:center!important}
+ td:before{content:attr(data-label);display:block;font-size:12px;color:#49627a}td{min-height:56px}
+ #note{padding:12px}#lifetimes{padding:12px 8px}.clock{grid-template-columns:57px 1fr 70px;gap:4px;font-size:13px}
+ .clock strong{font-size:12px}.ticks span:nth-child(odd){display:none}
+}
+</style></head>
+<body><header><div><div class="brand"><!--LOGO-->Heims Theorie</div>
+<nav aria-label="Ansicht"><button data-mode="mesons">Mesonen</button><button data-mode="baryons">Baryonen</button><button data-mode="life">Lebensdauern</button></nav>
+</div></header>
+<main><h1 id="heading"></h1><p id="lede"></p>
+<section id="search">
+<div class="line"><div class="pick"><button id="back" aria-label="Voriger Zustand">‹</button><select aria-label="Zustand" id="state"></select><button id="next" aria-label="Nächster Zustand">›</button></div>
+<label><input type="checkbox" id="free"> Auch die vierte Grenze öffnen</label></div>
+<div id="detail" aria-live="polite">
+<figure class="band"><div class="line"><h2 id="particle"></h2><span id="reference"></span></div>
+<div id="plot" aria-hidden="true"></div><figcaption class="legend"></figcaption></figure>
+<table><thead><tr><th>Rechenweg</th><th>Q / κ</th><th>Zonen</th><th>K<sub>B</sub></th><th>ΔM in MeV</th><th>|Δf| &lt; 0,05</th><th>Grenzen</th></tr></thead><tbody id="results"></tbody></table>
+<p id="note"></p></div>
+<p class="small">Die beiden Suchen verwenden Heims Tabellenmasse und Bandbreite als Zielwerte. Die Rechnung mit festem N wählt die Zonen aus der Anregung der Grundfamilie. Die Spalte „Grenzen“ prüft (9b–d) und das Restintervall von (16). ΔM ist die berechnete Masse abzüglich des Tabellenwerts.</p>
+<p class="small">Nachbildung des Vergleichsprojekts mit seinen Standardkonstanten. Die Klasse z = 0 bezeichnet hier einen kleinen Abstand zwischen rückgerechneter und erwarteter Anregung. Sie bleibt eine rechnerische Zuordnung.</p>
+</section>
+<section id="life" hidden>
+<div id="lifetimes"><div class="line"><h2>Berechnung geteilt durch Referenzwert</h2>
+<label>c/ω in b₂ <select id="ratio"><option value="0.75">¾</option><option value="1.0">1</option></select></label></div>
+<div id="dots"></div></div>
+<p class="small">Die senkrechte Linie steht für exakte Übereinstimmung. Der helle Streifen reicht von einem Drittel bis zum Dreifachen des Referenzwerts. Gleiche Abstände bedeuten gleiche Faktoren. Die 18 Referenzwerte stammen aus der Vergleichsrechnung von Michael Wessel.</p>
+</section></main>
+<footer>14. Dezember 2026 · <a href="https://github.com/lambdamikel/heim-mass-formula-reconsidered/tree/887848bf39902f4c40bf82693da422f9faa2e479">Vergleichsprojekt auf GitHub</a></footer>
+<script>
+const data=/*DATA*/null, $=id=>document.getElementById(id);
+const fmt=(x,n=0)=>x.toLocaleString("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n});
+const colors=["#7ee1ff","#ffbc69","#f3f6ff"],names=["Original","Erweitert","Festes N"];
+document.querySelector(".legend").innerHTML=names.map((s,i)=>'<span><i style="--tint:'+colors[i]+'"></i>'+s+'</span>').join("");
+let group,rows;
+function show(){
+ const entry=rows[$("state").selectedIndex],m=$("free").checked?"free_last":"expanded";
+ const info=data.states.summary[group],which=group==="mesons"?"Mesonen":"Baryonen";
+ $("heading").textContent=which+" im Vergleich";
+ $("lede").textContent="Die ursprüngliche Suche ordnet "+info.default.z0+" von "+info.total+" Zuständen der Klasse z = 0 zu. Mit erweitertem Suchbereich sind es "+info[m].z0+". Davon erfüllen "+info[m].z0_and_9bcd+" die geprüften Zonengrenzen.";
+ const set=[entry.default,entry[m],entry.family];
+ $("particle").textContent=entry.name+"   ·   N = "+entry.N;
+ $("reference").textContent="Tabelle   "+fmt(entry.target_mass,4)+" MeV   ·   K_B = "+fmt(entry.target_kb);
+ const high=Math.max(1,...set.flatMap(s=>s.x||[]));
+ $("plot").innerHTML=["u","v","w","d"].map((n,j)=>'<div class="zone"><div class="bars">'+set.map((s,i)=>'<span style="--tint:'+colors[i]+';height:'+(s.x?83*s.x[j]/high:0)+'%"><b>'+(s.x?s.x[j]:"–")+'</b></span>').join("")+'</div><small>Zone '+(j+1)+' · '+n+'</small></div>').join("");
+ const labels=["Q / κ","Zonen","K_B","ΔM · MeV","|Δf| < 0,05","Grenzen"];
+ $("results").innerHTML=set.map((s,i)=>{
+  const cells=[s.Q+" / "+s.kappa,s.x?s.x.join(" "):"–",s.x?fmt(s.kb,Number.isInteger(s.kb)?0:3):"–",s.x?fmt(s.mass-entry.target_mass,4):"–",i===2?"–":s.z0?"ja":"nein",!s.x?"Lücke":!s.reachable?"Rest":s.failed.join(", ")||"erfüllt"];
+  return "<tr><th>"+names[i]+"</th>"+cells.map((v,j)=>'<td data-label="'+labels[j]+'" class="'+(j===5?(v==="erfüllt"?"ok":"bad"):"")+'">'+v+'</td>').join("")+'</tr>';
+ }).join("");
+ const [a,b,c]=set;
+ let msg=a.z0!==b.z0?"Die Zuordnung wechselt von "+(a.z0?"z = 0 zu z ≠ 0.":"z ≠ 0 zu z = 0."):"Die Zuordnung bleibt bei "+(b.z0?"z = 0.":"z ≠ 0.");
+ if(entry.k===1&&entry.N===144)msg+=" Die zweite Zone braucht den Suchindex 34. Die ursprüngliche Grenze liegt bei 32.";
+ if(entry.name==="Σ(3000)⁻")msg+=" Bei höchstens 49 Schritten in der vierten Zone ist die gedruckte Bandbreite −85 unerreichbar.";
+ msg+=!c.x?" Bei festem N bleibt ein Rest von "+fmt(c.delta,4)+". Für einen Rest über eins gibt es keine nichtnegative vierte Zone.":c.x.join()===b.x.join()?" Bei festem N ergibt sich dieselbe Besetzung wie in der erweiterten Suche.":" Bei festem N ergibt sich eine andere Besetzung als in der erweiterten Suche.";
+ $("note").textContent=msg;
+}
+function times(){
+ const current=data.times[$("ratio").value];
+ $("heading").textContent="Lebensdauern im Vergleich";
+ $("lede").textContent=current.counts.within_3+" von 18 berechneten Lebensdauern liegen innerhalb eines Faktors drei. Bei "+current.counts.within_12_percent+" beträgt der Abstand höchstens zwölf Prozent.";
+ const symbols=["μ⁻","η","K⁺","K⁰","π±","π⁰","Λ","Ω⁻","n","Ξ⁰","Ξ⁻","Σ⁺","Σ⁰","Σ⁻","Δ⁺⁺","Δ⁺","Δ⁰","Δ⁻"];
+ $("dots").innerHTML='<div class="clock"><span></span><div class="ticks">'+["0,1","1","10","100","1.000","10.000","100.000"].map((v,i)=>'<span style="left:'+100*i/6+'%">'+v+'</span>').join("")+'</div></div>'+current.rows.map((r,i)=>'<div class="clock"><span>'+symbols[i]+'</span><div><i class="'+(r.within_3?"ok":"bad")+'" style="left:'+(1+Math.log10(r.ratio))*100/6+'%"></i></div><strong>'+fmt(r.ratio,r.ratio>100?0:4)+' ×</strong></div>').join("");
+}
+function route(){
+ group=location.hash.slice(1);
+ if(!["baryons","life"].includes(group))group="mesons";
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===group));
+ $("search").hidden=group==="life";$("life").hidden=group!=="life";
+ if(group==="life")return times();
+ rows=data.states.rows.filter(r=>r.k===(group==="mesons"?1:2));
+ $("state").replaceChildren(...rows.map(r=>new Option(r.name+" · N = "+r.N)));
+ $("state").selectedIndex=rows.findIndex(r=>r.name===(group==="mesons"?"η'(958)":"Σ(3000)⁻"));
+ show();
+}
+function move(step){$("state").selectedIndex=($("state").selectedIndex+step+rows.length)%rows.length;show()}
+$("back").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("state").onchange=show;$("free").onchange=show;$("ratio").onchange=times;
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>location.hash=b.dataset.mode);
+window.addEventListener("hashchange",route);route();
+</script></body></html>
