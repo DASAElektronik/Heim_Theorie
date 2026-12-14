@@ -1,5 +1,17 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 82, Grenze der zweiten Zone
+
+[Prüfplan](K0_TRANSFER_PLAN.md) in `17133c7` ·
+[Herleitung](../06_docs/K0_TRANSFER_2026-12-14.md) ·
+[Fundstellen](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md)
+
+FIND-101 prüft die Lücken in T ohne Rundung der letzten Zone.
+FIND-102 lässt K_B zunächst frei. Bei K⁰ mit N = 98 bleibt eine
+einzige Massenlösung mit K_B = 10. Die Suche über das gesamte
+gemeinsame Δ-Intervall wurde anschließend auf alle 22 Zeilen
+ausgedehnt. Der Prüfstand zeigt beide Steigungen je Zeile.
+
 ## 14.12.2026 – Etappe 81, Prüfung der Etappen 16 bis 80
 
 [Prüfplan](PRUEFPLAN_16_BIS_80.md) in `b231f32` ·

@@ -30,6 +30,14 @@ class PublicGuide(unittest.TestCase):
             self.assertEqual(len(run),22)
             self.assertEqual(sum(r["status"]=="pass" for r in run),count)
 
+    def test_zone_evidence(self):
+        source = json.loads(view.read("05_analysis/k0_transfer.json"))
+        self.assertEqual([r["zones"] for r in self.data["runs"][0]],source["rows"])
+        plot = ET.fromstring(self.outputs[view.GAP_PLATE])
+        self.assertIn("T = 19.538,668",list(plot.itertext()))
+        self.assertIn("K0_TRANSFER_2026-12-14.md",self.page)
+        self.assertIn('id="route"',self.page)
+
     def test_published_data(self):
         source=json.loads(view.read("05_analysis/cross_stage.json"))
         for key in ["masses","records"]:

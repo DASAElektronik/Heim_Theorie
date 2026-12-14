@@ -1,6 +1,10 @@
 # Analyse
 
-## Stand nach Etappe 81 vom 14.12.2026
+## Stand nach Etappe 82 vom 14.12.2026
+
+Die [Prüfung der zweiten Zone](../06_docs/K0_TRANSFER_2026-12-14.md)
+trennt die Grenzen für die Anregung von der Suche allein nach der
+Masse. K_B wird erst danach ausgewertet.
 
 Die [Auswertung der Etappen 16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 verbindet die Ergebnisse verschiedener Rechner. Die [Ansicht](../07_outputs/Pruefstand.html)
@@ -19,6 +23,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [k0_transfer.json](k0_transfer.json) | Lücken in (11), Massensuche ohne K_B und Einfluss der Δ-Skala auf alle 22 Zeilen. |
 | [cross_stage.json](cross_stage.json) | 25 Auslassungsproben, η-Raster und Grenzen, Zeitangaben, 335 Kandidaten für 181 Zeilen und die beiden Wege für 22 Mesonen. |
 | [early_foundations.json](early_foundations.json) | Acht α-Profile, fünf Druckvergleiche, Auswahlgrenzen und 17 teils voneinander abhängige Werte aus J0033. |
 | [initial_mass_residuals.csv](initial_mass_residuals.csv) | 13 Vergleiche, durchgehend Heimwert minus Referenz. Die Normierung verwendet nur die Unsicherheit der Referenz. |

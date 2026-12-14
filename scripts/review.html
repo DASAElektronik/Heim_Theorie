@@ -68,6 +68,16 @@ aside{padding:19px 0}#bar{position:relative;margin:25px 0 6px;height:34px;backgr
 #span{height:8px;top:13px;min-width:2px;position:absolute;background:var(--ink)}
 .ticks{display:flex;justify-content:space-between;font-size:14px}
 footer{padding:26px 0 36px;font-size:15px}
+#zones{border-top:1px solid var(--rule);padding:30px 0 34px}
+#zones h2{font-size:clamp(28px,3vw,34px)}
+#zones h3{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#zones .route{width:auto;padding:5px 8px;font-size:15px}
+#zones .meter{position:relative;margin:44px 0 4px;height:20px;border-inline:2px solid var(--teal);background:#b4e6df}
+#zones .gap{background:repeating-linear-gradient(120deg,#ffdfa1 0 4px,#ffedc8 4px 10px);border-color:#96521b}
+#marker{position:absolute;height:100%;border-left:3px solid var(--ink);transform:translateX(-1px)}
+#marker b{position:absolute;bottom:calc(100% + 6px);left:-2px;white-space:nowrap;transform:translateX(var(--offset));font-size:16px}
+#zoneNote,#sensitivity{font-size:16px}
+#zones .ticks{font-variant-numeric:tabular-nums}
 @media(max-width:900px){.families{grid-template-columns:1fr;gap:13px}.family{display:grid;grid-template-columns:52px auto;align-items:center}.family h3:after{display:none}.points{grid-template-columns:repeat(9,1fr)}.points button{gap:6px;padding:4px 0 8px}.wrap{grid-template-columns:1fr;gap:20px;padding:32px 0}.study{padding-top:30px}.compare{gap:5px 15px}.compare a{display:block;width:100%}.frame{max-width:685px}}
 @media(max-width:560px){body{font-size:16px}nav{gap:13px}nav a{font-size:14px}header .frame{gap:12px;padding:14px 0}.family{grid-template-columns:28px auto}.family h3{font-size:16px}.points button{font-size:13px}.legend{font-size:14px}.compare{display:grid;font-size:15px}.compare b{font-size:19px}.compare a{margin-top:9px}.intro{margin-bottom:20px}h1{font-size:clamp(31px,8.5vw,39px);text-wrap:balance}.study{padding:24px 0}.wrap table{font-size:13px}.wrap td,.wrap th{padding:8px 1px}.filters input,.filters select{width:100%}#rows summary{gap:6px}#rows summary span{font-size:13px;min-width:3.3em}#rows summary b{font-size:13px}.brand{font-size:18px}}
 </style>
@@ -86,6 +96,18 @@ footer{padding:26px 0 36px;font-size:15px}
 <div><h2 id="title"></h2><p id="witness"></p></div>
 <div><table><thead><tr><th>Rechenweg</th><th>Besetzung</th><th>ΔM in eV</th><th>ΔK<sub>B</sub></th><th>Verletzt</th></tr></thead><tbody id="results"></tbody></table>
 <p id="independent"></p><p id="caption">Rechnung minus theoretischer Tabellenwert. Die Fenster betragen ±50 eV und ±0,5 bei der Bandbreite. Ein Strich bedeutet, dass alle vier geprüften Grenzen eingehalten sind.</p></div>
+</div></section>
+<section class="frame wrap" id="zones">
+<div><h2>Welche Grenze entscheidet?</h2>
+<p id="which"></p><p><a href="$zoneurl">Herleitung am Beispiel K⁰ ↗</a></p></div>
+<div>
+<h3><span id="region"></span>
+<select id="route" class="route" aria-label="Steigung für die Prüfung der Zonen">
+<option value="forward">Vorwärts</option><option value="fixed">Rekonstruiert</option></select></h3>
+<div id="envelope" aria-hidden="true" class="meter"><div id="marker"><b></b></div></div>
+<div class="ticks" id="edges" aria-hidden="true"></div>
+<p id="zoneNote" aria-live="polite"></p>
+<p id="massOnly"></p><p id="sensitivity"></p>
 </div></section>
 <section id="daten" class="frame wrap">
 <div><h2>181 Resonanzzeilen</h2><p>In der früheren Suche war das Massenfenster mit ±0,1 MeV weiter. Zu jeder Zeile siehst du, wie viele der damals gespeicherten Besetzungen die vier Bedingungen (9a–d) erfüllen.</p>
@@ -114,9 +136,35 @@ const number=(n,d=2)=>Number(n).toLocaleString('de-DE',{maximumFractionDigits:d}
 const signs=['Masse, Bandbreite und Struktur','nur Masse und Bandbreite','außerhalb des Fensters'];
 const words={pass:signs[0],partial:signs[1],miss:signs[2]};
 const buttons=[];
+let selected;
+function zones(){
+ const r=selected.zones, part=r[el('route').value], [lo,hi]=part.edges.map(Number);
+ const value=Number(part.T), ratio=(value-lo)/(hi-lo);
+ el('which').textContent=selected.family+' bei N = '+selected.N+'. Wir lassen für die vierte Zone jeden Rest zwischen null (ausgeschlossen) und eins zu. So können wir schon vor der letzten Ganzzahlentscheidung manche Werte ausschließen.';
+ el('region').textContent=part.gap?'Lücke zwischen den Bereichen':'Innerhalb eines Bereichs';
+ el('envelope').classList.toggle('gap',part.gap);
+ const marker=el('marker');
+ marker.style.left=100*ratio+'%';
+ marker.style.setProperty('--offset',-100*ratio+'%');
+ const label='T = '+number(value,3);
+ marker.firstChild.textContent=label;
+ el('edges').replaceChildren(tag('span',number(lo,3)),tag('span',number(hi,3)));
+ el('zoneNote').textContent=label+(part.gap?
+  ' liegt in der Lücke nach '+number(lo,3)+' bis einschließlich '+number(hi,3)+'. Keine Besetzung erfüllt hier gleichzeitig (9) und (11).':
+  ' liegt zwischen '+number(lo,3)+' und '+number(hi,3)+' bei u = '+part.cap[0]+' und v = '+part.cap[1]+'. Ob ein ganzzahliges d den nötigen Rest erzeugt, bleibt offen.');
+ const candidate=r.mass_only[0];
+ el('massOnly').textContent=candidate?
+  'Ohne Bedingung (11) trifft das Tupel ('+candidate.x.join(', ')+') bei der Δ-Medianskala das Massenfenster und erfüllt (9). Die Bandbreite beträgt '+number(candidate.kb,4)+' bei einem Tabellenwert von '+r.target_kb+'.':
+  'Auch ohne Vorgabe von (11) und der Bandbreite trifft keine Besetzung unter (9) das Massenfenster bei der verwendeten Skala.';
+ el('sensitivity').textContent=candidate?
+  'Über den Δ-Rundungsbereich reicht der Massenfehler von '+candidate.error_range_eV.map(x=>number(x)).join(' bis ')+' eV. '+(candidate.throughout?'Das gesamte Intervall passt.':'Nur ein Teil liegt innerhalb von ±50 eV.'):
+  'Das gilt für jede Skala im gemeinsamen Rundungsbereich der elf Δ-Zeilen.';
+}
+el('route').onchange=zones;
 function choose(i){
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
  const record=data.runs[0][i];
+ selected=record;zones();
  el('title').textContent=record.family+' · N = '+record.N;
  const example=record.family==='K⁰'&&record.N===98;
  el('witness').textContent=example?'Die zweite Zone benötigt 29.370 Einheiten. Die erste stellt höchstens 17.576 bereit. Deshalb scheitern beide Wege an (9b).':

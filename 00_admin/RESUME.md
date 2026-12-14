@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 81 vom 14.12.2026
+## Aktuell · Etappe 82 vom 14.12.2026
+
+[Zweite Zone bei K⁰](../06_docs/K0_TRANSFER_2026-12-14.md) ·
+[Quellen](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md) ·
+[Prüfstand](../07_outputs/Pruefstand.html#zones) ·
+[Rechenwerte](../05_analysis/k0_transfer.json)
+
+FIND-101 und FIND-102 betreffen die acht offenen Zeilen. Bei beiden
+Steigungen liegt T für diese acht in Lücken. Bei N = 98 ist m ≤ 34
+für n = 23. Ein Übertrag auf n = 24 ergibt einen negativen Rest.
+Ohne (11) treffen 18 der 22 Zeilen die Masse unter (9) bei der
+bisherigen Skala, 14 zusätzlich K_B. Bei K⁰ mit N = 98 ist nur
+K_B = 10 statt 25 möglich. Ein historischer Ablaufbeleg fehlt.
+
+**Anschluss.** Bei K⁰ mit N = 161 zuerst die Energieform und
+die Tabellenausgabe vergleichen. Bei Δ mit N = 302 die unabhängige
+Ausgabe weiter suchen. Frühere Vergleichsfenster beibehalten.
+
+## Verlauf · Etappe 81 vom 14.12.2026
 
 [Überblick und Etappen 16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) ·
 [Ansicht mit 80 Etappen](../07_outputs/Pruefstand.html) ·

@@ -33,11 +33,24 @@ bekannt.
 [Interaktive Ansicht](07_outputs/Pruefstand.html)
 
 Zum Ausprobieren die [HTML-Datei herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html)
-und lokal im Browser öffnen. Bei K⁰ mit N = 98 liegt die Masse nur
-4,99 eV über dem Tabellenwert. Die Bandbreite stimmt genau. Trotzdem
-ist die zweite Zone zu groß.
-Die Ansicht zeigt auch die 181 Zeilen der weiteren Suche, die
-Auslassungsprobe für 25 Grundmassen und den Weg durch alle 80 Etappen.
+und lokal im Browser öffnen. Dort lassen sich alle 22 Zeilen mit beiden
+Steigungen prüfen. Die Ansicht zeigt auch die 181 Zeilen der weiteren
+Suche, die Auslassungsprobe für 25 Grundmassen und die ersten 80 Etappen.
+
+### K⁰ bei N = 98 im Detail
+
+Die Formel trifft die theoretische Masse bis auf **4,99 eV** und gibt
+die gedruckte Bandbreite 25 wieder. Dafür setzt sie in der zweiten Zone
+44 Einheiten an. Erlaubt sind höchstens 37. Könnte die erste Zone eine
+Einheit mehr aufnehmen?
+
+[![Der berechnete Wert liegt zwischen den Bereichen für u bis 26 und u ab 27](07_outputs/figures/k0_98.svg)](06_docs/K0_TRANSFER_2026-12-14.md)
+
+Schon die erste Zone würde dann mehr beanspruchen, als die Formel
+bereitstellt. Lassen wir die Anregungsformel weg, gibt es genau eine
+Besetzung, die Masse und alle vier Grenzen einhält. Ihre Bandbreite
+beträgt **10 statt 25**.
+[Rechnung, Quellen und die acht betroffenen Fälle](06_docs/K0_TRANSFER_2026-12-14.md)
 
 ## Welche Zustände lässt die Formel zu?
 
@@ -97,6 +110,7 @@ nur die Standardbibliothek und vergleicht die neu gerechneten Zeilen mit der CSV
 py -3.13 -B -X utf8 scripts/audit_initial_masses.py --check
 py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check
 py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check
+py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check
 py -3.13 -B -X utf8 scripts/check_repository.py
 py -3.13 -B -X utf8 -m unittest discover -s tests
 ```

@@ -4,6 +4,14 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Zweite Zone bei K⁰ vom 14.12.2026
+
+[Etappe 82](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md) vergleicht
+(9), (11), (16) und Tabelle IV in H013 und H014. H005 PDF 108
+enthält die beiden Massen. H004 Druck 328–329 und H015 PDF 42
+beschreiben verschiedene Zonenwechsel. Die Textsuche in H010
+ergab kein Protokoll zum Tabellenwert.
+
 ## Strukturbedingungen und Massen vom 14.12.2026
 
 [Etappe 81](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) prüft in

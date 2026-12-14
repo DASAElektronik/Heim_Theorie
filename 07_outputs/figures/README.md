@@ -1,5 +1,11 @@
 # Grafischer Einstieg
 
+## Etappe 82 · K⁰ bei N = 98
+
+[Lücke zwischen den Zonenbereichen](k0_98.svg) ·
+[Interaktiver Vergleich](../Pruefstand.html#zones) ·
+[Herleitung](../../06_docs/K0_TRANSFER_2026-12-14.md)
+
 ## Etappe 81 · 22 Mesonen
 
 [Strukturbedingungen und Treffer](mesonen_22.svg) ·

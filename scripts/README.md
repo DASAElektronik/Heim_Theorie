@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 81 vom 14.12.2026
+## Prüfstand nach Etappe 82 vom 14.12.2026
 
-611 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+620 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
@@ -25,6 +25,20 @@ die vier HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
 Ergebnis auf die Konsole. Die Fallprüfung dazu steht in `test_book_wz.py`.
 Die privaten Quellkopien sind hierfür entbehrlich. Wo vorhanden, prüft
 `--verify-sources` zusätzlich die lokalen Dateien.
+
+### K⁰ und die zweite Zone
+
+Die [Prüfung](../06_docs/K0_TRANSFER_2026-12-14.md) verwendet die
+Eingaben und die Δ-Skala aus Etappe 81. `audit_k0_transfer.py`
+berechnet die zulässigen Bereiche mit einem freien Rest, sucht
+getrennt nach passenden Massen und vergleicht die nach K_B
+gefilterten Tupel mit `cross_stage.json`. `build_review.py` prüft
+auch die Grafik zur Lücke bei N = 98.
+
+~~~powershell
+py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check
+py -3.13 -B -X utf8 -m unittest discover -s tests -p test_k0_transfer.py
+~~~
 
 ### Übergänge zwischen den Etappen 16 und 80
 

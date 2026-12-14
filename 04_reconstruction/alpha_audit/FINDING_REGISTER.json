@@ -2493,6 +2493,61 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check",
       "next_check": "Die acht Zeilen unter quellenbelegten alternativen Zuordnungen oder mit historischen Zwischenwerten prüfen."
+    },
+    {
+      "finding_id": "FIND-101",
+      "kind": "own_diagnostic",
+      "claim": "Bei K⁰ mit N = 98 ist m höchstens 34 bei n = 23. T = 19538,668 liegt zwischen 18997 und 19683. Bei denselben acht der 22 Zeilen liegt T für beide geprüften Steigungen außerhalb aller gelockerten Bereiche.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "H004",
+        "H015",
+        "H005",
+        "H010"
+      ],
+      "source_locator": "J0033 PDF 17–18, 23, 25, 53 und J0032 PDF 11–12, 19, 44. H004 Druck 328–329, H015 PDF 42, H005 PDF 108. H010 Textsuche.",
+      "assumptions": "H013 (9a–d), (11) mit festem a, W₀, N und den beiden Steigungen aus Etappe 78. Jeder Rest in (0,1] zugelassen. Neutrales N₂ = 2/3.",
+      "scope": "Die Lücke schließt auch einen Neustart nach Erhöhung der ersten Besetzung aus. Der Fall K⁰ bleibt bei gedrucktem N₂ in der Lücke.",
+      "not_established": "Keine Rekonstruktion des tatsächlich benutzten Programms. Innerhalb der gelockerten Bereiche ist die exakte Erfüllung von (11) offen.",
+      "evidence_paths": [
+        "00_admin/K0_TRANSFER_PLAN.md",
+        "06_docs/K0_TRANSFER_2026-12-14.md",
+        "03_notes/K0_TRANSFER_SOURCES_2026-12-14.md",
+        "05_analysis/resonance_scale.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_k0_transfer.py",
+        "05_analysis/k0_transfer.json",
+        "tests/test_k0_transfer.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check",
+      "next_check": "Die historische Entscheidung nach Abzug von u³ und die Behandlung von L(m) bei Anregungen suchen."
+    },
+    {
+      "finding_id": "FIND-102",
+      "kind": "own_diagnostic",
+      "claim": "Ohne (11) erfüllen 18 der 22 Zeilen Masse und (9) bei der Δ-Medianskala, davon 14 zusätzlich K_B. Bei K⁰, N = 98 gibt das einzige Massentupel (27,30,33,23) die Bandbreite 10 statt 25.",
+      "source_ids": [
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H013 PDF 14–18, 23, 53, 55 und H014 PDF 44, 46. Wie FIND-100, diesmal zunächst ohne Bandbreite.",
+      "assumptions": "Exakte Brüche, feste Familien und Koeffizienten von Etappe 81, Fenster ±50 eV und ±0,5 bei K_B. Skala aus elf Δ-Zeilen.",
+      "scope": "Das gesamte gemeinsame Rundungsintervall lässt keine weiteren Tupel zu. Durchgehend bleiben 16 Massentreffer, davon 13 mit K_B.",
+      "not_established": "Keine unabhängige Vorhersage. Die Wahl der Δ-Zeilen und der Tabellenzuordnung bleibt vorausgesetzt.",
+      "evidence_paths": [
+        "00_admin/K0_TRANSFER_PLAN.md",
+        "06_docs/K0_TRANSFER_2026-12-14.md",
+        "03_notes/K0_TRANSFER_SOURCES_2026-12-14.md",
+        "05_analysis/resonance_scale.json",
+        "05_analysis/cross_stage.json",
+        "scripts/audit_cross_stage.py",
+        "scripts/audit_k0_transfer.py",
+        "05_analysis/k0_transfer.json",
+        "tests/test_k0_transfer.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check",
+      "next_check": "Bei den vier Zeilen ohne jede Massenlösung zuerst den Energieansatz und die historische Ausgabefassung prüfen."
     }
   ]
 }

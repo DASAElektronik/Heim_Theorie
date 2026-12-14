@@ -9,8 +9,10 @@ Aus der [Prüfung bis Etappe 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 folgen zwei getrennte Quellenfragen.
 
 - [x] Die späteren 65 Etappen auf Rechenwege und Übernahmen prüfen.
-- [ ] K⁰ bei N = 98. Wie wird die zweite Besetzung 44 mit der ersten
-  Besetzung 26 vereinbart? L(m) und Rückübertragungen prüfen.
+- [x] [K⁰ bei N = 98](../06_docs/K0_TRANSFER_2026-12-14.md) auf
+  L(m), Übertrag und Massenalternativen prüfen.
+- [ ] Für N = 98 eine historische Zwischenausgabe mit Rest und L(m)
+  finden. Für N = 161 die verwendete Energieform und Ausgabe prüfen.
 - [ ] Δ bei N = 302. Die vier Grenzen passen, die aus den übrigen
   Zeilen ermittelte Masse weicht weiter ab. Unabhängige Ausgabe suchen.
 

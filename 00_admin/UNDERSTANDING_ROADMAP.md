@@ -1,6 +1,6 @@
 # Verstaendnis vor externer Bewertung
 
-Forschungsstand vom 14.12.2026 nach Etappe 81.
+Forschungsstand vom 14.12.2026 nach Etappe 82.
 Ausdrueckliche Nutzerreihenfolge: erst die Theorie verstehen,
 danach neuere Arbeiten auf Widerlegung und moegliche neue Ansaetze pruefen.
 Das laufende Projekt beginnt bei Alpha/Massenformel; daraus darf kein bereits
@@ -15,7 +15,7 @@ vollstaendiges Verstaendnis der Gesamttheorie abgeleitet werden.
 | Grundbegriffe | Heim-eigene Raum-/Strukturbegriffe, metronische Operationen, messbare Zuordnung | M2/M2a-Endpunkte und M7-Ausdruck lokal rekonstruiert; gemeinsames Operatorgitter, reale Potentialpfade und Gesamtgrundlagen offen |
 | Massenformel | Einheiten, Konstanten, Quantenzahlen, Auswahlregeln, ein vollstaendiger Rechenfall | Enger Elektron-N0-Pfad/H010-Vergleich reproduziert. Etappen27-30 A16-Herleitungsgrenze, Buch-Auswahl und fixierte Buchinputs getrennt; N=(14,9,13,7) verletzt direkte107/107a. Etappe35 aendert A beidseitig vorab; Etappe36 fuehrt den z3-Sattigungszweig robust zu N=(14,10,1,0), das direkte Gates besteht, aber die feste108-Diagnose nicht erhaelt. Etappe37 findet keine Quellenregel, die einen diskreten108-Rest projiziert oder toleriert; Naeherungsstatus, dynamische Auswahl und physikalische Begruendung bleiben offen. Keine daraus abgeleitete Myonmasse. Etappe 57 prüft alle 25 Druckwerte mit vorgegebenen Zonen unabhängig von dieser Auswahlfrage. |
 | Reichweite | Was sind Modellannahmen, reale Beobachtungen und rein interne Groessen? | Etappen 49–53 trennen Neutrino-Feldgrößen, Portnamen und historische Obergrenze. Etappe 57 bestätigt die μ- und π-Relationen nach (111) und grenzt die Feldabweichung mit η ein. Messgleichung und Originaleingaben offen |
-| Verstaendnisbilanz | Herleitungskarte und verbleibende Luecken gemeinsam beurteilen | 100 Befundgruppen. Die Gegenrechnungen in Etappe 80 und 81 beziehen sich auf die dokumentierten Rekonstruktionsschritte. Sie umfassen nur einen Teil des Gesamtwerks. |
+| Verstaendnisbilanz | Herleitungskarte und verbleibende Luecken gemeinsam beurteilen | 102 Befundgruppen. Die Gegenrechnungen in den Etappen 80 bis 82 beziehen sich auf die dokumentierten Rekonstruktionsschritte. Sie umfassen nur einen Teil des Gesamtwerks. |
 | Externe Bewertung | Passende neuere Primaerarbeiten, Messgroessen, Gueltigkeitsbereiche | [Messvergleich](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und [W-/Z-Rechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) vom 30.11.2026. Zuordnung der Feldgrößen weiterhin offen |
 | Eigene Erweiterung | Begruendete Aenderung mit unabhaengiger pruefbarer Konsequenz | Kandidaten definiert, keine bestaetigte neue Theorie |
 
@@ -30,6 +30,13 @@ Ergänzung zur Massenformel: Etappe 38 bestätigt die algebraische Kette;
 Unterschied zum H010-Elektronfall. 47/48 grenzen den Xi-Integerfehler und
 seine bedingten Folgen ein. Diese lokalen Erfolge schließen die offenen
 Herleitungs-, Auswahl- und Kalibrierungsfragen nicht.
+
+## Zweite Zone nach Etappe 82
+
+Die [Gegenrechnung zu K⁰](../06_docs/K0_TRANSFER_2026-12-14.md) trennt
+drei Fragen. Erlaubt (11) überhaupt eine Besetzung unter (9)? Passt
+die Masse ohne (11)? Stimmt dann auch K_B? Bei N = 98 scheitert die
+erste und die dritte Prüfung. Das historische Rechenprotokoll fehlt.
 
 ## Rechenwege nach Etappe 81
 

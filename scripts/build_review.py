@@ -92,6 +92,48 @@ def figure(runs):
     return "".join(parts)+"\n"
 
 
+GAP_PLATE = OUT / "figures/k0_98.svg"
+
+
+def zone_figure(detail):
+    """Show the gap on a linear T axis, with distinct bars for the two terms."""
+    focus = detail["boundary"]["exact"]["forward"]
+    low, high = map(float,focus["edges"])
+    t = float(focus["T"])
+    def x(v):
+        return 60+(v-18800)*1060/1100
+    def label(px,y,string,size=20,color=MUTED,anchor="start",font="Segoe UI, Arial, sans-serif"):
+        return (f'<text x="{px:.2f}" y="{y}" text-anchor="{anchor}" font-family="{font}" '
+                f'font-size="{size}" fill="{color}">{escape(string)}</text>')
+    def de(value, places=0):
+        return f"{value:,.{places}f}".translate(str.maketrans(",.",".,"))
+    if not (18800 < low < t < high < 19900 and focus["gap"]):
+        raise ValueError("Check scale of K0 plot")
+    return "".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="366" viewBox="0 0 1180 366" role="img">',
+        '<title>K⁰ bei N = 98. Die Anregung liegt in einer Lücke.</title>',
+        '<desc>Bis u gleich 26 ist T höchstens 18997. Ab u gleich 27 ist T größer als 19683. '
+        'Der Wert 19538,668 liegt dazwischen.</desc>',
+        f'<rect width="1180" height="366" fill="{INK}"/>',
+        label(49,45,"HEIMS THEORIE   /   K⁰    ·    N = 98",17,SEA),
+        label(47,102,"Kann die erste Zone um eins wachsen?",45,"white","start","Georgia, serif"),
+        '<defs><pattern id="slash" width="12" height="12" patternUnits="userSpaceOnUse">'
+        '<path d="M-3 3L3 -3M0 12L12 0M9 15L15 9" stroke="#997745" stroke-width="2"/></pattern></defs>',
+        f'<path d="M60 210H1120" stroke="{MUTED}" stroke-width="2"/>',
+        f'<rect x="{x(low):.2f}" y="187" width="{x(high)-x(low):.2f}" height="46" fill="#3c372d"/>',
+        f'<rect x="{x(low):.2f}" y="187" width="{x(high)-x(low):.2f}" height="46" fill="url(#slash)"/>',
+        label(x(low),168,"u ≤ 26",23,SEA,"end"),
+        label(x(high),168,"u ≥ 27",23,SEA),
+        label(x(t),155,"T = "+de(t,3),24,GOLD,"middle"),
+        f'<path d="M{x(t):.2f} 166V245" stroke="{GOLD}" stroke-width="4"/>',
+        f'<circle cx="{x(low):.2f}" cy="210" r="8" fill="{SEA}"/>',
+        f'<circle cx="{x(high):.2f}" cy="210" r="7" stroke="{SEA}" stroke-width="3" fill="{INK}"/>',
+        label(x(low),269,"höchstens "+de(low),22,"white","middle"),
+        label(x(high),269,"mehr als "+de(high),22,"white","middle"),
+        label(590,328,"Im schraffierten Bereich sind (9) und (11) unvereinbar, selbst mit frei gewähltem Rest.",22,MUTED,"middle"),
+        "</svg>\n"])
+
+
 def outputs():
     data = json.loads(read("05_analysis/cross_stage.json"))
     runs = [r["rows"] for r in data["comparison"]["cases"][:2]]
@@ -107,11 +149,20 @@ def outputs():
         if (row["family"],row["N"]) != (FAMILIES[t["family"]],t["N"]):
             raise ValueError("Incorrect association for exhaustive test")
         row["matches"] = t["matches"]
+    # Keep target, window and structural tests attached to the same order.
+    zones = json.loads(read("05_analysis/k0_transfer.json"))
+    for row,t in zip(runs[0],zones["rows"],strict=True):
+        if (row["family"],row["N"]) != (FAMILIES[t["family"]],t["N"]):
+            raise ValueError("Incorrect association for zone test")
+        if len(t["mass_only"]) > 1 or t["off_median"]:
+            raise ValueError("Update the mass-only display for multiple solutions or scales")
+        row["zones"] = t
     payload = dict(runs=runs, masses=data["masses"]["rows"], records=data["lineage"]["records"])
     page = Template(read("scripts/review.html")).substitute(
         logo=logo, chapters=chapters(), url=early.REPO+REPORT,
+        zoneurl=early.REPO+"06_docs/K0_TRANSFER_2026-12-14.md",
         data=json.dumps(payload,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c"))
-    return [(PAGE,page),(PLATE,chart)]
+    return [(PAGE,page),(PLATE,chart),(GAP_PLATE,zone_figure(zones["k0_98"]))]
 
 
 if __name__ == "__main__":

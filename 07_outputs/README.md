@@ -13,7 +13,10 @@ werden aus den Rechenergebnissen erzeugt. [Anleitung](../scripts/README.md)
 [Prüfstand herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html) · [Herleitung und Einzelberichte](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 
 Nach dem Herunterladen lokal im Browser öffnen. In der Grafik eine
-Ordnung auswählen oder mit den Pfeiltasten wechseln. Die Suche
+Ordnung auswählen oder mit den Pfeiltasten wechseln. Unter der
+Vergleichstabelle zeigt der Prüfstand, wo der Wert der Anregung
+liegt. Die Steigung lässt sich wechseln. Der [K⁰-Bericht](../06_docs/K0_TRANSFER_2026-12-14.md)
+erklärt den Ausgangsfall. Die Suche
 darunter umfasst 181 Zeilen. Der nächste Abschnitt lässt jeweils
 eine der 25 Grundmassen weg. Im Verzeichnis aller 80 Etappen sind
 die Kurzfassungen offline lesbar.

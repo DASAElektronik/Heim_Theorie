@@ -1,6 +1,17 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 81
+## Aktuelle Anschlussfragen nach Etappe 82
+
+[Zweite Zone und Anregung bei K⁰](../06_docs/K0_TRANSFER_2026-12-14.md)
+
+- Gibt es für N = 98 eine Ausgabe mit dem Rest nach u³, L(m),
+  m und K_B? Ein Übertrag allein kann die Tabelle unter (9) und
+  (11) nicht erklären.
+- Welche Energieform wurde bei K⁰ mit N = 161, π⁰ mit N = 39 und
+  π± mit N = 21 und 86 eingesetzt? Bei der verwendeten Δ-Skala
+  fehlt dort schon eine zulässige Besetzung für die Masse.
+
+## Anschlussfragen nach Etappe 81
 
 [Strukturbedingungen und Resonanzen](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 
