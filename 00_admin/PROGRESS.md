@@ -1,5 +1,17 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 80, Gegenrechnung zu den ersten 15 Etappen
+
+[Bericht](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) · [Ansicht](../07_outputs/Grundlagen.html)
+· [Rechnung](../05_analysis/early_foundations.json)
+
+Die unabhängige Rechnung bestätigt beide α-Zweige in allen acht
+Profilen. Doppelwurzel und Druckintervall sind korrigiert. FIND-095
+belegt für alle q ab 5 die unterschiedlichen Folgen der beiden
+Auswahlbedingungen. FIND-096 prüft drei Rundungsfolgen an 17 Zahlen
+in J0033. 20 neue Tests, insgesamt 581. Die Browserprüfung umfasste
+fünf Fensterbreiten zwischen 320 und 1220 Pixeln.
+
 ## 14.12.2026 – Etappe 79, Grundlagen und Projektstruktur
 
 [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md). Die erste Residualtabelle wird aus belegten Eingaben

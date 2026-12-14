@@ -1,5 +1,10 @@
 # Grafischer Einstieg
 
+## Etappe 80 · Die Auswahl vor (98a)
+
+[Vergleich beider Bedingungen](auswahl_98a.svg) · [Interaktive Ansicht](../Grundlagen.html) ·
+[Herleitung](../../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+
 ## Etappe 60 · Strukturgrenzen
 
 [Zwei Lücken für η(62)](eta_62_grenzen.png) aus dem

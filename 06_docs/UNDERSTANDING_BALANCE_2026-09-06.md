@@ -1,5 +1,7 @@
 # Was wir von Heims Ansatz bisher verstehen
 
+> [Erneute Prüfung der Etappen 1 bis 15](GRUNDLAGEN_1_BIS_15_2026-12-14.md) vom 14. Dezember 2026 mit Gegenrechnungen, Korrekturen und offenen Fragen.
+
 Stand: 2026-09-06, Etappe 15. Bilanz des bisher rekonstruierten
 Alpha-, Konfigurations- und Massenformel-Ausschnitts, nicht des Gesamtwerks.
 Ausgang: bfdb806. Die zugrunde liegenden Quellenpruefungen, Formeln und

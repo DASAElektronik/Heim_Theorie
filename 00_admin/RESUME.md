@@ -1,6 +1,25 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 79 vom 14.12.2026
+## Aktuell · Etappe 80 vom 14.12.2026
+
+[Die ersten 15 Etappen](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) ·
+[Ansicht](../07_outputs/Grundlagen.html) · [Daten](../05_analysis/early_foundations.json) ·
+[Prüfbefehle](../scripts/README.md) · [Nächste Schritte](TODO.md)
+
+Die acht α-Profile stimmen mit der unabhängigen Intervallrechnung
+überein. Zwei Randfälle im alten Rechner sind korrigiert. Die
+gespeicherten älteren Zahlen bleiben unverändert.
+
+- FIND-095 zeigt, warum die erste Bedingung allein q nicht begrenzt.
+  Für die Auswahl des Δ⁺⁺ fehlt ein Rechenbeleg vor der Ausgabe.
+- FIND-096 vergleicht 17 Zahlen in J0033. Nach Rundung von η und
+  √η passen 16. Der Massenfaktor α₊ aus (4a) bleibt offen. Das
+  nachträglich gewählte Verfahren nicht als historischen Standard übernehmen.
+
+Die 96 Befundgruppen umfassen auch bestätigte Rechnungen und offene
+Fragen. Die folgenden Abschnitte dokumentieren frühere Arbeitsstände.
+
+## Verlauf · Etappe 79 vom 14.12.2026
 
 [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) · [Berichte nach Themen](../06_docs/README.md) ·
 [Prüfbefehle](../scripts/README.md) · [Nächste Schritte](TODO.md)

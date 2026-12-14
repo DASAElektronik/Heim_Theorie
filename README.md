@@ -8,6 +8,23 @@ berechnen lassen, bevor man die Tabellenwerte kennt.
 [Berichte nach Themen](06_docs/README.md) · [Quellen](01_sources/source_register.md) ·
 [Ergebnisse nachrechnen](scripts/README.md) · [Offene Fragen](00_admin/QUESTIONS.md)
 
+## Welche Zustände lässt die Formel zu?
+
+[![Das Δ⁺⁺ bei q = 2 und k = 2 erfüllt nur die erste der beiden Bedingungen in Band II.](07_outputs/figures/auswahl_98a.svg)](06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+
+Der weiße Ring markiert das Δ⁺⁺. Band II führt es in der Teilchenliste,
+doch die dort gedruckte Schranke schließt genau diese Kombination aus.
+Schon zwei Zeilen auf Seite 269 führen zu unterschiedlichen Ergebnissen.
+
+**[Die ersten 15 Etappen nachprüfen](06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)** ·
+[Interaktive Ansicht herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Grundlagen.html)
+
+In der [Ansicht](07_outputs/Grundlagen.html) lassen sich die Ladungszahl und die
+Rundung der Zwischenwerte ändern. Die Datei lokal im Browser öffnen.
+Bei einer nachträglich gewählten Rundungsfolge stimmen 16 von 17
+teils voneinander abhängigen Werten mit dem Typoskript überein.
+Der Gegenfall ist direkt in der Tabelle zu sehen.
+
 ## Wo die Rechnung heute steht
 
 **Wie viel erklärt die Energieskala?** Mit den aus der Tabelle rekonstruierten
@@ -32,7 +49,7 @@ Tabelle II des Typoskripts J0033 wieder.
 | [Von der Formel zur Masse](06_docs/MASS_CHAIN_2026-09-07.md) | Wie hängen die Energiebeiträge zusammen? Wo gehen [gemessene Größen](06_docs/CONSTANTS_ANCHOR_2026-10-18.md) ein? |
 | [Von der Tabelle zur Messung](06_docs/CERN_MESSVERGLEICH_2026-11-30.md) | Welche Größen lassen sich vergleichen? Welche Zuordnung setzt die [W-/Z-Rechnung](06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) voraus? |
 
-## Zwei interaktive Ansichten
+## Weitere interaktive Ansichten
 
 [![Projektion eines sechsdimensionalen Würfels](07_outputs/figures/raumidee_6d.png)](07_outputs/Heims_Theorie.html)
 
@@ -55,6 +72,7 @@ nur die Standardbibliothek und vergleicht die neu gerechneten Zeilen mit der CSV
 
 ```powershell
 py -3.13 -B -X utf8 scripts/audit_initial_masses.py --check
+py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check
 py -3.13 -B -X utf8 scripts/check_repository.py
 py -3.13 -B -X utf8 -m unittest discover -s tests
 ```

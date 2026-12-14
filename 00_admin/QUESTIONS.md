@@ -1,6 +1,17 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 79
+## Aktuelle Anschlussfragen nach Etappe 80
+
+[Grundlagen der ersten 15 Etappen](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+
+- Gibt es eine Rechnung zu (4a) mit Zwischenwerten für η, √η und dem
+  gemeinsamen Faktor der beiden Massenkoeffizienten? Wo entsteht der
+  Unterschied bei α₊?
+- Wurde vor der Δ⁺⁺-Zuordnung die Schranke für k tatsächlich
+  ausgewertet? Welche weitere Bedingung beschränkt q, wenn nur die
+  erste Ungleichung verwendet wird?
+
+## Anschlussfragen nach Etappe 79
 
 [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md). Aus welcher Rechenfassung stammen die 16 in H005
 und H013 identischen Massen? Lässt sich die Datierung des englischen

@@ -13,6 +13,8 @@ Funktionsbestimmung, Kalibrierungsankern und zurückgehaltenen Testgrößen.
 
 | Zweig | Ertrag / Grenze | Entscheidung |
 |---|---|---|
+| [J0033 und die Zwischenrundung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) | 16 von 17 Werten stimmen nach Rundung von η und √η. α₊ aus (4a) weicht ab. | Kein Wechsel der Massenprofile. Zwischenwerte oder vorab festgelegte neue Vergleichszahlen suchen. |
+| [Auswahl vor (98a)](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) | Erste Bedingung lässt k = 1 bis 5 für alle q ab 5 zu. Die gedruckte Schranke schließt sie aus. | Historische Entscheidung für q = 2 vor der Ausgabe prüfen. |
 | H015-Initialisierung und Elektron | Ausgabe lokal reproduziert; keine Compileremulation oder unabhängige Vorhersage | Abgeschlossen41/42, alte Profile erhalten |
 | H015-H010-Zahlenunterschied | Skala und Umrechnung erklären Differenz, D nahezu gleich | Abgeschlossen43; kein weiteres Variantenraster |
 | H004-Konstantenkorrektur | [Etappe 56](../06_docs/CALIBRATION_1982_2026-12-14.md) rekonstruiert D_e im Druck und zeigt einen Konflikt der absoluten Skala | Nächster Beleg sind Eingaben, Umrechnungslisten oder Korrekturfahnen. Keine Anpassung an die Tabellenwerte |

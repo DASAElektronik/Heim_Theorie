@@ -2345,6 +2345,50 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_resonance_scale.py --check",
       "next_check": "Zwischensummen bei N=161 der neutralen K-Familie und Reste der letzten Zone mit einer Originalausgabe vergleichen."
+    },
+    {
+      "finding_id": "FIND-095",
+      "kind": "own_diagnostic",
+      "claim": "Für jede ganze Ladungszahl q ab 5 lässt die erste Positivitätsbedingung allein mindestens k = 1 bis 5 zu. Die gedruckte detaillierte Schranke schließt für diese q jedes positive k aus.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "Band II, Druck 268–269 (PDF 274–275) vor (98a) und Druck 287–291, (100a) und (101a,b).",
+      "assumptions": "Zuordnung Fᵢ = Vᵢ und Gᵢ = Qᵢ aus der Quelle, positive ganze q und k und die Definition von η aus (98).",
+      "scope": "Verschärft FIND-015 und FIND-016. Die gleichmäßige Untergrenze für aD gilt über den endlichen Suchbereich hinaus. Das Ändern der Ungleichungsrichtung allein erklärt die Auswahl nicht.",
+      "not_established": "Weitere Bedingungen könnten q beschränken. Keine Aussage über die Existenz der Zustände oder eine beabsichtigte Änderung an (98a).",
+      "evidence_paths": [
+        "06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md",
+        "06_docs/CONFIGURATION_SELECTION_2026-09-06.md",
+        "06_docs/DELTA_SELECTION_2026-09-06.md",
+        "scripts/audit_early_foundations.py",
+        "05_analysis/early_foundations.json",
+        "tests/test_early_foundations.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check",
+      "next_check": "Bei einer historischen Rechnung für das Δ⁺⁺ die Bedingung unmittelbar vor der Wahl von k prüfen."
+    },
+    {
+      "finding_id": "FIND-096",
+      "kind": "own_diagnostic",
+      "claim": "Das Runden von η und danach von √η auf acht Nachkommastellen reproduziert 16 von 17 verglichenen Einträgen in J0033. Bei ausschließlicher Endrundung passen zehn. Für α₊ aus (4a) ergibt sich mit Zwischenrundung 0,01832213 gegenüber 0,01832211 im Druck.",
+      "source_ids": [
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H013, PDF 11–12, 14–16 und 57–58, Gleichungen (3), (4a), (7a,b), (8a,b) und Anhang B. H014, PDF 48 zur Lesart von ϑ₁₁.",
+      "assumptions": "Mathematisches π, positive Zahlen, Rundung zur nächsten Stelle mit Aufrunden bei Gleichstand. Die übertippte vierte Nachkommastelle von ϑ₁₁ wird als 3 gelesen.",
+      "scope": "Vier η, vier ϑ, ein Kehrwert 1/α′, je drei geladene N₁ und N₂ und zwei Massenfaktoren. Die Regel wurde nach Kenntnis der Tabelle gewählt.",
+      "not_established": "Abhängige Tabellenwerte. Keine Bestätigung eines historischen Algorithmus oder einer physikalischen Vorhersage. Keine Änderung der früheren Massenprofile.",
+      "evidence_paths": [
+        "06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "scripts/audit_early_foundations.py",
+        "05_analysis/early_foundations.json",
+        "tests/test_early_foundations.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check",
+      "next_check": "Historische Zwischenwerte zu η, √η und dem gemeinsamen Faktor in (4a) suchen."
     }
   ]
 }

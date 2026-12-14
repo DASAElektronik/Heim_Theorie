@@ -4,6 +4,13 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Gegenrechnung zu den ersten 15 Etappen vom 14.12.2026
+
+[Etappe 80](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) prüft die Auswahl in H004,
+Druck 268–269 und 287–289, sowie α in H006, PDF 4, und H007, PDF 8–9.
+Die Rundungsprobe verwendet H013, PDF 11–12, 14–16 und 57–58.
+H014, PDF 48 dient als Lesehilfe für die übertippte Stelle bei ϑ₁₁.
+
 ## Erneute Prüfung der Startdaten vom 14.12.2026
 
 [Etappe 79](../03_notes/GRUNDLAGEN_QUELLEN_2026-12-14.md) vergleicht H005,

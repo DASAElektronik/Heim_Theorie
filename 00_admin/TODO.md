@@ -5,9 +5,18 @@ Laufende Untersuchung · [Wiedereinstieg](RESUME.md) ·
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Nach der [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) bleibt der
-[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) der Ausgangspunkt
-für die letzte offene Rechenfrage. Die älteren Phasenlisten sind historisch.
+Nach der [Gegenrechnung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+sind zwei Fragen zu Auswahl und Zwischenrundung offen. Der
+[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md)
+bleibt der Ausgangspunkt für die Zonenauswahl der Resonanzen.
+Die älteren Phasenlisten sind historisch.
+
+- [x] Acht α-Profile mit einem zweiten Verfahren prüfen und die ersten
+  15 Etappen mit den Gegenproben verknüpfen.
+- [ ] Historische Zwischenwerte zu J0033 (4a) suchen. Eine neue
+  Rundungsprobe vor dem Vergleich mit weiteren Zahlen festlegen.
+- [ ] Für q = 2 die Auswahl von k vor der Ausgabe des Δ⁺⁺ verfolgen.
+  Fest vorgegebene Tabellenzeilen getrennt kennzeichnen.
 
 ### Offene nächste Aufgaben
 

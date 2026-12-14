@@ -3,8 +3,19 @@
 [Zur Startseite](../README.md) · [Grafiken](figures/README.md) ·
 [PDF zu den Etappen 39 und 40](../output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf)
 
-Die PDF gibt den Stand vom 18. Oktober wieder. Die beiden HTML-Dateien
+Die PDF gibt den Stand vom 18. Oktober wieder. Die drei HTML-Dateien
 werden aus den Rechenergebnissen erzeugt. [Anleitung](../scripts/README.md)
+
+## Die ersten 15 Etappen prüfen
+
+[![Für welche q und k gelten beide Bedingungen?](figures/auswahl_98a.svg)](Grundlagen.html)
+
+[Grundlagen im Browser](Grundlagen.html) · [Rechnung und Quellen](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+
+Nach dem Herunterladen lokal öffnen. Die Ladungszahl lässt sich mit
+den Pfeiltasten oder direkt in der Grafik ändern. In der zweiten Tabelle
+kann man zwischen drei Rundungsfolgen umschalten und alle 17 Werte einblenden. Die Links zu den
+15 Berichten führen zu GitHub.
 
 ## Heims Theorie visualisieren
 

@@ -19,11 +19,27 @@ class AlphaAuditTests(unittest.TestCase):
             self.assertEqual((small, large), (D("0.6"), D("0.8")))
 
     def test_coincident_roots(self):
+        for digits in (28, 40, 50, 80, 100, 120, 200):
+            with self.subTest(digits=digits), localcontext() as ctx:
+                ctx.prec = digits
+                root = D("0.5").sqrt()
+                self.assertEqual(audit.solve_branches(D("0.5")), (root, root))
+
+    def test_close_distinct_roots_and_unresolvable_separation(self):
         with localcontext() as ctx:
-            ctx.prec = 80
-            small, large = audit.solve_branches(D("0.5"))
-            self.assertLess(abs(small-large), D("1e-78"))
-            self.assertLess(abs(small*small-D("0.5")), D("1e-78"))
+            ctx.prec = 40
+            small, large = audit.solve_branches(D("0.4"+"9"*49))
+            self.assertLess(small, large)
+            self.assertLess(abs((large-small)**2-D("2e-50")), D("1e-63"))
+            with self.assertRaises(ArithmeticError):
+                audit.solve_branches(D("0.4"+"9"*100))
+
+    def test_printing_interval_preserves_digits_beyond_context(self):
+        with localcontext() as ctx:
+            ctx.prec = 8
+            self.assertEqual(audit.printing_interval("137.03596147"),
+                             (D("137.035961465"), D("137.035961475")))
+            self.assertEqual(ctx.prec, 8)
 
     def test_tiny_root_avoids_cancellation(self):
         with localcontext() as ctx:

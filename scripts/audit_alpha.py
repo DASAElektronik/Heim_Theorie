@@ -30,8 +30,11 @@ def decimal_token(token: str) -> Decimal:
 
 def printing_interval(token: str) -> tuple[Decimal, Decimal]:
     value = decimal_token(token)
-    half_ulp = D(5).scaleb(value.as_tuple().exponent - 1)
-    return value - half_ulp, value + half_ulp
+    # A long printed token must not lose its half-place in a shorter work context.
+    with localcontext() as ctx:
+        ctx.prec = max(ctx.prec, len(value.as_tuple().digits)+2)
+        half_ulp = D(5).scaleb(value.as_tuple().exponent - 1)
+        return value - half_ulp, value + half_ulp
 
 
 def reciprocal_interval(bounds: tuple[Decimal, Decimal]) -> tuple[Decimal, Decimal]:
@@ -99,8 +102,21 @@ def solve_branches(rhs: Decimal) -> tuple[Decimal, Decimal]:
     """Positive branches, small then large; stable even when rhs is tiny."""
     if not rhs.is_finite() or not D(0) < rhs <= ONE / TWO:
         raise ValueError("Two positive branches require 0 < rhs <= 1/2")
-    large = ((ONE + (ONE - D(4) * rhs**2).sqrt()) / TWO).sqrt()
-    return rhs / large, large
+    half = D("0.5")
+    if rhs == half:
+        # A double root must be rounded only once, regardless of context precision.
+        root = half.sqrt()
+        return root, root
+    if rhs > D("0.49"):
+        # Subtract the inputs before rounding their product near the double root.
+        discriminant = D(4)*(half-rhs)*(half+rhs)
+    else:
+        discriminant = ONE - D(4)*rhs**2
+    large = ((ONE + discriminant.sqrt()) / TWO).sqrt()
+    small = rhs / large
+    if not D(0) < small < large:
+        raise ArithmeticError("Increase precision to separate the two alpha roots")
+    return small, large
 
 
 def check_printed_pair(plus: str, minus: str, *, reciprocal: bool) -> dict:

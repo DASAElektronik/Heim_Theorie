@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 79 vom 14.12.2026
+## Prüfstand nach Etappe 80 vom 14.12.2026
 
-561 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+581 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
@@ -21,15 +21,30 @@ CSV- und JSON-Strukturen, Formel- und Befundregister sowie alle 13
 `--impact MODUL` listet Skripte mit direktem oder indirektem Importpfad
 auf. Die Abfrage erfasst keine über Dateien übertragenen Zahlen.
 `--full` führt zusätzlich alle `audit_*.py`, die Grafik zur Buchskala,
-beide HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
+die drei HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
 Ergebnis auf die Konsole. Die Fallprüfung dazu steht in `test_book_wz.py`.
 Die privaten Quellkopien sind hierfür entbehrlich. Wo vorhanden, prüft
 `--verify-sources` zusätzlich die lokalen Dateien.
 
+### Grundlagen der ersten 15 Etappen
+
+Die [Gegenrechnung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) benötigt nur
+die Standardbibliothek. Sie prüft die Auswahl und die α-Zweige unabhängig
+von den älteren Rechenmodulen. Der zweite Aufruf vergleicht die
+[HTML-Ansicht](../07_outputs/Grundlagen.html) und die [SVG-Grafik](../07_outputs/figures/auswahl_98a.svg)
+mit den berechneten Werten. Zum Neuerzeugen bei beiden Skripten in
+dieser Reihenfolge `--write` anstelle von `--check` verwenden.
+
+```powershell
+py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check
+py -3.13 -B -X utf8 scripts/build_foundations.py --check
+py -3.13 -B -X utf8 -m unittest discover -s tests -p test_early_foundations.py
+```
+
 ### Einzelaufrufe und Neuerzeugung
 
 Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
-Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
+Die drei HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell

@@ -1,6 +1,10 @@
 # Analyse
 
-## Stand nach Etappe 79 vom 14.12.2026
+## Stand nach Etappe 80 vom 14.12.2026
+
+Die [neue Rechnung zu den Etappen 1 bis 15](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+prüft die α-Zweige und die Auswahlregel mit rationalen Intervallen.
+Die drei Rundungsfolgen lassen sich [im Browser vergleichen](../07_outputs/Grundlagen.html).
 
 Die [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) vergleicht die beiden frühen Massentabellen
 und überprüft die Übergänge zu den späteren Rechnungen.
@@ -11,6 +15,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [early_foundations.json](early_foundations.json) | Acht α-Profile, fünf Druckvergleiche, Auswahlgrenzen und 17 teils voneinander abhängige Werte aus J0033. |
 | [initial_mass_residuals.csv](initial_mass_residuals.csv) | 13 Vergleiche, durchgehend Heimwert minus Referenz. Die Normierung verwendet nur die Unsicherheit der Referenz. |
 | [resonance_scale.json](resonance_scale.json) | Zwölf Auslassungsproben für Δ, η-Vielfache und 22 Mesonen bei elf festen Skalen |
 | [delta_slope.json](delta_slope.json) | H008, D117–D120, Faktor vor b+C, Gegenprüfung anhand aller vier Grenzordnungen |

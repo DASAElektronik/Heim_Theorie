@@ -4,7 +4,12 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 79 vom 14.12.2026
+## Stand nach Etappe 80 vom 14.12.2026
+
+Die [Gegenrechnung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) verwendet die
+[Druckwerte für α](alpha_audit/inputs.json) und [N₁ und N₂](alpha_audit/order_limit_inputs.json).
+Sie prüft die Grenzen vor (98a) und vergleicht drei Rundungsfolgen.
+Die Varianten der Massenrechnung bleiben unverändert.
 
 Die [Grundlagenprüfung](../06_docs/GRUNDLAGENPRUEFUNG_2026-12-14.md) vergleicht die beiden frühen Massentabellen
 und überprüft die Übergänge zu den späteren Rechnungen.
