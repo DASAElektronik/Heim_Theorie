@@ -1,8 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 62
+## Aktuelle Anschlussfragen nach Etappe 63
 
-Stand vom 14.12.2026 nach Prüfung des [Umbaus bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md).
+Stand vom 14.12.2026 nach Prüfung der [Sternchen und Mittelwerte](../06_docs/MESON_STARS_2026-12-14.md).
+
+- Wo wurde die Verfeinerung von (110) für κ = 0 aus H003 S. 297
+  rechnerisch umgesetzt? Welche Zusatzbedingung entscheidet über die
+  ungeraden Ordnungen? Welche Vergleichstabelle benennt die Messwerte?
 
 - Welche Zwischenwerte sind bei η(130) und den leeren äußeren Zonen
   von η(36) und η(307) gespeichert? Wie wird der Rest von (108)
@@ -13,8 +17,7 @@ Stand vom 14.12.2026 nach Prüfung des [Umbaus bei Bandbreite null](../06_docs/E
 
 - Wie wurde die negative Bandbreite bei η(21) behandelt? Welche
   Zwischenergebnisse wurden vor der Ausgabe für η(6) und η(373)
-  gespeichert? Wie wurde bei der Ausgabe gerundet? Bezieht sich der
-  Mittelwerthinweis auf 374 auf die theoretischen oder empirischen Zahlen?
+  gespeichert? Wie wurde bei der Ausgabe gerundet?
 
 - Welche Fassung von (111b) liegt den Feldwerten zugrunde? Lassen sich
   Aᵥ, α₋/α₊ und die beiden Kopplungen aus datierten Unterlagen belegen?

@@ -4,7 +4,12 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 62 vom 14.12.2026
+## Stand nach Etappe 63 vom 14.12.2026
+
+Die [Ergänzung zu den Sternchen](alpha_audit/meson_stars_inputs.json)
+enthält die drei zusätzlichen Listen und fünf gesondert gewählte
+Vergleichswerte aus PDG 1982. Die [Auswertung](../06_docs/MESON_STARS_2026-12-14.md)
+verwendet unverändert die ursprünglichen neutralen Einträge.
 
 Die [Gegenprobe zu (107a)](../06_docs/ETA_107A_2026-12-14.md)
 setzt die verschobene vierte Besetzung auf null und erhöht die dritte

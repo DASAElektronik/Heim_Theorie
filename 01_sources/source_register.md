@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Sternchen und Mittelwerte vom 14.12.2026
+
+[Etappe 63](../03_notes/MESON_STARS_SOURCES_2026-12-14.md) verbindet
+die Sternchen in H004 mit H003 S. 297. H012 und S009 dienen dem
+Textvergleich. M008 liefert historische Vergleichsbereiche.
+
 ## Umbau nach (107a) vom 14.12.2026
 
 [Etappe 62](../03_notes/ETA_107A_SOURCES_2026-12-14.md) trennt die
@@ -405,6 +411,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | M005 | Historische Primaerreferenz, englische Fassung | Louis de Broglie: The wave nature of the electron, Nobel Lecture12.12.1929 | https://www.nobelprize.org/uploads/2016/04/broglie-lecture.pdf | Druck247-249/PDF4-6 visuell geprueft; Hash/Umfang in03_notes/WAVE_REFERENCE_2026-09-06.md |
 | M006 | Historische Messdatenzusammenstellung | Particle Data Group: Review of Particle Properties, Physics Letters50B Nr.1, April1974 | https://pdg.lbl.gov/rpp-archive/files/Physics-Letters-B-1974-v50.pdf | Abgerufen2026-10-18; lokal mainstream_reference/PDG_1974_Review_of_Particle_Properties.pdf; Grundmassentabelle visuell geprüft; kein Beweis der originalen F_S-Eingaben; Hash/Scope in03_notes/FS_PROVENANCE_SOURCES_2026-10-18.md |
 | M007 | Historische Experimentalpublikation | Kirsten/Richter/Jessberger: Rejection of Evidence for Nonzero Neutrino Rest Mass from Double Beta Decay, PRL50,474–477(1983) | https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.50.474 | Bibliografie und APS-Abstract, kein Volltext; Metadaten/Umfang in05_analysis/neutrino_book_sources.json |
+| M008 | Historische Messdatenzusammenstellung | Particle Data Group, Review of Particle Properties, Physics Letters 111B, April 1982 | https://pdg.lbl.gov/rpp-archive/files/Physics-Letters-B-1982-v111.pdf | Abruf 14.12.2026, lokal mainstream_reference/PDG_1982_Review_of_Particle_Properties.pdf. Meson Table S. 9, 12, 14 geprüft. Eigene Vergleichsauswahl, Zuordnung durch Heim offen. SHA-256 in 03_notes/MESON_STARS_SOURCES_2026-12-14.md |
 
 ## Prioritaet fuer lokale Ablage
 

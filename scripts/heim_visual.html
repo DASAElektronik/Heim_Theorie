@@ -127,7 +127,27 @@ details .inside{padding:15px 0 7px;max-width:900px}
 .math{font:20px/1.48 var(--serif);overflow-wrap:anywhere}
 .steps{padding-left:22px}
 .steps li{margin:11px 0;padding-left:4px}
-#eta114{scroll-margin:12px}
+#eta114,#stars{scroll-margin:12px}
+#stars .inside{max-width:950px}
+#starPanel{margin:18px 0 12px}
+#starPanel .line{padding-bottom:10px;border-bottom:1px solid var(--rule)}
+#starPair{max-width:100%}
+#starRail{position:relative;margin:61px 0 25px;height:53px;border-top:2px solid #2c5e70}
+#starRail span{position:absolute;top:-50px;transform:translateX(-50%);white-space:nowrap;font-size:15px;text-align:center;line-height:20px}
+#starRail b{position:absolute;top:-6px;transform:translateX(-50%);width:10px;height:10px;background:#1f5468;border-radius:50%}
+#starRail.spread{margin-top:85px}
+#starRail.spread span{top:-74px}
+#starRail svg{position:absolute;width:100%;height:26px;top:-30px}
+#starRail .mid{color:#8e3f0b;font-weight:bold}
+#starRail b.mid{background:#e87825;border-radius:0;transform:translateX(-50%) rotate(45deg)}
+#starRail i{position:absolute;top:22px;height:16px;background:#b9e8ef;border-inline:2px solid #00698b}
+#starRail i:before{content:"";position:absolute;height:24px;top:-4px;left:50%;border-left:2px solid #00698b}
+#starRail em{position:absolute;transform:translateX(-50%);top:6px;border-left:2px dashed #aa4b0d;height:38px}
+#starRail.compact{height:5px;margin-bottom:12px}
+#starComparison{font-size:16px}
+#starGrid{margin-top:6px}
+#starComparison b{color:#005d78}
+@media(max-width:510px){#starRail span{font-size:13px}#starPanel{padding-inline:7px}}
 #eta114 .line{margin:18px 0 12px}
 #eta114 table{border-collapse:collapse;width:100%;margin-bottom:14px;background:white}
 #eta114 th,#eta114 td{padding:10px 4px;border-block-end:1px solid var(--rule);text-align:center}
@@ -294,6 +314,18 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <h2>Die Rechnung prüfen</h2>
 <p class="caption">Die Bilder veranschaulichen Rechenschritte. Die Vergleichswerte sind Heims Tabellenwerte von 1996. Ein experimenteller Test steht hier aus.</p>
 <details id="work"><summary id="workTitle">Der Rechenweg</summary><div class="inside" id="trace"></div></details>
+<details id="stars"><summary>Warum steht η(6) zweimal im Buch?</summary>
+<div class="inside">
+<p>Heim druckt 956,8302 MeV zuerst ohne Stern und gleich danach mit Stern. Auch der nächste Eintrag η(9) ist markiert. Auf S. 374 verweist Heim auf Mittelwerte. In sechs Listen stehen alle 18 Sternchen paarweise nebeneinander.</p>
+<figure class="chart" id="starPanel">
+<div class="line"><label for="starPair"><b>Zwei markierte Terme und ihr Mittel in MeV</b></label><select id="starPair"></select></div>
+<div aria-live="polite">
+<div id="starRail"></div>
+<figcaption id="starComparison"></figcaption>
+<p id="starGrid" class="small"></p>
+</div></figure>
+<p class="small">Wir mitteln benachbarte Sternwerte in der Reihenfolge des Buches. Die Paarung und die Auswahl der Vergleichswerte aus der Mesonentabelle der Particle Data Group von 1982 sind unsere Lesart. Heim nennt an dieser Stelle keine einzelnen Messwerte. Für K und π ist hier nur das Zahlenmittel dargestellt.</p>
+</div></details>
 <details id="eta114"><summary>Kann ein anderer Spin oder eine andere Ladung die Lücke schließen?</summary>
 <div class="inside">
 <p>Heim lässt in (114) offen, wie sich Spin und Ladung mit der Anregung ändern. Bei η(62) gibt er dafür keine Werte an. Wir probieren zwei Änderungen getrennt aus. Der Rechner oben behält die Grundquantenzahlen.</p>
@@ -361,7 +393,7 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <p>Burkhard Heim, <i>Elementarstrukturen der Materie</i>, Band II, 1996. Alle Seitenzahlen beziehen sich auf die gedruckte Ausgabe.</p>
 <p><b>Raumidee</b> · Vorwort der Herausgeber, S. viii–ix. Die Würfelprojektion ist eine eigene Illustration. Das abstrakte Gitter V₆ wird im Umfeld von (101a) und (102) erläutert.</p>
 <p><b>Grundmuster</b> · S. 277–278 und 372. Die 25 Einträge einschließlich des zusammengefassten π±-Paars sind aus der Tabelle übernommen. Die Balken verwenden eine lineare Skala mit zwei Pixeln Mindestbreite.</p>
-<p><b>η-Rechnung</b> · S. 302, 328–348, 371–374. Gleichungen (98), (105), (107a), (108–114). Die Druckwerte mit Sternchen und das doppelte η(6) bleiben erhalten. S. 374 erwähnt eine Mittelwertbildung. Die genaue Zuordnung bleibt offen.</p>
+<p><b>η-Rechnung</b> · S. 302, 328–348, 371–374. Gleichungen (98), (105), (107a), (108–114). Die Druckwerte mit Sternchen und das doppelte η(6) bleiben erhalten. S. 374 erwähnt eine Mittelwertbildung. Band I, S. 297, nennt arithmetische Mittel und ein feineres Raster. Die Paarbildung ist eine eigene Prüfung.</p>
 <p class="small">Die offline gespeicherten Werte sind eine eigene Nachrechnung mit festen Annahmen. Die Darstellung enthält keine aktuellen Messdaten. Die Berichte zu den Etappen 59 und 60 dokumentieren die Massenrechnung und die Grenzen der Zonen.</p>
 </dialog>
 <script>
@@ -670,6 +702,51 @@ for(const row of data.eta107a){
   $("boundaryTabs").append(button);
 }
 showBoundary(130);
+
+const familyName={eta:"η",K0:"K⁰","K+":"K⁺",pi0:"π⁰"};
+for(const [i,pair] of data.stars.pairs.entries()){
+  const names=pair.orders.map(n=>familyName[pair.family]+"("+n+")*");
+  $("starPair").add(new Option(names.join(" und "),i));
+}
+function starView(){
+  const pair=data.stars.pairs[+$("starPair").value];
+  const [a,b]=pair.terms_MeV.map(Number),mean=Number(pair.mean_MeV);
+  const ref=pair.family==="eta"?data.stars.historical.find(r=>r.positions[0]===pair.positions[0]):null;
+  const mass=Number(ref?.mass_MeV),error=Number(ref?.error_MeV);
+  const lo=ref?Math.min(a,mass-error):a,hi=ref?Math.max(b,mass+error):b;
+  const pos=x=>10+80*(x-lo)/(hi-lo);
+  const rail=$("starRail");
+  rail.classList.toggle("compact",!ref);
+  const spread=pos(mean)-pos(a)<28;
+  rail.classList.toggle("spread",spread);
+  const tag=(x,title,t,side)=>{
+    const anchor=spread?({left:14,right:86,mid:pos(mean)})[side]:x;
+    return '<span class="'+side+'" style="left:'+anchor+'%">'+title+"<br>"+printed(t)+'</span>'+
+      '<b aria-hidden="true" class="'+side+'" style="left:'+x+'%"></b>';
+  };
+  let body=tag(pos(a),"N = "+pair.orders[0]+" *",pair.terms_MeV[0],"left")+
+           tag(pos(mean),"Mittel",pair.mean_MeV,"mid")+
+           tag(pos(b),"N = "+pair.orders[1]+" *",pair.terms_MeV[1],"right");
+  if(spread){
+    body+='<svg aria-hidden="true" viewBox="0 0 100 26" preserveAspectRatio="none">'+
+      [a,mean,b].map((x,i)=>line([14,pos(mean),86][i],0,pos(x),26,'stroke="#718695" vector-effect="non-scaling-stroke"')).join("")+'</svg>';
+  }
+  if(ref){
+    body+='<i style="left:'+pos(mass-error)+'%;width:'+(pos(mass+error)-pos(mass-error))+'%"></i>'+
+          '<em style="left:'+pos(mean)+'%"></em>';
+    const status={inside:"innerhalb",below:"unterhalb",above:"oberhalb"}[ref.mean];
+    $("starComparison").innerHTML="<b>PDG 1982 · "+ref.label+" · "+de(mass,ref.mass_MeV.split(".")[1]?.length||0)+" ± "+de(error,ref.error_MeV.split(".")[1]?.length||0)+" MeV</b><br>Das arithmetische Mittel liegt "+status+" des blau markierten Bereichs.";
+    const grid=pair.grid.printed_inverses.center;
+    const warning=Math.min(...grid.beta)<0?" Die Belegung verletzt eine Bandbreitenbedingung.":"";
+    $("starGrid").textContent="Im feineren Raster aus Band I liegt die Mitte der Ordnungen bei N′ = "+grid.order+". Mit den übrigen Eingaben aus Band II folgen dort rechnerisch "+de(grid.m*data.scales.eta_ground*4,4)+" MeV bei Kalibrierung an η(0)."+warning;
+  }else{
+    $("starComparison").textContent="Die beiden Sternwerte stehen in der Liste für "+familyName[pair.family]+" an Position "+pair.positions.join(" und ")+".";
+    $("starGrid").textContent=pair.family==="pi0"?"Für π⁰ gilt wie für η die Doublettziffer κ = 0.":"Bei K ist die Doublettziffer κ = 1. Heims Rastervorschlag für κ = 0 erklärt diese Sterne allein nicht.";
+  }
+  rail.innerHTML=body;
+}
+$("starPair").onchange=starView;
+starView();
 let probeOrder=62;
 function showProbe(){
   const width=$("probeWidth").value;
@@ -809,7 +886,7 @@ function route(){
   const target=location.hash.slice(1);
   page(choices.some(s=>s.id===target)?target:"eta");
   if(target==="structure"||target==="eta107a")$(target).scrollIntoView();
-  if(target==="eta114"){$("eta114").open=true;$("eta114").scrollIntoView()}
+  if(target==="eta114"||target==="stars"){$(target).open=true;$(target).scrollIntoView()}
 }
 window.addEventListener("hashchange",route);
 ground(0);refresh();route();

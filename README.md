@@ -47,6 +47,11 @@ die vierte Zone gibt vier ab. [Alle fünf Fälle im Vergleich](06_docs/ETA_107A_
 
 [![η(130) vor und nach dem Umbau nach (107a)](07_outputs/figures/eta_130_umbau.png)](07_outputs/Heims_Theorie.html#eta107a)
 
+[Warum steht η(6) zweimal im Buch?](07_outputs/Heims_Theorie.html#stars)
+Unter **Die Rechnung prüfen** lassen sich alle neun Sternpaare ansehen.
+Die [Herleitung](06_docs/MESON_STARS_2026-12-14.md) trennt die Mittel
+der Druckwerte von Heims Vorschlag für ein feineres Resonanzraster.
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -85,8 +90,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 62 vom 14.12.2026** sind 71 Befundgruppen dokumentiert.
-Alle 465 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 63 vom 14.12.2026** sind 73 Befundgruppen dokumentiert.
+Alle 474 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -130,7 +135,13 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 62
+## Forschungsabschlüsse bis Etappe 63
+
+14.12.2026, Etappe 63.
+[Heims Sternchen und Mittelwerte](06_docs/MESON_STARS_2026-12-14.md).
+FIND-072 rekonstruiert die neun Paare in der Druckreihenfolge.
+FIND-073 prüft den Rastervorschlag aus Band I an den vier η-Paaren.
+474 Tests.
 
 14.12.2026, Etappe 62.
 [Umbau bei Bandbreite null](06_docs/ETA_107A_2026-12-14.md).

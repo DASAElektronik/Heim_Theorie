@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist die [Prüfung des Umbaus bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md)
-aus Etappe 62 mit 71 Befundgruppen und 465 bestandenen Tests.
+Aktuell ist die [Prüfung der Sternchen und Mittelwerte](../06_docs/MESON_STARS_2026-12-14.md)
+aus Etappe 63 mit 73 Befundgruppen und 474 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -19,8 +19,12 @@ aus Etappe 62 mit 71 Befundgruppen und 465 bestandenen Tests.
   Die geprüften direkten Ersetzungen schließen die Lücke nicht.
 - [x] Die fünf η-Fälle mit minimaler Bandbreite null prüfen.
   Bei festem N erhöht der Umbau nach (107a) die Summe m um eins.
-- [ ] Die Sternchen auf S. 373–375 und den Mittelwerthinweis auf
-  S. 374 klären. Mit η(6) und η(9) beginnen.
+- [x] Die Sternchen auf S. 373–375 und den Mittelwerthinweis auf
+  S. 374 mit Band I S. 297 vergleichen. Neun gedruckte Zweierblöcke.
+- [ ] Welche Formelfassungen oder Programme verwenden Heims feineres
+  Raster mit j = 4? Gibt es eine Auswahlregel für ungerade Ordnungen?
+- [ ] Eine historische Vergleichstabelle suchen, die Sternterme
+  konkreten Teilchen, Datenjahren und Unsicherheiten zuordnet.
 - [ ] Für η(130), η(36) und η(307) nach Originalausgaben der äußeren
   Zonen suchen. Gibt es eine Genauigkeitsvorgabe für (108) nach TRC?
 - [ ] Rechenblätter zur unmarkierten η(62) auf eine abweichende

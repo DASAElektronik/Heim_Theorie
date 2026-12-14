@@ -1662,6 +1662,66 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_107a.py --check. Die Ganzzahl j und rationale Schranken für exp(−(j+1)/3) und exp(−j/3) werden durch Dezimalrechnung nachgeprüft.",
       "next_check": "Den Status der diskreten Auswahl anhand einer ausdrücklich begründeten Toleranz oder Projektionsregel im Quellenmaterial untersuchen."
+    },
+    {
+      "finding_id": "FIND-072",
+      "kind": "own_diagnostic",
+      "claim": "In den sechs H004-Mesonenlisten stehen alle 18 Sterne in neun Zweierblöcken. Die doppelte η(6) lässt sich als Einzelwert und als Bestandteil eines Mittels mit η(9) lesen. Ihr gedrucktes Paar ergibt 968,92675 MeV. H003 diskutiert arithmetische Mittel für κ=0 ausdrücklich.",
+      "source_ids": [
+        "H003",
+        "H004",
+        "H012",
+        "S009",
+        "M008"
+      ],
+      "source_locator": "H004 Druck 355, 372–376. H003 Druck 296–297. H012 Druck 167–169. S009 Tabelle 3b, PDF 35. M008 Meson Table S. 9, 12, 14.",
+      "assumptions": "Maximale Sternfolgen in Druckreihenfolge pro Familie, arithmetisches Mittel der gedruckten Zahlen, halbe letzte Stelle an jedem Endpunkt. Fünf eigene historische Vergleichskandidaten vor Einsicht in M008 festgelegt.",
+      "scope": "85 Positionen. Mit M008 liegen zwei der vier η-Mittel im jeweiligen Vergleichsbereich. Keines der vier Paare hat zugleich zwei Außenwerte außerhalb und eine Mitte im Bereich. Die K-Familien mit κ=1 enthalten ebenfalls Sternpaare.",
+      "not_established": "Die Paarung ist aus dem Satz erschlossen. Keine gesicherte empirische Einzelzuordnung, historische Eingabedatei, Bestätigung durch unabhängige Wiederholung oder aktuelle Messbewertung.",
+      "evidence_paths": [
+        "00_admin/ETA_STARS_PLAN.md",
+        "03_notes/MESON_STARS_SOURCES_2026-12-14.md",
+        "06_docs/MESON_STARS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/meson_stars_inputs.json",
+        "scripts/audit_meson_stars.py",
+        "05_analysis/meson_stars_results.json",
+        "tests/test_meson_stars.py",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_meson_stars.py --check. Exakte Brüche, Positions- und Mittelwertkontrollen in tests/test_meson_stars.py.",
+      "next_check": "Nach einer Arbeitstabelle mit theoretischen Termen, benannten Messwerten, Unsicherheiten und Datenjahren suchen."
+    },
+    {
+      "finding_id": "FIND-073",
+      "kind": "conditional_bridge",
+      "claim": "Bei κ=0 erfüllt das in Band I erwogene Raster f_fein(2n)=f_alt(n). Unter ansonsten festen Eingaben von Band II reproduziert der Mittelpunkt der verfeinerten Ordnungen keines der vier arithmetischen η-Paarmittel.",
+      "source_ids": [
+        "H003",
+        "H004"
+      ],
+      "source_locator": "H003 Druck 296–297, PDF 302–303. H004 Druck 302, 328–341, 343–344 und 372–374. (108–112).",
+      "assumptions": "Gezielte Änderung nur des Terms aus (110), j=4 und b′=b/2. Feste neutrale η-Grundquantenzahlen und drei H004-Profile. Eigene Wahl r=n₁+n₂ als Mittelpunkt, Skala an η(0) gebunden.",
+      "scope": "Vier η-Paare, je drei Profile. Rational eingeschlossene Ganzzahlentscheidungen. Die erste Mitte bei r=15 liefert im Hauptprofil (24,38,52,0) und β₂=−5195. Die Ergebnisse unterscheiden sich auch vom Mittel der neu berechneten Endpunkte.",
+      "not_established": "Die Mittelpunktwahl ist keine Heim zugeschriebene Auswahlregel. Keine vollständige Rechnung mit den geänderten Konstanten aus Band I und keine Aussage zu anderen Zwischenpunkten oder einer allgemeinen empirischen Verbesserung.",
+      "evidence_paths": [
+        "00_admin/ETA_STARS_PLAN.md",
+        "03_notes/MESON_STARS_SOURCES_2026-12-14.md",
+        "06_docs/MESON_STARS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/meson_stars_inputs.json",
+        "scripts/audit_meson_stars.py",
+        "05_analysis/meson_stars_results.json",
+        "tests/test_meson_stars.py",
+        "07_outputs/Heims_Theorie.html",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_eta_107a.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_meson_stars.py --check. Dezimale Gegenrechnung mit halbzahligen alten Ordnungen und überprüften geraden Punkten.",
+      "next_check": "Einen Originalbeleg für die Auswahl oder den Gebrauch der ungeraden neuen Ordnungen suchen. Ohne Auswahlregel keine Anpassung über benachbarte N."
     }
   ]
 }

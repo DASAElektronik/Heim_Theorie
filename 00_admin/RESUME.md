@@ -1,6 +1,23 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 62 vom 14.12.2026
+## Aktuell · Etappe 63 vom 14.12.2026
+
+[Warum η(6) zweimal vorkommt](../06_docs/MESON_STARS_2026-12-14.md) ·
+[Sternpaare vergleichen](../07_outputs/Heims_Theorie.html#stars) ·
+[Quellen](../03_notes/MESON_STARS_SOURCES_2026-12-14.md).
+73 Befundgruppen, 474 Tests bestanden.
+
+- FIND-072 rekonstruiert neun Paare in den sechs Listen. H003 S. 297
+  nennt arithmetische Mittel. Die eigene Vergleichsauswahl aus PDG 1982
+  liefert für keines der vier η-Paare einen Treffer allein durch Mittelung.
+- FIND-073 trennt die Mitte zweier Ordnungen im feineren Raster vom
+  Mittel ihrer Massen. Die geraden neuen Ordnungen erhalten die alten
+  Werte, solange die anderen Eingaben unverändert bleiben.
+- [Nächster Schritt](TODO.md) ist eine Quellenprüfung zur Verwendung
+  des feineren Rasters in anderen Fassungen, insbesondere zu den
+  ungeraden Ordnungen. Keine Wahl der Zuordnung nach Trefferlage.
+
+## Verlauf · Etappe 62 vom 14.12.2026
 
 [Umbau bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md) ·
 [Vorher und nachher](../07_outputs/Heims_Theorie.html#eta107a) ·

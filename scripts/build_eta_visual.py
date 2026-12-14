@@ -4,10 +4,11 @@ from decimal import localcontext
 import json
 
 if __package__:
-    from . import audit_eta_107a as boundary
+    from . import audit_eta_107a as boundary, audit_meson_stars as stars
     from . import audit_eta_114 as substitutions, audit_eta_resonance as eta, audit_eta_structure as structure
 else:
     import audit_eta_107a as boundary
+    import audit_meson_stars as stars
     import audit_eta_114 as substitutions
     import audit_eta_resonance as eta
     import audit_eta_structure as structure
@@ -38,6 +39,7 @@ def payload(precision=60):
                     scales={k: float(v) for k, v in scales.items()}, summary=primary["summary"],
                     params=primary["params"], limit=primary["limit"],
                     gaps=gaps, massGap=bounds["mass_gap_62"],
+                    stars=json.loads(stars.OUTPUT.read_text(encoding="utf-8")),
                     eta107a=cases, stepKeV=edge["step_keV"][0],
                     eta114=json.loads(substitutions.OUTPUT.read_text(encoding="utf-8")),
                     roots=profiles["equation_105"]["summary"])
