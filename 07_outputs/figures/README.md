@@ -1,5 +1,11 @@
 # Grafischer Einstieg
 
+## Etappe 60 · Strukturgrenzen
+
+[Zwei Lücken für η(62)](eta_62_grenzen.png) aus dem
+[interaktiven Vergleich](../Heims_Theorie.html#structure).
+[Herleitung](../../06_docs/ETA_STRUCTURE_2026-12-14.md)
+
 ## Etappe 59 · Raumidee und η-Resonanzen
 
 Das [Projektlogo als SVG](heim_logo.svg) verwendet dieselben Linien und

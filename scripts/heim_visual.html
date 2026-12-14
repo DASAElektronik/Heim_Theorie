@@ -83,6 +83,18 @@ select{max-width:100%;min-width:0;padding:6px 8px;font-size:14px}
 #plot svg,#intervals svg{display:block;width:100%;overflow:visible}
 #tip{position:absolute;background:var(--night);color:white;border-radius:6px;padding:6px 12px;pointer-events:none;font-size:14px;box-shadow:0 2px 6px #0001}
 .chart{margin-top:16px;padding:16px 21px;background:white;border-radius:10px;border:1px solid var(--rule)}
+#structure{scroll-margin:12px}
+#gapTitle{font:23px var(--serif)}
+#gapBody{padding:10px 0 0}
+#gapBody p{max-width:890px}
+.ruler{position:relative;margin:52px 7% 47px;height:21px;border-inline:2px solid #264d66;background:repeating-linear-gradient(120deg,#edf4f8 0 5px,#dce8f0 5px 7px)}
+.ruler span{position:absolute;top:24px;color:var(--muted);font-size:14px}
+.ruler .low{left:0;transform:translateX(-25%)}
+.ruler .high{right:0;transform:translateX(25%)}
+.ruler strong{position:absolute;top:-35px;transform:translateX(-50%);white-space:nowrap;color:#85390b}
+.ruler i{position:absolute;top:-9px;width:3px;height:33px;background:#ae4b0d;transform:translateX(-50%)}
+#gapFoot{padding-top:12px;border-top:1px solid var(--rule);margin-top:16px}
+#gapFoot button{font-size:15px}
 #chartfoot{border-top:1px solid var(--rule);padding-top:10px}
 details{border-block-end:1px solid var(--rule);padding:15px 0}
 details:first-of-type{margin-top:12px;border-top:1px solid var(--rule)}
@@ -216,6 +228,16 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <figcaption class="line" id="chartfoot"><label class="small" for="printedOrders">Buchwerte auf S. 372–373</label><select id="printedOrders"></select></figcaption>
 </figure>
 </section>
+<section class="block" id="structure" aria-labelledby="structureTitle">
+<div class="line"><h2 id="structureTitle">Wo die Zonen an Grenzen stoßen</h2>
+<div class="seg"><button data-gap="21">η(21)</button><button data-gap="62">η(62)</button>
+<select id="chooseGap" aria-label="Alle auffälligen Ordnungen"></select></div></div>
+<p class="caption">Bei 14 von 34 verschiedenen η-Ordnungen liegt die benötigte Zahl in einer Lücke. Die Schraffur zeigt den Bereich, den keine ganzzahlige Besetzung unter den geprüften Strukturregeln erreichen kann.</p>
+<figure class="chart">
+<h3 id="gapTitle"></h3><div id="gapBody" aria-live="polite"></div>
+<figcaption class="line" id="gapFoot"><span class="small">Fester Spin und feste Ladung · Bandbreiten ab null zugelassen</span><button id="gapJump">Im Rechner ansehen ↑</button></figcaption>
+</figure>
+</section>
 <section class="block">
 <h2>Die Rechnung prüfen</h2>
 <p class="caption">Die Bilder veranschaulichen Rechenschritte. Die Vergleichswerte sind Heims Tabellenwerte von 1996. Ein experimenteller Test steht hier aus.</p>
@@ -273,7 +295,7 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <p><b>Raumidee</b> · Vorwort der Herausgeber, S. viii–ix. Die Würfelprojektion ist eine eigene Illustration. Das abstrakte Gitter V₆ wird im Umfeld von (101a) und (102) erläutert.</p>
 <p><b>Grundmuster</b> · S. 277–278 und 372. Die 25 Einträge einschließlich des zusammengefassten π±-Paars sind aus der Tabelle übernommen. Die Balken verwenden eine lineare Skala mit zwei Pixeln Mindestbreite.</p>
 <p><b>η-Rechnung</b> · S. 302, 328–348, 371–374. Gleichungen (98), (105), (107a), (108–114). Die Druckwerte mit Sternchen und das doppelte η(6) bleiben erhalten. S. 374 erwähnt eine Mittelwertbildung. Die genaue Zuordnung bleibt offen.</p>
-<p class="small">Die offline gespeicherten Werte sind eine eigene Nachrechnung mit festen Annahmen. Die Darstellung enthält keine aktuellen Messdaten. Die vollständigen Rechenschritte stehen im Projektbericht zur Etappe 59.</p>
+<p class="small">Die offline gespeicherten Werte sind eine eigene Nachrechnung mit festen Annahmen. Die Darstellung enthält keine aktuellen Messdaten. Die Berichte zu den Etappen 59 und 60 dokumentieren die Massenrechnung und die Grenzen der Zonen.</p>
 </dialog>
 <script>
 "use strict";
@@ -418,6 +440,7 @@ function refresh(){
   $("verdict").textContent=!c?(N===2488?"Die Grenzmasse wird separat berechnet.":"Für dieses N fehlt ein Tabellenwert."):(N===0&&key==="eta_ground"?"Kalibrierwert der Skala":(ok?"Innerhalb":"Außerhalb")+" der Druckrundung.");
   const L=data.limit;
   $("limitInfo").textContent="Bei N = "+L.N_floor+" beträgt die Energie mit der gewählten Skala "+de(energy(L.N_floor),5)+" MeV. Die maximalen Besetzungen ("+L.top.x.join(", ")+") ergeben dagegen "+de(unit()*L.top.m,5)+" MeV. Heim druckt als Maximum "+printed(L.maximum_check.printed_MeV)+" MeV. Der letzte ganzzahlige Schritt liegt unter dieser Grenze.";
+  if(data.gaps[N])gapView(N);
   trace();plot();
 }
 function setOrder(n){
@@ -490,6 +513,41 @@ $("plot").onkeydown=e=>{
   const target={Home:0,End:end,ArrowLeft:N-1,ArrowRight:N+1,ArrowDown:N-1,ArrowUp:N+1,PageUp:N+10,PageDown:N-10}[e.key];
   if(target!==undefined){e.preventDefault();setOrder(clamp(target,0,end))}
 };
+// Every point in an open hatched interval is excluded, even after relaxing (107a).
+function ruler([lo,hi],x,places){
+  const pos=100*(x-lo)/(hi-lo);
+  const title=de(x,places);
+  return '<div class="ruler" role="img" aria-label="Ziel '+title+' liegt zwischen '+de(lo)+' und '+de(hi)+'">'+
+    '<span class="low">'+de(lo)+'</span><span class="high">'+de(hi)+'</span>'+
+    '<strong style="left:clamp(34px,'+pos+'%,calc(100% - 34px))">'+title+'</strong>'+
+    '<i style="left:'+pos+'%"></i></div>';
+}
+function gapView(n){
+  $("chooseGap").value=n;
+  press("[data-gap]","gap",n);
+  const bounds=data.gaps[n],w=data.series[n][5];
+  $("gapTitle").textContent="η("+n+") · Der Zielwert W₁ aus Gleichung (108)";
+  let body=ruler(bounds,w,3);
+  if(n===21){
+    body+="<p>Bei höchstens 25 Einheiten in der ersten Zone erreichen die vier Zonen zusammen höchstens "+de(bounds[0])+". Schon 26³ ergibt "+de(bounds[1])+". Der orange Strich liegt dazwischen. Die gedruckte Energie lässt sich an η(0) kalibriert treffen, während die Besetzung die Strukturregel verletzt.</p>";
+  }else{
+    body+="<p>Die vorgegebene Anregung verlangt W₁ ≈ "+de(w,3)+". Selbst wenn der letzte Term jeden Wert zwischen 0 und 1 annehmen dürfte, bliebe dieser Zwischenraum unerreichbar.</p>";
+  }
+  if(n===62){
+    const row=data.massGap,check=row.post_hoc_print_bounds.half;
+    body+='<hr><h3 class="math">Zweite Prüfung · Die Summe m aus der gedruckten Energie</h3>'+
+      ruler(row.excluded_m_gap,check.possible_m[0],0)+
+      '<p>Auch ohne (108) bleibt eine Lücke. Aus den gedruckten Energien für η(0) und η(62) folgt bei üblicher Rundung nur m = '+de(check.possible_m[0])+
+      '. Bei höchstens 27 Einheiten in Zone 1 ist m höchstens '+de(row.excluded_m_gap[0])+'. Ab 28 ist m mindestens '+de(row.excluded_m_gap[1])+'. Der Energieabstand beträgt selbst bei günstiger Rundung mehr als 1,38 MeV.</p>';
+  }
+  $("gapBody").innerHTML=body;
+  $("gapJump").textContent="N = "+n+" im Rechner ansehen ↑";
+}
+for(const n of Object.keys(data.gaps))$("chooseGap").add(new Option("N = "+n,n));
+all("[data-gap]").forEach(b=>b.onclick=()=>setOrder(+b.dataset.gap));
+$("chooseGap").onchange=e=>setOrder(+e.target.value);
+$("gapJump").onclick=()=>{setOrder(+$("chooseGap").value);$("eta").scrollIntoView()};
+gapView(21);
 function intervals(){
   const el=$("intervals"),w=el.clientWidth;
   if(!w)return;
@@ -601,6 +659,7 @@ window.addEventListener("resize",()=>{plot();intervals()});
 function route(){
   const target=location.hash.slice(1);
   page(choices.some(s=>s.id===target)?target:"eta");
+  if(target==="structure")$("structure").scrollIntoView();
 }
 window.addEventListener("hashchange",route);
 ground(0);refresh();route();

@@ -4,7 +4,10 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 59 vom 14.12.2026
+## Stand nach Etappe 60 vom 14.12.2026
+
+Die [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) verwenden eine Obermenge der zulässigen
+Zonenbesetzungen und eine getrennte Prüfung der Summen m.
 
 Die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) verwendet dieselben Abschriften für die Auswahl
 aus N. Die [Visualisierung](../07_outputs/Heims_Theorie.html) ergänzt

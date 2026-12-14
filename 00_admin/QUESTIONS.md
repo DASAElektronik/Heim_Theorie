@@ -1,8 +1,11 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 59
+## Aktuelle Anschlussfragen nach Etappe 60
 
-Stand vom 14.12.2026 nach der [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md).
+Stand vom 14.12.2026 nach Prüfung der [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md).
+
+- Wurde η(62) mit einer anderen Strukturregel oder anderen Quantenzahlen
+  berechnet? Welche Rechenblätter dokumentieren den Übergang (114)?
 
 - Wie wurde die negative Bandbreite bei η(21) behandelt? Welche
   Zwischenergebnisse wurden vor der Ausgabe für η(6) und η(373)

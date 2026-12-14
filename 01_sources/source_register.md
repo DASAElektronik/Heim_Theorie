@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Strukturgrenzen vom 14.12.2026
+
+[Etappe 60](../03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md)
+vergleicht H004, H015 und H010 im Fall η(21). Geladene Zeilen im
+Ausdruck sind von der neutralen Nachrechnung getrennt.
+
 ## η-Zonen vom 14.12.2026
 
 Die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) ordnet die H004-Druckseiten den PDF-Seiten zu.

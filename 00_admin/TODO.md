@@ -7,14 +7,18 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Maßgeblich ist die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) in Etappe 59
-mit 66 Befundgruppen und 436 bestandenen Tests.
+Maßgeblich sind die [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) aus Etappe 60
+mit 68 Befundgruppen und 446 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
 - [x] η(6) und η(373) mit festem N aus (108–110) prüfen.
-- [ ] η(21) mit der Behandlung der negativen zweiten Bandbreite in
-  erhaltenen Rechnungen vergleichen. Keine neuen Zonen frei einsetzen.
+- [x] η(21) mit den erreichbaren Programmzweigen aus H015 und H010
+  vergleichen. Der historische Einzelausdruck bleibt offen.
+- [ ] Rechenblätter zur unmarkierten η(62) auf eine abweichende
+  Strukturregel oder eine dokumentierte Änderung nach (114) prüfen.
+  Keine neuen Quantenzahlen nach Trefferlage einsetzen.
+- [ ] Die fünf η-Fälle mit minimaler Bandbreite null gesondert prüfen.
 - [ ] Originalausgaben mit mehr Stellen suchen. Die Sternchen auf 373–375
   und die Mittelwertkonvention auf 374 gesondert klären.
 - [ ] Originale Rechenblätter für Aᵥ, α₋/α₊ und die Kopplungen zu (111b)

@@ -1,6 +1,20 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 59 vom 14.12.2026
+## Aktuell · Etappe 60 vom 14.12.2026
+
+[Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) · [Grafischer Vergleich](../07_outputs/Heims_Theorie.html#structure) ·
+[Quellen](../03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md).
+68 Befundgruppen, 446 Tests bestanden.
+
+- FIND-067 schließt 14 der 34 verschiedenen gedruckten η-Ordnungen
+  bei festem Spin und fester Ladung sogar unter gelockerten Bedingungen
+  aus. H015 und H010 sind getrennte Nachrechnungen, kein Originalausdruck.
+- FIND-068 zeigt bei η(62) eine Lücke der Energiesumme unabhängig von
+  (108). Mit den Grundquantenzahlen bleibt der Abstand über 1,38 MeV.
+- [Nächste Spur](TODO.md) sind Originalbelege zu η(62) und einer
+  möglichen Änderung der Spin- oder Ladungszuordnung nach (114).
+
+## Verlauf · Etappe 59 vom 14.12.2026
 
 [Interaktive Darstellung](../07_outputs/Heims_Theorie.html) · [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) ·
 [Rechenläufe](../scripts/README.md). 66 Befundgruppen, 436 Tests bestanden.

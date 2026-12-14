@@ -1518,6 +1518,63 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_resonance.py --check und py -3.13 -B scripts/build_eta_visual.py --check. Drei Kopplungspaare und Kontrolle durch die allgemeinere Rechnung aus Etappe 55.",
       "next_check": "Ursprüngliche Ausgaben, Mittelwertbildung auf Druck 374 und Behandlung der negativen Bandbreite bei η(21) prüfen."
+    },
+    {
+      "finding_id": "FIND-067",
+      "kind": "conditional_conflict",
+      "claim": "Bei 14 von 34 verschiedenen gedruckten η-Ordnungen liegt W₁ außerhalb aller unter nichtnegativen Bandbreiten möglichen Bereiche von (108). Bei η(21) trennen 16900 und 17576 die beiden Fälle.",
+      "source_ids": [
+        "H004",
+        "H015",
+        "H010"
+      ],
+      "source_locator": "H004 Druck 277–278, 321, 323, 328–330, 334–344 und 372–374. H015 PDF 4–5, 7, 21–23. H010 C 894–953 und Pascal 452–494 mit Aufrufern.",
+      "assumptions": "η neutral mit festen Grundquantenzahlen und Yᵢ=1. Die drei Buchprofile aus Etappe 59 getrennt. Der Exponentialterm darf jeden Wert aus [0,1] annehmen, alle Bandbreiten dürfen null werden.",
+      "scope": "35 Einträge einschließlich des doppelten η(6). Dieselben 14 Ausschlüsse bei allen drei Kopplungspaaren. H010 und H015 getrennte Rekonstruktionen für N=21. Dort würde der W4>1-Zweig nicht erreicht.",
+      "not_established": "Keine Identifikation eines historischen neutralen η(21)-Ausdrucks. Kein Beweis der Lösbarkeit der übrigen 20 Ordnungen, der physikalischen Zuordnung oder der historischen Programmwirkung.",
+      "evidence_paths": [
+        "00_admin/ETA_STRUCTURE_PLAN.md",
+        "03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md",
+        "06_docs/ETA_STRUCTURE_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_coupled_existence.py",
+        "05_analysis/eta_structure_results.json",
+        "tests/test_eta_structure.py",
+        "07_outputs/Heims_Theorie.html",
+        "04_reconstruction/alpha_audit/historical_constants_inputs.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_structure.py --check. Rationale Schranken und direkte ganzzahlige Gegenprobe in tests/test_eta_structure.py.",
+      "next_check": "Erhaltene neutrale η-Ausdrücke mit Zonentupeln und Behandlung des Nullrands prüfen. Die fünf Fälle mit Bandbreite null gesondert untersuchen."
+    },
+    {
+      "finding_id": "FIND-068",
+      "kind": "conditional_conflict",
+      "claim": "Die Druckenergien von η(0) und η(62) verlangen m=163536 für η(62). Die Strukturbedingungen schließen alle Summen zwischen 163387 und 164836 aus. Dies gilt unabhängig von der Wahl der Anregungsfunktion.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "H004 Druck 277–278, 321, 323, 328, 343–344 und 372–373. Gleichungen (98e), (107), (107a), (111–112).",
+      "assumptions": "Neutrales η, Φ=0 in beiden Zuständen, positives gemeinsames S, gedruckte Grundbesetzung mit m₀=59093. Ganzzahlige verschobene Zonen mit nichtnegativen Bandbreiten.",
+      "scope": "Die vorab geplante Zählung erkannte η(62). Nachträgliche analytische Schranke und Kontrolle bei voller letzter Druckeinheit. Mindestens 1,38 MeV Abstand bei beiden Rundungsbreiten.",
+      "not_established": "Keine Prüfung einer veränderten Spin- oder Ladungszuordnung nach (114). Keine Feststellung einer historischen Fehlerursache oder experimentellen Widerlegung.",
+      "evidence_paths": [
+        "00_admin/ETA_STRUCTURE_PLAN.md",
+        "03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md",
+        "06_docs/ETA_STRUCTURE_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_coupled_existence.py",
+        "05_analysis/eta_structure_results.json",
+        "tests/test_eta_structure.py",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_structure.py --check. Rationale Rechnung mit beiden Endpunkten der Druckintervalle und unabhängige Summenprüfung.",
+      "next_check": "Originalunterlagen zu η(62) gezielt auf eine abweichende Strukturregel oder Feldzuordnung prüfen. Ein geändertes f(N) allein genügt im festen Zweig nicht."
     }
   ]
 }

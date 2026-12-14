@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 59 vom 14.12.2026
+## Stand nach Etappe 60 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [eta_structure_results.json](eta_structure_results.json) | Rationale Schranken zu (108), Zählung der möglichen Energiesummen und separate Archivprofile für η(21) |
 | [eta_resonance_results.json](eta_resonance_results.json) | Feste η-Ordnungen, drei Kopplungspaare und separate Grenzdiagnose. Keine neue Kalibrierung an Resonanzen |
 | [field_coefficient_results.json](field_coefficient_results.json) | r-Identität, Kopplungspaare und der Vergleich aller 25 Grundmassen mit ν(e₀) als Eingabe |
 | [neutral_spacing_results.json](neutral_spacing_results.json) | Ganzzahlige Schritte bei 58 Resonanzpositionen, zwei Rundungsbreiten und Z-Gegenprobe |

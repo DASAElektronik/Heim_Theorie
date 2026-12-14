@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 59 vom 14.12.2026
+## Prüfstand nach Etappe 60 vom 14.12.2026
 
-436 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+446 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell
@@ -15,21 +15,23 @@ py -3.13 -B scripts/plot_book_mass_scale.py --check
 py -3.13 -B scripts/audit_field_coefficient.py --check
 py -3.13 -B scripts/audit_neutral_spacing.py --check
 py -3.13 -B scripts/audit_eta_resonance.py --check
+py -3.13 -B scripts/audit_eta_structure.py --check
 py -3.13 -B scripts/build_eta_visual.py --check
 ```
 
 Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
 der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
 
-Für eine neue Ausgabe der beiden η-Dateien in derselben Reihenfolge
+Für eine neue Ausgabe der drei η-Dateien in derselben Reihenfolge
 jeweils `--write` verwenden. `heim_visual.html` ist die Vorlage.
 Die fertige [HTML-Datei](../07_outputs/Heims_Theorie.html) direkt im
 Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 
-### Rechner der Etappen 40–59
+### Rechner der Etappen 40–60
 
 | Skript | Prüfbereich |
 |---|---|
+| `audit_eta_structure.py` | Strukturgrenzen für η, Energiesummen und bedingte Nachrechnung der Archivzweige |
 | `audit_eta_resonance.py` | η-Auswahl aus N, Summen, Bandbreiten und Grenzdiagnose |
 | `build_eta_visual.py` | Interaktive HTML-Datei mit den η-Ordnungen 0–2488, 25 Grundmustern und Würfelprojektion |
 | `audit_field_coefficient.py` | r-Identität und Eliminierung von Aᵥ mit ν(e₀) |

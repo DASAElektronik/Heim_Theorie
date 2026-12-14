@@ -1,5 +1,14 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 60, Strukturgrenzen für η
+
+[Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) · [Grafischer Vergleich](../07_outputs/Heims_Theorie.html#structure). Prüfplan 70da7f3. FIND-067
+schließt 14 verschiedene Ordnungen unter gelockerten Bedingungen aus.
+FIND-068 isoliert für η(62) eine Lücke unabhängig von der Anregung.
+Der kurze Beweis und die breitere Toleranz für η(62) sind nachträgliche
+Kontrollen. Zehn neue Tests, 446 insgesamt bestanden. Alle 66 alten
+Befunde erhalten.
+
 ## 14.12.2026 – Etappe 59, η-Rekonstruktion und interaktive Darstellung
 
 [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) · [Interaktive Darstellung](../07_outputs/Heims_Theorie.html). Plan 62242ad vor

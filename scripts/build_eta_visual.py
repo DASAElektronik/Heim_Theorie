@@ -4,9 +4,10 @@ from decimal import localcontext
 import json
 
 if __package__:
-    from . import audit_eta_resonance as eta
+    from . import audit_eta_resonance as eta, audit_eta_structure as structure
 else:
     import audit_eta_resonance as eta
+    import audit_eta_structure as structure
 
 TEMPLATE = eta.book.ROOT / "scripts/heim_visual.html"
 OUTPUT = eta.book.ROOT / "07_outputs/Heims_Theorie.html"
@@ -22,12 +23,16 @@ def payload(precision=60):
         profiles = eta.calculate(precision)["profiles"]
         primary = profiles["printed_inverses"]
         checks = primary["checks"]
+        bounds = json.loads(structure.OUTPUT.read_text(encoding="utf-8"))
+        gaps = {str(r["N"]): r["excluded_gap"] for r in bounds["profiles"]["printed_inverses"]["rows"]
+                if r["excluded_gap"]}
         # Keep the full exact selection in Python. JS uses formatted traces only for display.
         series = [[*r["x"], r["m"], float(r["W1"]), float(r["W5"]) if r["W5"] is not None else None]
                   for r in rows]
         return dict(series=series, ground=ground, printed=tokens, checks=checks,
                     scales={k: float(v) for k, v in scales.items()}, summary=primary["summary"],
                     params=primary["params"], limit=primary["limit"],
+                    gaps=gaps, massGap=bounds["mass_gap_62"],
                     roots=profiles["equation_105"]["summary"])
 
 

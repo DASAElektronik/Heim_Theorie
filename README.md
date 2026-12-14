@@ -32,6 +32,10 @@ in dieser Projektion unberücksichtigt.
 
 [![Vier Zonen für η(6)](07_outputs/figures/eta_zonen.png)](07_outputs/Heims_Theorie.html)
 
+Im Abschnitt **Wo die Zonen an Grenzen stoßen** lassen sich die
+14 auffälligen Ordnungen vergleichen. Bei η(62) sind zwei Lücken
+getrennt dargestellt. [Herleitung und Annahmen](06_docs/ETA_STRUCTURE_2026-12-14.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -70,8 +74,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 59 vom 14.12.2026** sind 66 Befundgruppen dokumentiert.
-Alle 436 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 60 vom 14.12.2026** sind 68 Befundgruppen dokumentiert.
+Alle 446 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -115,7 +119,12 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 59
+## Forschungsabschlüsse bis Etappe 60
+
+14.12.2026, Etappe 60.
+[Strukturgrenzen für η(21) und η(62)](06_docs/ETA_STRUCTURE_2026-12-14.md).
+FIND-067 und FIND-068 zeigen bei festem neutralem Zweig Lücken in
+der Anregung und bei η(62) zusätzlich in der Energiesumme. 446 Tests.
 
 14.12.2026, Etappe 59.
 [Die vier Zonen der η-Reihe](06_docs/ETA_RESONANCE_2026-12-14.md).
