@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell sind die [Rechnungen zur Δ-Reihe](../06_docs/DELTA_INTERVALL_2026-12-14.md)
-aus den Etappen 73–75 mit 89 Befundgruppen und 538 bestandenen Tests.
+Aktuell ist der [Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md)
+aus Etappe 76 mit 91 Befundgruppen und 542 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -18,6 +18,7 @@ aus den Etappen 73–75 mit 89 Befundgruppen und 538 bestandenen Tests.
 - [x] Zeitbezüge, Exponenten und Formeln (14a–14b₁) vergleichen.
 - [x] Grenzordnungen aus H013 PDF 60 unabhängig von Resonanzmassen testen.
 - [x] Intervalle für b und gemeinsamen Δ-Bereich in beiden Fassungen prüfen.
+- [x] Formeln für a, b und C in H008 prüfen und den Faktor zehn testen.
 - [ ] Historische Zwischenergebnisse zu o⁺⁺ und Ausdruck für N=302 suchen.
 - [ ] Programmbelege zu Resten über eins und historische Einzelausgabe für 15 / 8 suchen.
 

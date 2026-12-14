@@ -1,6 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 75
+## Aktuelle Anschlussfragen nach Etappe 76
+
+[Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md).
+Welche Quelle lag der Formel in D120 zugrunde? Welche Werte
+gibt es für b und C im doppelt geladenen Fall?
+
+## Verlauf nach Etappe 75
 
 [Grenzordnung und Δ-Reihe](../06_docs/DELTA_INTERVALL_2026-12-14.md).
 Welche Werte von a, b und N₃ sind im Programm für o⁺⁺ dokumentiert?

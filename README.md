@@ -109,8 +109,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 75 vom 14.12.2026** sind 89 Befundgruppen dokumentiert.
-Alle 538 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 76 vom 14.12.2026** sind 91 Befundgruppen dokumentiert.
+Alle 542 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -154,7 +154,13 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 75
+## Forschungsabschlüsse bis Etappe 76
+
+14.12.2026, Etappe 76.
+[Two Δ masses and the coefficient b](06_docs/DELTA_COEFFICIENTS_2026-12-14.md)
+vergleicht die Excel-Fassung 0.4 mit den Typoskripten. D120 verwendet
+das in Etappe 75 vermutete η-Produkt. Die Steigung bleibt offen.
+Ein Faktor 0,1 vor b+C trifft nur zwei der zwölf Δ-Zeilen.
 
 14.12.2026, Etappen 73–75.
 [Welche Rechnung passt zu den zwölf Δ-Zeilen?](06_docs/DELTA_INTERVALL_2026-12-14.md)

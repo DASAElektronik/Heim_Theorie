@@ -2199,6 +2199,62 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_product.py --check",
       "next_check": "Maschinenausgabe mit den ursprünglichen N=134, 137 und 302 vergleichen."
+    },
+    {
+      "finding_id": "FIND-090",
+      "kind": "version_difference",
+      "claim": "H008 enthält in D120 das aus den Δ-Zeilen vermutete Produkt η₁₁η₁₂ aus FIND-088 und den Faktor P²(1/k−1/4) aus FIND-085. In (14a) beider Typoskripte steht an der ersten Stelle nur η₁₁.",
+      "source_ids": [
+        "H008",
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H008 Elementarteilchen D68 und D117–D121, Konstante C14–C21. H013 PDF 20–22 und 60. H014 PDF 14–16. S012 downloads und anregung_ab_initio.py 134–140.",
+      "assumptions": "Formelprüfung der Version 0.4. Für die Rechnung P=3, k=2, κ=0, α aus H013. Gedruckte Koeffizienten und W₀ für die Zonenauswahl wie in FIND-088.",
+      "scope": "Der benannte Zusatz zu N₃ in D68 geht in D117–D120 nicht ein. Identische Datei in S012 über Git-Blob geprüft.",
+      "not_established": "Kein Nachweis einer historischen Originalimplementierung oder einer unabhängigen Vorhersage.",
+      "evidence_paths": [
+        "06_docs/DELTA_COEFFICIENTS_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "scripts/audit_delta_slope.py",
+        "scripts/audit_eta_product.py",
+        "scripts/audit_order_limit.py",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/delta_slope.json",
+        "tests/test_delta_slope.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_delta_slope.py --check",
+      "next_check": "Historische Ausgabe zu a, b, C und N₃ bei o⁺⁺ mit der Mappe vergleichen."
+    },
+    {
+      "finding_id": "FIND-091",
+      "kind": "own_diagnostic",
+      "claim": "Ein Faktor 0,1 vor b+C ergibt nur zwei Δ-Treffer, N=44 und 71. Die zwölf Resonanzen und L=35510 verlangen disjunkte Faktoren nahe 0,1. Die anderen drei Ladungszustände benötigen nach (15a) Faktoren nahe eins.",
+      "source_ids": [
+        "H008",
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H008 Elementarteilchen D68 und D117–D121, Konstante C14–C21. H013 PDF 20–22 und 60. H014 PDF 14–16. S012 downloads und anregung_ab_initio.py 134–140.",
+      "assumptions": "Formelprüfung der Version 0.4. Für die Rechnung P=3, k=2, κ=0, α aus H013. Gedruckte Koeffizienten und W₀ für die Zonenauswahl wie in FIND-088.",
+      "scope": "Nachträgliche Gegenprobe an D117 und D118 mit unverändertem C und festem a nach D120. Reelle Grenzbesetzungen mit abschließendem Abrunden.",
+      "not_established": "Kein Beleg für eine ausgelassene Zehn. Die Ursache des Unterschieds bleibt offen.",
+      "evidence_paths": [
+        "06_docs/DELTA_COEFFICIENTS_2026-12-14.md",
+        "06_docs/DELTA_INTERVALL_2026-12-14.md",
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "scripts/audit_delta_slope.py",
+        "scripts/audit_eta_product.py",
+        "scripts/audit_order_limit.py",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/delta_slope.json",
+        "tests/test_delta_slope.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_delta_slope.py --check",
+      "next_check": "Historische Ausgabe zu a, b, C und N₃ bei o⁺⁺ mit der Mappe vergleichen."
     }
   ]
 }

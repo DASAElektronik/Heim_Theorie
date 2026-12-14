@@ -1,5 +1,13 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 76, Vergleich mit der Excel-Fassung
+
+[Englische Rechennotiz](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md).
+Nachträgliche Prüfung von D117–D121 anhand von H008. Die Mappe
+belegt das η-Produkt als spätere Implementierung. Die Probe b+C
+geteilt durch zehn erklärt weder die Δ-Reihe noch die Grenzordnung.
+FIND-090 und FIND-091. Vier neue Tests, 542 bestanden.
+
 ## 14.12.2026 – Etappen 73–75, Grenzordnung und Δ-Reihe
 
 [Auswertung](../06_docs/DELTA_INTERVALL_2026-12-14.md) ·

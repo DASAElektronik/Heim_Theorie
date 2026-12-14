@@ -216,6 +216,13 @@ keine der drei Ladungsgruppen einen gemeinsamen Schnitt. Als
 nächster Beleg wäre eine historische Ausgabe mit a, b, W₀ und
 den vier Besetzungen für o⁺⁺ besonders wertvoll.
 
+## Nachtrag zu Etappe 76
+
+Die [englische Rechennotiz](DELTA_COEFFICIENTS_2026-12-14.md)
+belegt das Produkt in D120 der späteren Excel-Fassung 0.4.
+Die ursprüngliche Implementierung der Tabellen bleibt ungeklärt.
+Die zusätzliche Probe mit b+C geteilt durch zehn trifft zwei Zeilen.
+
 ## Reproduktion
 
 [Prüfbefehle](../scripts/README.md) · [Eingabe](../04_reconstruction/alpha_audit/order_limit_inputs.json) ·

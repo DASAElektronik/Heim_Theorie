@@ -4,7 +4,10 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 75 vom 14.12.2026
+## Stand nach Etappe 76 vom 14.12.2026
+
+Der [Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md)
+setzt die Konstanten aus H013 in die Formeln der Excel-Fassung ein.
 
 Die [Eingabe zu (15a)](alpha_audit/order_limit_inputs.json) enthält
 W₀, die Grenzordnung und die benötigten Nᵢ aus Anhang B sowie

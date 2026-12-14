@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 75 vom 14.12.2026
+## Stand nach Etappe 76 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [delta_slope.json](delta_slope.json) | H008, D117–D120, Faktor vor b+C, Gegenprüfung anhand aller vier Grenzordnungen |
 | [eta_product_results.json](eta_product_results.json) | Δ-Bereich für a und b, Nachkommastellen beider Fassungen und Gegenprobe mit Σ |
 | [slope_intervals.json](slope_intervals.json) | Intervalle für alle 181 Zeilen und Vergleich mit der Grenzordnung |
 | [order_limit_results.json](order_limit_results.json) | 21 Grenzen aus (15a) bei reellen und ganzzahligen Besetzungen |

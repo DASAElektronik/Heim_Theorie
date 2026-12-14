@@ -402,7 +402,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | H005 | Vortrag / Uebersetzung | `Basic thoughts on a unified field theory of matter and gravity 1976` | https://burkhardheim.de/assets/Burkhard%20Heim%20-%20Basic%20thoughts%20on%20a%20unified%20field%20theory%20of%20matter%20and%20gravity%201976.pdf | gefunden |
 | H006 | Tabelle / Arbeitsdatei | `Massenformel_nach_B_Heim_1982.pdf` | https://burkhardheim.de/assets/Massenformel_nach_B_Heim_1982.pdf | zu pruefen |
 | H007 | Tabelle / Arbeitsdatei | `Erweiterte_Massenformel_Nach_Heim_1989.pdf` | https://burkhardheim.de/assets/Erweiterte_Massenformel_Nach_Heim_1989.pdf | zu pruefen |
-| H008 | Spreadsheet | `Heim_1989_Massenformel_0.4.xlsm` | https://burkhardheim.de/assets/Heim_1989_Massenformel_0.4.xlsm | zu pruefen |
+| H008 | Spreadsheet | `Heim_1989_Massenformel_0.4.xlsm` | https://burkhardheim.de/assets/Heim_1989_Massenformel_0.4.xlsm | [Etappe 76](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md) prüft D68 und D117–D121 sowie den Git-Blob von S012 |
 | H009 | ZIP / Implementierung | `massformula89.zip` | https://burkhardheim.de/assets/massformula89.zip | zu pruefen |
 | H010 | ZIP / Implementierung | `massformula.zip` | https://burkhardheim.de/assets/massformula.zip | zu pruefen |
 | H011 | Datierter Autorenmanuskript-Scan | Magnetfeld und Drehimpulsdichte, datiert 21.12.1981; moderner Dateiname M0042 | https://heim-theory.com/wp-content/uploads/2025/10/M0042-Magnetfeld-und-Drehimpuls-B-Heim-1981.pdf | Motivation/H-Kette eng geprueft; keine bestaetigte Journalpublikation |

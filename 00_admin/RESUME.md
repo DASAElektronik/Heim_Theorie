@@ -1,6 +1,21 @@
 # Wiedereinstieg
 
-## Aktuell · Etappen 73–75 vom 14.12.2026
+## Aktuell · Etappe 76 vom 14.12.2026
+
+[Rechennotiz auf Englisch](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md) ·
+[Zahlen](../05_analysis/delta_slope.json). 91 Befundgruppen, 542 Tests bestanden.
+
+- FIND-090 belegt den Faktor vor P² und das η-Produkt in D120
+  der Mappe H008. Die Datei in Wessels Repository ist bytegleich.
+  Der Bezug zu Heims ursprünglichem Programm bleibt offen.
+- FIND-091 prüft einen Faktor 0,1 vor b+C. Nur N=44 und 71 treffen
+  die beiden Fenster. Für o⁺⁺ verlangen Δ-Reihe und Grenzordnung
+  verschiedene Faktoren. Bei den anderen drei Ladungen liegt der
+  aus der Grenze abgeleitete Faktor nahe eins.
+- Ein historischer Ausdruck mit a, b und C für o⁺⁺ wäre der nächste
+  Beleg. Kein weiterer freier Faktor ohne konkreten Quellenhinweis.
+
+## Verlauf · Etappen 73–75 vom 14.12.2026
 
 [Bericht](../06_docs/DELTA_INTERVALL_2026-12-14.md) ·
 [Δ-Reihe mit Schieberegler](../07_outputs/Resonanzvergleich.html#delta) ·
