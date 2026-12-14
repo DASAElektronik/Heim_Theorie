@@ -36,3 +36,23 @@ Sektoren ohne Lösung separat erfassen. Eine Suche mit vorgelegter
 Masse kann den Auswahlmechanismus prüfen, keine neue Masse vorhersagen.
 Für den übrigen Vergleich die zugehörigen Primärbelege, bereits
 erreichten Teilresultate und offenen Lücken einzeln ausweisen.
+
+## Nachtrag nach den ersten Rechnungen
+
+Nach der Reproduktion der beiden Suchen und der Skalenanpassung
+untersuchen wir zusätzlich zwei Fragen. Beide Proben sind explorativ.
+
+- Überschneiden sich bei gleicher Wahl der Energieterme die Intervalle
+  der 17 Grundmassen ohne Δ (±2 eV) und der elf Δ-Resonanzen aus
+  Etappe 77 (±50 eV)? Die Resonanzbesetzungen bleiben fest. Die
+  Rechnungen mit den Koeffizienten von S012 und mit den Druckwerten
+  von H013 werden getrennt.
+- Welche Ziele erreichen wir bei N = 1 bis 25 aus genau den 21
+  vorliegenden Grundzuständen, festem (|q|, P, Q), ohne weitere
+  Sektorwahl? Wir vergleichen (14) aus dem Port und unsere Lesart
+  sowie die Wirkung von (9). Fehlende Zuordnungen bleiben sichtbar.
+  Die Einschränkung auf 21 Grundzustände ist unsere Wahl.
+
+Die zusätzlichen Kontrollmassen sind log-gleichverteilt von 100 bis
+200000 MeV bei unveränderten Labels. Für die Wahrscheinlichkeit
+eines Treffers verwenden wir die Vereinigung der Massenintervalle.
