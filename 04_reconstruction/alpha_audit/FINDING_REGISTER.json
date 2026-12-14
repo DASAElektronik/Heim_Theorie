@@ -1491,6 +1491,33 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_neutral_spacing.py --check. Exakte Bruchrechnung der Schrittbedingung, gemeinsame Grundwerte und getrennte Sternchenkontrolle. 13 gemeinsame Tests in Etappe 58.",
       "next_check": "Ungerundete η-Ausgaben bei N=6 und 373 und die Mittelwertkonvention der Sternchen suchen. Die Gleichungen (108–110) getrennt von dieser notwendigen Bedingung prüfen."
+    },
+    {
+      "finding_id": "FIND-066",
+      "kind": "own_diagnostic",
+      "claim": "Mit den gedruckten inversen Kopplungen führt die η-Zonenauswahl bei N=6 und 373 zu m=103027 und 475302. Die getrennten Skalenbereiche aus FIND-065 bleiben bestehen. Die Lösungen von (105) ändern in beiden Fällen die vierte Zone.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "Druck 277–278, 302, 328–330, 334–348 und 372–374. Gleichungen (98), (105), (107a), (108–114).",
+      "assumptions": "B=P=Q=κ=q=0, k=1, Yᵢ=1. Fester Spin und feste Ladung. Hauptwurzel und gewöhnliche TRC. Grenzdiagnose mit nachträglich festgelegter schrittweiser Abrundung.",
+      "scope": "35 gedruckte η-Positionen mit 34 verschiedenen N. Bei halber letzter Einheit 34 einzelne Indexübereinstimmungen, 23 Energietreffer bei fester Kalibrierung an η(0). Bei 14 Ordnungen wird eine direkte Bandbreite negativ, bei fünf weiteren ist das Minimum null.",
+      "not_established": "Keine Identifikation der ursprünglichen Maschinenrechnung, keine vollständige Prüfung der Zulässigkeit, kein heutiger Messvergleich. Die Würfelprojektion ist eine eigene Illustration.",
+      "evidence_paths": [
+        "00_admin/ETA_RESONANCE_PLAN.md",
+        "06_docs/ETA_RESONANCE_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "05_analysis/book_mass_scale_results.json",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_resonance.py",
+        "tests/test_eta_resonance.py",
+        "scripts/build_eta_visual.py",
+        "scripts/heim_visual.html",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_resonance.py --check und py -3.13 -B scripts/build_eta_visual.py --check. Drei Kopplungspaare und Kontrolle durch die allgemeinere Rechnung aus Etappe 55.",
+      "next_check": "Ursprüngliche Ausgaben, Mittelwertbildung auf Druck 374 und Behandlung der negativen Bandbreite bei η(21) prüfen."
     }
   ]
 }

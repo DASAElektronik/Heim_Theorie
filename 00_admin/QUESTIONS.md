@@ -1,11 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 58
+## Aktuelle Anschlussfragen nach Etappe 59
 
-Stand vom 14.12.2026 nach dem [Feldvergleich](../06_docs/FIELD_COEFFICIENT_2026-12-14.md).
+Stand vom 14.12.2026 nach der [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md).
 
-- Welche Zonentupel liefern (108–110) für die beiden η-Zeilen N=6
-  und N=373? Wie wurde bei der Ausgabe gerundet? Bezieht sich der
+- Wie wurde die negative Bandbreite bei η(21) behandelt? Welche
+  Zwischenergebnisse wurden vor der Ausgabe für η(6) und η(373)
+  gespeichert? Wie wurde bei der Ausgabe gerundet? Bezieht sich der
   Mittelwerthinweis auf 374 auf die theoretischen oder empirischen Zahlen?
 
 - Welche Fassung von (111b) liegt den Feldwerten zugrunde? Lassen sich

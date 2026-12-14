@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 58 vom 14.12.2026
+## Stand nach Etappe 59 vom 14.12.2026
+
+Die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) verwendet dieselben Abschriften für die Auswahl
+aus N. Die [Visualisierung](../07_outputs/Heims_Theorie.html) ergänzt
+eine eigene Projektion des Raumkonzepts und ein Spektrum bis N=2488.
 
 Die [neutralen Resonanzen](alpha_audit/neutral_resonances.json)
 liefern 58 Positionen für die [Schrittprüfung](../06_docs/FIELD_COEFFICIENT_2026-12-14.md).

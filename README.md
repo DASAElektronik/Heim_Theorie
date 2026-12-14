@@ -7,6 +7,21 @@ verfehlen die Messwerte. Für die nachgerechneten W-Kandidaten ist ein
 Konflikt mit Heims Strukturregel belegt. Die physikalische Zuordnung der
 Resonanzen bleibt offen. [Abschlussbericht](06_docs/ABSCHLUSSBERICHT_2026-11-30.md)
 
+## Heims Theorie visualisieren
+
+[Interaktive Darstellung öffnen](07_outputs/Heims_Theorie.html) ·
+[Zur η-Rechnung und ihren Grenzen](06_docs/ETA_RESONANCE_2026-12-14.md)
+
+Die HTML-Datei lokal im Browser öffnen. Auf GitHub die Datei vorher
+herunterladen. Sie enthält alle Daten und funktioniert offline.
+
+- **Raumidee** zeigt eine drehbare Projektion mit drei bis sechs Achsen.
+- **Grundmuster** vergleicht die 25 gedruckten Ruheenergien.
+- **η-Resonanzen** zeigt für N = 0 bis 2488 die vier Zonen, die
+  Energiesumme, das Spektrum und einen umschaltbaren Rundungsvergleich.
+
+[![Vier Zonen für η(6)](07_outputs/figures/eta_zonen.png)](07_outputs/Heims_Theorie.html)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -45,8 +60,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 58 vom 14.12.2026** sind 65 Befundgruppen dokumentiert.
-Alle 423 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 59 vom 14.12.2026** sind 66 Befundgruppen dokumentiert.
+Alle 436 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -90,7 +105,12 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 58
+## Forschungsabschlüsse bis Etappe 59
+
+14.12.2026, Etappe 59.
+[Die vier Zonen der η-Reihe](06_docs/ETA_RESONANCE_2026-12-14.md).
+FIND-066 rekonstruiert die Ganzzahlen für η(6) und η(373). Ihre Skalen
+bleiben bei üblicher Druckrundung unvereinbar. 436 Tests.
 
 14.12.2026, Etappe 58.
 [Feldkoeffizienten und neutrale Resonanzen](06_docs/FIELD_COEFFICIENT_2026-12-14.md).

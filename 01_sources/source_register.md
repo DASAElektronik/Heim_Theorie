@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## η-Zonen vom 14.12.2026
+
+Die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) ordnet die H004-Druckseiten den PDF-Seiten zu.
+Ergänzt sind die Raumidee im Vorwort und die Grenzdiagnose auf
+S. 345–347. Die Grafiken sind eigene Illustrationen.
+
 ## Feldterme und Resonanzen vom 14.12.2026
 
 [Etappe 58](../03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md)

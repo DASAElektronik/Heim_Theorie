@@ -1,0 +1,58 @@
+"""Build the portable interactive H004 illustration, with no network or JS dependencies."""
+import argparse
+from decimal import localcontext
+import json
+
+if __package__:
+    from . import audit_eta_resonance as eta
+else:
+    import audit_eta_resonance as eta
+
+TEMPLATE = eta.book.ROOT / "scripts/heim_visual.html"
+OUTPUT = eta.book.ROOT / "07_outputs/Heims_Theorie.html"
+
+
+def payload(precision=60):
+    with localcontext() as ctx:
+        ctx.prec = precision
+        params = dict(eta.parameters())["printed_inverses"]
+        rows = [eta.select(i, params) for i in range(eta.LIMIT+1)]
+        tokens, scales = eta.inputs()
+        ground = eta.book.load_table()["rows"]
+        profiles = eta.calculate(precision)["profiles"]
+        primary = profiles["printed_inverses"]
+        checks = primary["checks"]
+        # Keep the full exact selection in Python. JS uses formatted traces only for display.
+        series = [[*r["x"], r["m"], float(r["W1"]), float(r["W5"]) if r["W5"] is not None else None]
+                  for r in rows]
+        return dict(series=series, ground=ground, printed=tokens, checks=checks,
+                    scales={k: float(v) for k, v in scales.items()}, summary=primary["summary"],
+                    params=primary["params"], limit=primary["limit"],
+                    roots=profiles["equation_105"]["summary"])
+
+
+def render(data):
+    template = TEMPLATE.read_text(encoding="utf-8")
+    marker = "/*HEIM_DATA*/null"
+    if template.count(marker) != 1:
+        raise ValueError("Expected one data insertion point")
+    block = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    return template.replace(marker, block.replace("<", r"\u003c"))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--write", action="store_true")
+    args = parser.parse_args()
+    data = payload()
+    if data != payload(90):
+        raise SystemExit("60/90 digit results differ")
+    html = render(data)
+    if args.check:
+        if OUTPUT.read_text(encoding="utf-8") != html:
+            raise SystemExit("Stored HTML differs")
+    else:
+        OUTPUT.write_text(html, encoding="utf-8", newline="\n")
+    print(f"OK: {OUTPUT.name}, {len(data['series'])} eta orders, {len(data['ground'])} ground masses")

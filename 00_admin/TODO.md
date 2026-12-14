@@ -7,13 +7,15 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Maßgeblich ist [Etappe 58](../06_docs/FIELD_COEFFICIENT_2026-12-14.md)
-mit 65 Befundgruppen und 423 bestandenen Tests.
+Maßgeblich ist die [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) in Etappe 59
+mit 66 Befundgruppen und 436 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
-- [ ] η(6) und η(373) mit festem N aus (108–110) prüfen und nach
-  Originalausgaben mit mehr Stellen suchen. Die Sternchen auf 373–375
+- [x] η(6) und η(373) mit festem N aus (108–110) prüfen.
+- [ ] η(21) mit der Behandlung der negativen zweiten Bandbreite in
+  erhaltenen Rechnungen vergleichen. Keine neuen Zonen frei einsetzen.
+- [ ] Originalausgaben mit mehr Stellen suchen. Die Sternchen auf 373–375
   und die Mittelwertkonvention auf 374 gesondert klären.
 - [ ] Originale Rechenblätter für Aᵥ, α₋/α₊ und die Kopplungen zu (111b)
   gegen Druck 342–343 und 376 prüfen. Die Feldverhältnisse passen zu

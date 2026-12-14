@@ -1,5 +1,15 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 59, η-Rekonstruktion und interaktive Darstellung
+
+[η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) · [Interaktive Darstellung](../07_outputs/Heims_Theorie.html). Plan 62242ad vor
+der neuen Auswertung. FIND-066 bestätigt die ganzzahligen Schritte
+für η(6) und η(373) mit den Druckkopplungen. 35 Resonanzpositionen,
+drei Kopplungsprofile und eine separate nachträgliche Grenzdiagnose.
+13 neue Tests, 436 insgesamt bestanden. Alle 65 alten Befunde erhalten.
+Die lokale HTML-Datei enthält die Visualisierungen der Raumidee,
+der Grundmuster und des η-Spektrums.
+
 ## 14.12.2026 – Etappe 58, Feldterm und neutrale Resonanzen
 
 [Bericht](../06_docs/FIELD_COEFFICIENT_2026-12-14.md) und

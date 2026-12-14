@@ -1,6 +1,20 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 58 vom 14.12.2026
+## Aktuell · Etappe 59 vom 14.12.2026
+
+[Interaktive Darstellung](../07_outputs/Heims_Theorie.html) · [η-Rekonstruktion](../06_docs/ETA_RESONANCE_2026-12-14.md) ·
+[Rechenläufe](../scripts/README.md). 66 Befundgruppen, 436 Tests bestanden.
+
+- FIND-066 liefert aus N=6 und 373 die Zonen zu m=103027 und 475302.
+  Die Rundungslücke aus FIND-065 bleibt erhalten. Bei 14 der 34
+  verschiedenen gedruckten Resonanzordnungen ist eine Bandbreite negativ.
+- Für die interaktive Ansicht die HTML-Datei lokal öffnen. Drei bis sechs
+  Koordinaten, 25 Grundmuster, η mit N=0 bis 2488. Die Projektion ist
+  eine Illustration, die Rechenwerte sind ein Test der Buchfassung.
+- [Nächster Vergleich](TODO.md) ist die Behandlung der negativen
+  Bandbreite bei η(21). Ungerundete Originalausgaben bleiben gesucht.
+
+## Verlauf · Etappe 58 vom 14.12.2026
 
 [Feldkoeffizienten und Resonanzen](../06_docs/FIELD_COEFFICIENT_2026-12-14.md)
 und [Quellennotiz](../03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md).
