@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Zuordnung nach (114) vom 14.12.2026
+
+[Etappe 61](../03_notes/ETA_114_SOURCES_2026-12-14.md) vergleicht H004
+S. 347–348 und 372–374 mit H006 und H013/H014. Die Anmerkung zu F±
+enthält keine Zuordnung zu N = 62.
+
 ## Strukturgrenzen vom 14.12.2026
 
 [Etappe 60](../03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md)

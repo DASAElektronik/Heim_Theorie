@@ -1,5 +1,13 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 61, Zuordnung nach (114)
+
+[Bericht](../06_docs/ETA_114_2026-12-14.md) · [Interaktive Gegenprobe](../07_outputs/Heims_Theorie.html#eta114).
+Prüfplan 692736f vor der neuen Rechnung. FIND-069 grenzt die
+Möglichkeiten direkter Ersetzungen für Spin und Ladung ein. Der
+Kurzbeweis für q = 2 entstand nach der Zählung. Neun neue Tests,
+455 insgesamt bestanden. Alle 68 alten Befunde erhalten.
+
 ## 14.12.2026 – Etappe 60, Strukturgrenzen für η
 
 [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) · [Grafischer Vergleich](../07_outputs/Heims_Theorie.html#structure). Prüfplan 70da7f3. FIND-067

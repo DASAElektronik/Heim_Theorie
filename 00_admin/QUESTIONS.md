@@ -1,8 +1,11 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 60
+## Aktuelle Anschlussfragen nach Etappe 61
 
-Stand vom 14.12.2026 nach Prüfung der [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md).
+Stand vom 14.12.2026 nach Prüfung von [Spin und Ladung bei η(62)](../06_docs/ETA_114_2026-12-14.md).
+
+- Wie ist der Umbau bei Bandbreite null auf S. 328 auf die fünf
+  betroffenen η-Ordnungen anzuwenden? Bleiben W₁ und Energie erhalten?
 
 - Wurde η(62) mit einer anderen Strukturregel oder anderen Quantenzahlen
   berechnet? Welche Rechenblätter dokumentieren den Übergang (114)?

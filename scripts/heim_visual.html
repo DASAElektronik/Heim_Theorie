@@ -103,6 +103,17 @@ details .inside{padding:15px 0 7px;max-width:900px}
 .math{font:20px/1.48 var(--serif);overflow-wrap:anywhere}
 .steps{padding-left:22px}
 .steps li{margin:11px 0;padding-left:4px}
+#eta114{scroll-margin:12px}
+#eta114 .line{margin:18px 0 12px}
+#eta114 table{border-collapse:collapse;width:100%;margin-bottom:14px;background:white}
+#eta114 th,#eta114 td{padding:10px 4px;border-block-end:1px solid var(--rule);text-align:center}
+#eta114 th:first-child{text-align:left;padding-left:9px}
+#eta114 thead{background:#e5eff5;color:#244a62}
+#eta114 td{color:var(--muted)}
+#eta114 td.hit{color:#005a71;background:#d6f4f4;font-weight:700}
+#eta114 td:last-child{font-weight:bold;background:#fff2e4;color:#873900}
+#eta114 .small{margin-top:12px}
+@media(max-width:510px){#eta114 table{font-size:14px}#eta114 th:first-child{padding-left:4px}}
 #intervals{max-width:790px;margin:12px 0}
 #spacePic{display:block;width:100%;max-height:485px;flex:1}
 #dimensions{margin:18px 0}
@@ -242,6 +253,21 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <h2>Die Rechnung prüfen</h2>
 <p class="caption">Die Bilder veranschaulichen Rechenschritte. Die Vergleichswerte sind Heims Tabellenwerte von 1996. Ein experimenteller Test steht hier aus.</p>
 <details id="work"><summary id="workTitle">Der Rechenweg</summary><div class="inside" id="trace"></div></details>
+<details id="eta114"><summary>Kann ein anderer Spin oder eine andere Ladung die Lücke schließen?</summary>
+<div class="inside">
+<p>Heim lässt in (114) offen, wie sich Spin und Ladung mit der Anregung ändern. Bei η(62) gibt er dafür keine Werte an. Wir probieren zwei Änderungen getrennt aus. Der Rechner oben behält die Grundquantenzahlen.</p>
+<p><strong>Spin.</strong> Setzt man den verdoppelten Spin Q direkt in (110) ein, enthält die Anregung den Faktor 1 − Q. Schon bei Q = 1 verschwindet sie. Bei höheren ganzzahligen Werten wird sie negativ.</p>
+<p><strong>Ladung.</strong> Wir halten den Spin bei null und ändern den Ladungsbetrag q im angeregten Zustand. Wie viele Möglichkeiten bleiben für die Anregung W₁, für die Energie und für beides zugleich?</p>
+<div class="line"><div class="seg" role="group" aria-label="Ordnung für die Ladungsprobe"><button data-probe="62">η(62)</button><button data-probe="21">η(21)</button></div>
+<label class="small">Toleranz <select id="probeWidth"><option value="half">Halbe letzte Stelle</option><option value="full">Ganze letzte Stelle</option></select></label></div>
+<div aria-live="polite">
+<table aria-label="Zahl verbleibender Möglichkeiten je Ladungsbetrag">
+<thead><tr><th scope="col">Ladung</th><th scope="col">W₁</th><th scope="col">Energie</th><th scope="col">Beides</th></tr></thead>
+<tbody id="probeRows"></tbody></table>
+<p id="probeResult"></p>
+</div>
+<p class="small">W₁ zählt Belegungen der ersten drei Zonen mit frei gewähltem Rest von 0 bis 1. Energie und „Beides“ zählen alle vier Zonen. Die Skala folgt aus η(0). Wir erlauben Bandbreiten ab null. Der Randfall q = 3 ist ein zusätzlicher Rechentest. Keine geänderte Ladung ist für diese Zeilen belegt.</p>
+</div></details>
 <details id="rounding"><summary>Können η(6) und η(373) dieselbe Skala haben?</summary>
 <div class="inside">
 <p>Jeder gedruckte Wert lässt ein kleines Intervall für die Skala S zu. Beide Werte sind gemeinsam möglich, wenn sich die beiden Balken überschneiden. Wähle die erlaubte Abweichung vom Druckwert.</p>
@@ -548,6 +574,33 @@ all("[data-gap]").forEach(b=>b.onclick=()=>setOrder(+b.dataset.gap));
 $("chooseGap").onchange=e=>setOrder(+e.target.value);
 $("gapJump").onclick=()=>{setOrder(+$("chooseGap").value);$("eta").scrollIntoView()};
 gapView(21);
+let probeOrder=62;
+function showProbe(){
+  const width=$("probeWidth").value;
+  press("[data-probe]","probe",probeOrder);
+  const rows=data.eta114.charge.map(row=>{
+    const counts=row.orders.find(o=>o.N===probeOrder)[width];
+    const cells=[counts.W1_triples,counts.energy_tuples,counts.joint_tuples];
+    return '<tr><th scope="row">q = '+row.q+(row.q===3?" · Rand":"")+'</th>'+
+      cells.map(t=>'<td class="'+(t?"hit":"")+'">'+t+'</td>').join("")+'</tr>';
+  });
+  $("probeRows").innerHTML=rows.join("");
+  const message=probeOrder===21
+    ?"Bei q = 0 passt die Energie allein. Bei q = 2 oder 3 bleibt nur die Bedingung für W₁ erfüllbar, wenn wir den Rest frei wählen."
+    :width==="full"
+      ?"Bei q = 2 passt jetzt eine Belegung zur Energie. Der Zielwert W₁ liegt aber weiter in einer Lücke."
+      :"Nur im Randfall q = 3 bleiben zwei Möglichkeiten für W₁. Die Energie scheitert bei allen vier Ladungsbeträgen.";
+  let explanation=message;
+  if(probeOrder===62 && width==="full"){
+    const q2=data.eta114.charge.find(row=>row.q===2).orders.find(o=>o.N===62);
+    const [lo,hi]=q2.full.open_W1_gap;
+    explanation+=" Er beträgt "+de(q2.W1[0],3)+" und liegt zwischen "+de(lo,3)+" und "+de(hi,3)+".";
+  }
+  $("probeResult").textContent="η("+probeOrder+") · "+explanation+" Keine Belegung erfüllt beide Bedingungen.";
+}
+all("[data-probe]").forEach(b=>b.onclick=()=>{probeOrder=Number(b.dataset.probe);showProbe()});
+$("probeWidth").onchange=showProbe;
+showProbe();
 function intervals(){
   const el=$("intervals"),w=el.clientWidth;
   if(!w)return;
@@ -660,6 +713,7 @@ function route(){
   const target=location.hash.slice(1);
   page(choices.some(s=>s.id===target)?target:"eta");
   if(target==="structure")$("structure").scrollIntoView();
+  if(target==="eta114"){$("eta114").open=true;$("eta114").scrollIntoView()}
 }
 window.addEventListener("hashchange",route);
 ground(0);refresh();route();

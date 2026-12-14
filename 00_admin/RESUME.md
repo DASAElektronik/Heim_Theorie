@@ -1,6 +1,21 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 60 vom 14.12.2026
+## Aktuell · Etappe 61 vom 14.12.2026
+
+[Spin und Ladung bei η(62)](../06_docs/ETA_114_2026-12-14.md) ·
+[Vergleich in der Grafik](../07_outputs/Heims_Theorie.html#eta114) ·
+[Quellen](../03_notes/ETA_114_SOURCES_2026-12-14.md).
+69 Befundgruppen, 455 Tests bestanden.
+
+- FIND-069 trennt Heims offene Funktionen in (114) von eigenen
+  Ersetzungen. Für η(62) ist keine abweichende Zuordnung belegt.
+  Bei q = 2 und ganzer letzter Stelle passt die Energie allein einmal.
+  Der Zielwert W₁ bleibt unerreichbar.
+- Ohne ursprüngliche Rechenblätter keine weiteren freien Ersetzungen.
+  [Nächster Schritt](TODO.md) sind die fünf η-Ordnungen mit minimaler
+  Bandbreite null und der Umbau nach (107a).
+
+## Verlauf · Etappe 60 vom 14.12.2026
 
 [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) · [Grafischer Vergleich](../07_outputs/Heims_Theorie.html#structure) ·
 [Quellen](../03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md).

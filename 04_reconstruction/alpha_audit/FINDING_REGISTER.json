@@ -1575,6 +1575,36 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_structure.py --check. Rationale Rechnung mit beiden Endpunkten der Druckintervalle und unabhängige Summenprüfung.",
       "next_check": "Originalunterlagen zu η(62) gezielt auf eine abweichende Strukturregel oder Feldzuordnung prüfen. Ein geändertes f(N) allein genügt im festen Zweig nicht."
+    },
+    {
+      "finding_id": "FIND-069",
+      "kind": "own_diagnostic",
+      "claim": "Zu η(62) ist in den geprüften Quellen keine konkrete Änderung nach (114) angegeben. Die direkte Ersetzung des Spins in (110) erlaubt bei Q*≥1 keine positive Anregung. Im gesonderten Ladungstest zu η(62) und η(21) erfüllt keine Besetzung (108) und die Druckenergie zugleich.",
+      "source_ids": [
+        "H004",
+        "H006",
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H004 Druck 253, 267–269, 277–278, 287–289, 302, 321–348, 365 und 372–374. H006 PDF 8–9. H013 PDF 21, 25, 39–40 und 53. H014 PDF 44.",
+      "assumptions": "H004 mit k=1, P=κ=0, Yᵢ=1, festem inversen Druckpaar, neutraler η-Grundskala. Getrennte eigene Ersetzungen in (110), nur in Φ oder bei Q=0 über q in der reduzierten Rechnung. Ungewichtete Bandbreiten ab null und Exponentialterm in [0,1].",
+      "scope": "Für den neutralen Zusatz nur in Φ wären selbst bei ganzer letzter Stelle mindestens 690182 Einheiten Q=2J erforderlich. Ladungsbeträge 0, 1, 2 und gesondert 3, zwei Druckbreiten. Bei η(62) mit q=2 und ganzer Stelle passt die Energie allein einmal.",
+      "not_established": "Keine Ladungs- oder Spinzuweisung an η(62), keine Identifikation mit F± oder f′(1514), keine allgemeine Widerlegung einer unbekannten Dynamik. Die verglichenen Fassungen liefern keine historische Rechenanweisung zu dieser Einzelzeile.",
+      "evidence_paths": [
+        "00_admin/ETA_114_PLAN.md",
+        "03_notes/ETA_114_SOURCES_2026-12-14.md",
+        "06_docs/ETA_114_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "scripts/audit_eta_114.py",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_coupled_existence.py",
+        "05_analysis/eta_114_results.json",
+        "tests/test_eta_114.py",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_114.py --check. Rationale Schranken, unabhängige Dezimalrechnung und direkte Summen in tests/test_eta_114.py.",
+      "next_check": "Ursprüngliche Rechenblätter zur η-Zeile suchen. Ohne neue Quellen keine freie Wahl von Z oder qₓ. Unabhängig davon den Umbau am Nullrand nach (107a) prüfen."
     }
   ]
 }

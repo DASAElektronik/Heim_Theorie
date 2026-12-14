@@ -36,6 +36,11 @@ Im Abschnitt **Wo die Zonen an Grenzen stoßen** lassen sich die
 14 auffälligen Ordnungen vergleichen. Bei η(62) sind zwei Lücken
 getrennt dargestellt. [Herleitung und Annahmen](06_docs/ETA_STRUCTURE_2026-12-14.md)
 
+Unter **Die Rechnung prüfen** lässt sich für η(62) und η(21)
+[der Einfluss von Spin und Ladung](07_outputs/Heims_Theorie.html#eta114)
+ansehen. Bei einer ganzen letzten Stelle passt für η(62) mit q = 2 die
+Energie allein. [Warum die Anregung trotzdem scheitert](06_docs/ETA_114_2026-12-14.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -74,8 +79,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 60 vom 14.12.2026** sind 68 Befundgruppen dokumentiert.
-Alle 446 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 61 vom 14.12.2026** sind 69 Befundgruppen dokumentiert.
+Alle 455 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -119,7 +124,12 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 60
+## Forschungsabschlüsse bis Etappe 61
+
+14.12.2026, Etappe 61.
+[Spin und Ladung bei η(62)](06_docs/ETA_114_2026-12-14.md).
+FIND-069 trennt die offene Zuordnung in (114) von eigenen Rechenproben.
+Keine der geprüften Änderungen erfüllt beide Bedingungen. 455 Tests.
 
 14.12.2026, Etappe 60.
 [Strukturgrenzen für η(21) und η(62)](06_docs/ETA_STRUCTURE_2026-12-14.md).

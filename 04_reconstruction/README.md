@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 60 vom 14.12.2026
+## Stand nach Etappe 61 vom 14.12.2026
+
+Die [Prüfung zu (114)](../06_docs/ETA_114_2026-12-14.md) trennt
+Heims Grundquantenzahlen von eigenen Ersetzungen. Die Eingaben für
+η(0), η(21) und η(62) bleiben unverändert.
 
 Die [Strukturgrenzen der η-Reihe](../06_docs/ETA_STRUCTURE_2026-12-14.md) verwenden eine Obermenge der zulässigen
 Zonenbesetzungen und eine getrennte Prüfung der Summen m.
