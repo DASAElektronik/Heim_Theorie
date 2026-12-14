@@ -1,5 +1,12 @@
 # Grafischer Einstieg
 
+## Etappe 59 · Raumidee und η-Resonanzen
+
+Das [Projektlogo als SVG](heim_logo.svg) verwendet dieselben Linien und
+dieselbe Farbe wie die [interaktive Darstellung](../Heims_Theorie.html).
+Die beiden Vorschauen zeigen die [Projektion mit sechs Achsen](raumidee_6d.png)
+und die [vier Zonen bei η(6)](eta_zonen.png).
+
 ## Etappe 57 · Eine Skala für 25 Massen?
 
 [Bericht und Rundungsannahmen](../../06_docs/BOOK_MASS_SCALE_2026-12-14.md).

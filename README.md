@@ -1,4 +1,4 @@
-# Heims Theorie
+# <img src="07_outputs/figures/heim_logo.svg" width="36" align="center" alt=""> Heims Theorie
 
 Arbeitsordner fuer eine nuechterne Rekonstruktion und Pruefung von Burkhard Heims Theorie.
 
@@ -15,10 +15,20 @@ Resonanzen bleibt offen. [Abschlussbericht](06_docs/ABSCHLUSSBERICHT_2026-11-30.
 Die HTML-Datei lokal im Browser öffnen. Auf GitHub die Datei vorher
 herunterladen. Sie enthält alle Daten und funktioniert offline.
 
-- **Raumidee** zeigt eine drehbare Projektion mit drei bis sechs Achsen.
+- **Raumidee** zeigt eine drehbare Würfelprojektion mit drei bis sechs Achsen.
 - **Grundmuster** vergleicht die 25 gedruckten Ruheenergien.
 - **η-Resonanzen** zeigt für N = 0 bis 2488 die vier Zonen, die
   Energiesumme, das Spektrum und einen umschaltbaren Rundungsvergleich.
+
+### Raumidee
+
+Die Farben zeigen, welche Kanten mit jeder zusätzlichen Koordinate
+hinzukommen. Der Würfel ist eine Zeichenhilfe. Heims Metrik bleibt
+in dieser Projektion unberücksichtigt.
+
+[![Projektion eines sechsdimensionalen Würfels mit 64 Ecken und 192 Kanten](07_outputs/figures/raumidee_6d.png)](07_outputs/Heims_Theorie.html)
+
+### η-Resonanzen
 
 [![Vier Zonen für η(6)](07_outputs/figures/eta_zonen.png)](07_outputs/Heims_Theorie.html)
 
