@@ -2548,6 +2548,32 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check",
       "next_check": "Bei den vier Zeilen ohne jede Massenlösung zuerst den Energieansatz und die historische Ausgabefassung prüfen."
+    },
+    {
+      "finding_id": "FIND-103",
+      "kind": "own_diagnostic",
+      "claim": "Bei u = 26 steht auf dem Ausdruck für N = 38, 39 und 40 nacheinander v = 37, 38 und 40. Die Differenz u³ − G₂(v) beträgt 1, −1443 und −4564. Alle 16 Besetzungen und Massen auf PDF 38 stimmen mit dem H015-Profil für den neutralen η-Zweig auf die gedruckte Stelle überein.",
+      "source_ids": [
+        "H015",
+        "H010"
+      ],
+      "source_locator": "H015 PDF 38, alle vollständigen Zeilen. MAIN auf PDF 4 und 19, GSTRUC auf 23, GMASS auf 24. H010 C Z. 894–953 und Pascal Z. 452–492 zum Vergleich.",
+      "assumptions": "Abschrift von PDF 38, N = 25 bis 40. Differenzen direkt aus den IK-Spalten. Getrennte Nachrechnung mit H015-Konstanten und IQINT als Abschneiden bei positiven Werten.",
+      "scope": "Fünf der 16 Zeilen weisen mindestens eine negative Differenz in Zone 2, 3 oder 4 auf. In GSTRUC ist kein lokaler Vergleich der zweiten Zahl mit der Grenze aus der ersten zu erkennen.",
+      "not_established": "Die Familienüberschrift fehlt auf dem Foto. Kein Nachweis der Herkunft der K⁰-Zeile bei N = 98 oder der Zulässigkeit sämtlicher Programmausgaben.",
+      "evidence_paths": [
+        "03_notes/K0_TRANSFER_SOURCES_2026-12-14.md",
+        "06_docs/K0_TRANSFER_2026-12-14.md",
+        "04_reconstruction/alpha_audit/h015_output_38.json",
+        "04_reconstruction/alpha_audit/historical_constants_inputs.json",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_historical_constants.py",
+        "scripts/audit_h015_output.py",
+        "05_analysis/h015_output_38.json",
+        "tests/test_h015_output.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_h015_output.py --check",
+      "next_check": "Anschlussseiten mit Familienkopf und N = 17 bis 24 suchen. Andere Ausgabefassungen getrennt halten."
     }
   ]
 }

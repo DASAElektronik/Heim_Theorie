@@ -164,7 +164,7 @@ def mass_gap_62(tokens):
 
 
 def historical_trace(w):
-    """Certify the ordinary integer part at N=21, even after adding up to 1e-7.
+    """Certify the ordinary integer parts for the supplied total, even with 1e-7 added.
 
     H010 Pascal uses 1e-10, C 1e-7 on nonnegative arguments. The H015
     comparison assumes truncation. No source binary or compiler is emulated.

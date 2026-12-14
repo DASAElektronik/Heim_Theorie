@@ -2,7 +2,7 @@
 
 ## Prüfstand nach Etappe 82 vom 14.12.2026
 
-620 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+624 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
@@ -35,8 +35,13 @@ getrennt nach passenden Massen und vergleicht die nach K_B
 gefilterten Tupel mit `cross_stage.json`. `build_review.py` prüft
 auch die Grafik zur Lücke bei N = 98.
 
+`audit_h015_output.py` vergleicht die [Ausgabe auf PDF 38](../04_reconstruction/alpha_audit/h015_output_38.json)
+mit dem H015-Profil aus Etappe 60 und der Initialisierung aus Etappe 41.
+`--check --verify-sources` prüft zusätzlich den lokalen Scan.
+
 ~~~powershell
 py -3.13 -B -X utf8 scripts/audit_k0_transfer.py --check
+py -3.13 -B -X utf8 scripts/audit_h015_output.py --check
 py -3.13 -B -X utf8 -m unittest discover -s tests -p test_k0_transfer.py
 ~~~
 

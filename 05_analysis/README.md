@@ -23,6 +23,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [h015_output_38.json](h015_output_38.json) | H015, PDF 38. Gedruckte und berechnete Besetzungen, strukturelle Differenzen und Massenabweichungen für N = 25 bis 40. |
 | [k0_transfer.json](k0_transfer.json) | Lücken in (11), Massensuche ohne K_B und Einfluss der Δ-Skala auf alle 22 Zeilen. |
 | [cross_stage.json](cross_stage.json) | 25 Auslassungsproben, η-Raster und Grenzen, Zeitangaben, 335 Kandidaten für 181 Zeilen und die beiden Wege für 22 Mesonen. |
 | [early_foundations.json](early_foundations.json) | Acht α-Profile, fünf Druckvergleiche, Auswahlgrenzen und 17 teils voneinander abhängige Werte aus J0033. |

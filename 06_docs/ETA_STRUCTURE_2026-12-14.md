@@ -169,6 +169,11 @@ beschreiben Rechengenauigkeit, keine experimentellen Unsicherheiten.
 
 ## 4. Historische Verfahren und Reichweite
 
+**Nachtrag vom 14. Dezember.** [Etappe 82](K0_TRANSFER_2026-12-14.md)
+prüft die 16 vollständigen Zeilen auf PDF 38 von H015. Die neutrale
+Rechnung liefert für N = 25 bis 40 die dort gedruckten Besetzungen
+und Massen. N = 21 ist in diesem Ausschnitt nicht enthalten.
+
 [Quellen und Stellenvergleich](../03_notes/ETA_STRUCTURE_SOURCES_2026-12-14.md).
 Im untersuchten FORTRAN-Listing sowie in den Pascal- und C-Fassungen
 führt der gewöhnliche Zweig von der Auswahl zur Massenrechnung ohne

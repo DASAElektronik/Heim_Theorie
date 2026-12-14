@@ -14,6 +14,10 @@ Ohne (11) treffen 18 der 22 Zeilen die Masse unter (9) bei der
 bisherigen Skala, 14 zusätzlich K_B. Bei K⁰ mit N = 98 ist nur
 K_B = 10 statt 25 möglich. Ein historischer Ablaufbeleg fehlt.
 
+FIND-103 dokumentiert die [H015-Ausgabe auf PDF 38](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md).
+Bei u = 26 erscheinen v = 37, 38 und 40. Die η-Rechnung liefert
+alle 16 vollständigen Zeilen. Der Familienkopf fehlt auf dem Foto.
+
 **Anschluss.** Bei K⁰ mit N = 161 zuerst die Energieform und
 die Tabellenausgabe vergleichen. Bei Δ mit N = 302 die unabhängige
 Ausgabe weiter suchen. Frühere Vergleichsfenster beibehalten.

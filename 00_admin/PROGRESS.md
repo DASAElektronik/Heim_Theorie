@@ -12,6 +12,12 @@ einzige Massenlösung mit K_B = 10. Die Suche über das gesamte
 gemeinsame Δ-Intervall wurde anschließend auf alle 22 Zeilen
 ausgedehnt. Der Prüfstand zeigt beide Steigungen je Zeile.
 
+**Ergänzung nach `9b0cec2`.** FIND-103 überprüft den Ausdruck
+auf PDF 38 des DESY-Scans. Die 16 vollständigen Zeilen stimmen mit
+der H015-Rechnung für den neutralen η-Zweig überein. Fünf Zeilen
+haben mindestens eine negative strukturelle Differenz. Der Beleg
+für eine eigene neutrale K⁰-Ausgabe bei N = 98 bleibt offen.
+
 ## 14.12.2026 – Etappe 81, Prüfung der Etappen 16 bis 80
 
 [Prüfplan](PRUEFPLAN_16_BIS_80.md) in `b231f32` ·

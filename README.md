@@ -50,6 +50,11 @@ Schon die erste Zone würde dann mehr beanspruchen, als die Formel
 bereitstellt. Lassen wir die Anregungsformel weg, gibt es genau eine
 Besetzung, die Masse und alle vier Grenzen einhält. Ihre Bandbreite
 beträgt **10 statt 25**.
+Ein [historischer Ausdruck](03_notes/K0_TRANSFER_SOURCES_2026-12-14.md)
+zeigt in einer anderen neutralen Reihe den Sprung von 37 auf 38
+bei unveränderter erster Zone. Auch nach der Überschreitung wird eine
+Masse ausgegeben. Wie die konkrete K⁰-Zeile entstand, bleibt offen.
+
 [Rechnung, Quellen und die acht betroffenen Fälle](06_docs/K0_TRANSFER_2026-12-14.md)
 
 ## Welche Zustände lässt die Formel zu?

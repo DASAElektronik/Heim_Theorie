@@ -9,7 +9,9 @@ Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, 
 [Etappe 82](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md) vergleicht
 (9), (11), (16) und Tabelle IV in H013 und H014. H005 PDF 108
 enthält die beiden Massen. H004 Druck 328–329 und H015 PDF 42
-beschreiben verschiedene Zonenwechsel. Die Textsuche in H010
+beschreiben verschiedene Zonenwechsel. H015 PDF 4, 19, 23 und 24
+zeigen die Programmzweige, PDF 38 enthält die [neutrale Ausgabe](../04_reconstruction/alpha_audit/h015_output_38.json)
+mit N = 25 bis 40. Die Textsuche in H010
 ergab kein Protokoll zum Tabellenwert.
 
 ## Strukturbedingungen und Massen vom 14.12.2026
