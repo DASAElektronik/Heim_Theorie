@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 61 vom 14.12.2026
+## Prüfstand nach Etappe 62 vom 14.12.2026
 
-455 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+465 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell
@@ -17,21 +17,23 @@ py -3.13 -B scripts/audit_neutral_spacing.py --check
 py -3.13 -B scripts/audit_eta_resonance.py --check
 py -3.13 -B scripts/audit_eta_structure.py --check
 py -3.13 -B scripts/audit_eta_114.py --check
+py -3.13 -B scripts/audit_eta_107a.py --check
 py -3.13 -B scripts/build_eta_visual.py --check
 ```
 
 Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
 der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
 
-Für eine neue Ausgabe der vier η-Dateien in derselben Reihenfolge
+Für eine neue Ausgabe der fünf η-Dateien in derselben Reihenfolge
 jeweils `--write` verwenden. `heim_visual.html` ist die Vorlage.
 Die fertige [HTML-Datei](../07_outputs/Heims_Theorie.html) direkt im
 Browser öffnen. Sie benötigt weder einen Server noch externe Bibliotheken.
 
-### Rechner der Etappen 40–61
+### Rechner der Etappen 40–62
 
 | Skript | Prüfbereich |
 |---|---|
+| `audit_eta_107a.py` | Umbau am Nullrand, gemeinsame Zählung und exakte Prüfung des Exponentialterms in (108) |
 | `audit_eta_114.py` | Getrennte Spin- und Ladungsproben für η(62) und η(21) bei fester Grundskala |
 | `audit_eta_structure.py` | Strukturgrenzen für η, Energiesummen und bedingte Nachrechnung der Archivzweige |
 | `audit_eta_resonance.py` | η-Auswahl aus N, Summen, Bandbreiten und Grenzdiagnose |

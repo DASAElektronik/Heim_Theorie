@@ -1605,6 +1605,63 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_eta_114.py --check. Rationale Schranken, unabhängige Dezimalrechnung und direkte Summen in tests/test_eta_114.py.",
       "next_check": "Ursprüngliche Rechenblätter zur η-Zeile suchen. Ohne neue Quellen keine freie Wahl von Z oder qₓ. Unabhängig davon den Umbau am Nullrand nach (107a) prüfen."
+    },
+    {
+      "finding_id": "FIND-070",
+      "kind": "own_diagnostic",
+      "claim": "Ein einmaliger Umbau der fünf neutralen η-Randbelegungen (w,w) zu (w+1,0) macht die Bandbreiten positiv, vergrößert den Rest von (108) und erhöht m um eins. Bei unverändertem N liegt die Energie danach außerhalb der beiden geprüften Druckintervalle.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "H004 Druck 277–278, 302, 321, 323, 327–330, 340–344 und 372–374. (98b–e), (107–108) und (111–112).",
+      "assumptions": "Neutrales η, Yᵢ=1. Eigene Anwendung der dynamischen Beschreibung nach der Auswahl. Bei N=36 und 307 ist dieser Schritt rein formal. Unabhängige Intervalle von einer halben und einer ganzen letzten Stelle für η(0) und die jeweilige Resonanz.",
+      "scope": "Im Hauptprofil nur eine schwache gemeinsame Belegung für jede der Ordnungen 9*, 36, 130, 307 und 317. Bei gelockertem Exponentialterm, Energie und positiven Bandbreiten bleiben mit beiden Druckpaaren 15 von 34 Ordnungen, mit den Lösungen von (105) 14.",
+      "not_established": "Keine Anweisung im geprüften Text belegt diesen Umbau als Nachbearbeitung der fertigen Tabellenzeilen. Keine historische oder physikalische Übergangsdynamik, keine Auflösung des Sternchens bei η(9).",
+      "evidence_paths": [
+        "00_admin/ETA_107A_PLAN.md",
+        "03_notes/ETA_107A_SOURCES_2026-12-14.md",
+        "06_docs/ETA_107A_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_107a.py",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_coupled_existence.py",
+        "05_analysis/eta_107a_results.json",
+        "tests/test_eta_107a.py",
+        "07_outputs/Heims_Theorie.html",
+        "07_outputs/figures/eta_130_umbau.png"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_107a.py --check. Rationale Schranken und unabhängige direkte Summen in tests/test_eta_107a.py.",
+      "next_check": "Ausgaben oder Zwischenprotokolle mit Zonen 3 und 4 zu η(130) und den leeren Randfällen suchen. Die Rundung der Sternchen getrennt prüfen."
+    },
+    {
+      "finding_id": "FIND-071",
+      "kind": "conditional_conflict",
+      "claim": "Bei allen 34 verschiedenen gedruckten η-Ordnungen liegt der Bruchteil von W₁ strikt zwischen zwei aufeinanderfolgenden Werten exp(−d/3). In keinem der drei festen Profile kann eine ganzzahlige Belegung (108) exakt erfüllen.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "H004 Druck 277–278, 302, 330, 334–341, 372–373. Gleichungen (98), (105) und (108–110).",
+      "assumptions": "Neutrales η mit unveränderten Grundquantenzahlen, Yᵢ=1 und exakter Lesart von (108). Die beiden festen Druckpaare und die Lösung aus (105) werden getrennt geprüft. Ganzzahlige verschobene Zonen mit d≥0.",
+      "scope": "34 verschiedene Ordnungen, ohne Grundzustand und ohne doppelte Zählung von η(6). Der Ausschluss erfordert weder eine Massenskala noch Bandbreiten oder eine bestimmte Auswahl. Kleinste nachgewiesene Distanz im Hauptprofil über 0,0004105.",
+      "not_established": "Keine Widerlegung einer Näherungsregel, keine vorgegebene Resttoleranz und keine Aussage über andere Eingaben oder dynamisch wechselnde Quantenzahlen. Kein unabhängiger experimenteller Test.",
+      "evidence_paths": [
+        "00_admin/ETA_107A_PLAN.md",
+        "03_notes/ETA_107A_SOURCES_2026-12-14.md",
+        "06_docs/ETA_107A_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "05_analysis/eta_resonance_results.json",
+        "scripts/audit_eta_107a.py",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_coupled_existence.py",
+        "05_analysis/eta_107a_results.json",
+        "tests/test_eta_107a.py",
+        "06_docs/EQ108_STATUS_2026-09-07.md"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_107a.py --check. Die Ganzzahl j und rationale Schranken für exp(−(j+1)/3) und exp(−j/3) werden durch Dezimalrechnung nachgeprüft.",
+      "next_check": "Den Status der diskreten Auswahl anhand einer ausdrücklich begründeten Toleranz oder Projektionsregel im Quellenmaterial untersuchen."
     }
   ]
 }

@@ -41,6 +41,12 @@ Unter **Die Rechnung prüfen** lässt sich für η(62) und η(21)
 ansehen. Bei einer ganzen letzten Stelle passt für η(62) mit q = 2 die
 Energie allein. [Warum die Anregung trotzdem scheitert](06_docs/ETA_114_2026-12-14.md)
 
+Bei η(130) lässt sich der **Umbau der vierten Zone** Punkt für Punkt
+nachvollziehen. Die neue Reihe in Zone 3 braucht fünf Einheiten,
+die vierte Zone gibt vier ab. [Alle fünf Fälle im Vergleich](06_docs/ETA_107A_2026-12-14.md)
+
+[![η(130) vor und nach dem Umbau nach (107a)](07_outputs/figures/eta_130_umbau.png)](07_outputs/Heims_Theorie.html#eta107a)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -79,8 +85,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 61 vom 14.12.2026** sind 69 Befundgruppen dokumentiert.
-Alle 455 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 62 vom 14.12.2026** sind 71 Befundgruppen dokumentiert.
+Alle 465 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -124,7 +130,12 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 61
+## Forschungsabschlüsse bis Etappe 62
+
+14.12.2026, Etappe 62.
+[Umbau bei Bandbreite null](06_docs/ETA_107A_2026-12-14.md).
+FIND-070 prüft die fünf Randfälle bei festem N. FIND-071 trennt
+die exakte Gleichheit in (108) von der ganzzahligen Auswahl. 465 Tests.
 
 14.12.2026, Etappe 61.
 [Spin und Ladung bei η(62)](06_docs/ETA_114_2026-12-14.md).

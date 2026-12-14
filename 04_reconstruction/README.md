@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 61 vom 14.12.2026
+## Stand nach Etappe 62 vom 14.12.2026
+
+Die [Gegenprobe zu (107a)](../06_docs/ETA_107A_2026-12-14.md)
+setzt die verschobene vierte Besetzung auf null und erhöht die dritte
+um eins. Die Ausgangswerte bleiben neben der eigenen Gegenprobe sichtbar.
 
 Die [Prüfung zu (114)](../06_docs/ETA_114_2026-12-14.md) trennt
 Heims Grundquantenzahlen von eigenen Ersetzungen. Die Eingaben für

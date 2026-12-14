@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 61 vom 14.12.2026
+## Aktuell · Etappe 62 vom 14.12.2026
+
+[Umbau bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md) ·
+[Vorher und nachher](../07_outputs/Heims_Theorie.html#eta107a) ·
+[Quellen](../03_notes/ETA_107A_SOURCES_2026-12-14.md).
+71 Befundgruppen, 465 Tests bestanden.
+
+- FIND-070 zeigt den Effekt eines einmaligen Umbaus bei gleicher
+  Ordnung. m steigt um eins. Die Energie liegt bei allen fünf Fällen
+  danach außerhalb der Drucktoleranz. Bei 36 und 307 ist der Umbau
+  rein formal, da die äußeren Zonen schon leer sind.
+- FIND-071 prüft (108) als exakte Gleichheit. Alle 34 verschiedenen
+  η-Ordnungen verfehlen sie in den drei festen Profilen. Eine
+  Näherungsregel ist separat zu bewerten.
+- [Nächster Schritt](TODO.md) ist Heims Mittelwerthinweis, insbesondere
+  der doppelte Eintrag η(6) und der Stern bei η(9). Rechenprotokolle
+  zur vierten Zone und Genauigkeitsvorgaben bleiben gesucht.
+
+## Verlauf · Etappe 61 vom 14.12.2026
 
 [Spin und Ladung bei η(62)](../06_docs/ETA_114_2026-12-14.md) ·
 [Vergleich in der Grafik](../07_outputs/Heims_Theorie.html#eta114) ·

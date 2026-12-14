@@ -4,6 +4,12 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Umbau nach (107a) vom 14.12.2026
+
+[Etappe 62](../03_notes/ETA_107A_SOURCES_2026-12-14.md) trennt die
+Beschreibung des Zusammenbruchs auf S. 327–329 von der numerischen
+Begrenzung der vierten Besetzung auf S. 341 in H004.
+
 ## Zuordnung nach (114) vom 14.12.2026
 
 [Etappe 61](../03_notes/ETA_114_SOURCES_2026-12-14.md) vergleicht H004

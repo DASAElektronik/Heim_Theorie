@@ -83,7 +83,31 @@ select{max-width:100%;min-width:0;padding:6px 8px;font-size:14px}
 #plot svg,#intervals svg{display:block;width:100%;overflow:visible}
 #tip{position:absolute;background:var(--night);color:white;border-radius:6px;padding:6px 12px;pointer-events:none;font-size:14px;box-shadow:0 2px 6px #0001}
 .chart{margin-top:16px;padding:16px 21px;background:white;border-radius:10px;border:1px solid var(--rule)}
-#structure{scroll-margin:12px}
+#structure,#eta107a{scroll-margin:12px}
+#boundaryPanel{margin-top:16px;grid-template-columns:1.12fr 1fr}
+#boundaryFigure{padding:21px 16px;justify-content:center}
+#boundaryDots{display:grid;grid-template-columns:1fr 24px 1fr;align-items:center;text-align:center}
+#boundaryDots svg{width:100%;max-width:225px;display:block;margin:auto}
+#boundaryDots strong{font:23px var(--serif)}
+#boundaryDots .arrow{font-size:26px;color:var(--sky)}
+#boundaryFigure figcaption{margin-top:18px;text-align:center}
+#boundaryResults{padding:21px 24px;min-width:0}
+#boundaryResults h3{font:23px var(--serif);margin-bottom:10px}
+#boundaryResults table{border-collapse:collapse;width:100%;font-size:15px}
+#boundaryResults th,#boundaryResults td{text-align:right;border-bottom:1px solid var(--rule);padding:6px 0}
+#boundaryResults th:first-child{text-align:left;font-weight:400}
+#boundaryResults p{margin-top:12px}
+#boundaryResults .line{margin-top:14px}
+@media(max-width:940px){#boundaryPanel{grid-template-columns:1fr}}
+@media(max-width:510px){
+ #boundaryFigure{padding:15px 6px}
+ #boundaryResults{padding:16px 12px}
+ #boundaryResults table{font-size:13px}
+ #boundaryDots strong{font-size:18px}
+ #boundaryDots .arrow{font-size:20px}
+ #boundaryTabs{gap:4px}
+ #boundaryTabs button{font-size:14px;padding-inline:7px}
+}
 #gapTitle{font:23px var(--serif)}
 #gapBody{padding:10px 0 0}
 #gapBody p{max-width:890px}
@@ -248,6 +272,23 @@ footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
 <h3 id="gapTitle"></h3><div id="gapBody" aria-live="polite"></div>
 <figcaption class="line" id="gapFoot"><span class="small">Fester Spin und feste Ladung · Bandbreiten ab null zugelassen</span><button id="gapJump">Im Rechner ansehen ↑</button></figcaption>
 </figure>
+</section>
+<section class="block" id="eta107a" aria-labelledby="boundaryTitle">
+<div class="line"><h2 id="boundaryTitle">Was ändert der Umbau der vierten Zone?</h2>
+<div class="seg" id="boundaryTabs" role="group" aria-label="Ordnung für den Umbau wählen"></div></div>
+<p class="caption">Bei fünf Ordnungen erreicht die Bandbreite β₄ den Wert null. Wir prüfen, was ein einmaliger Umbau nach (107a) bei gleicher Ordnung ändern würde. Die ersten beiden Zonen bleiben gleich.</p>
+<div class="panel" id="boundaryPanel">
+<figure class="plate" id="boundaryFigure">
+<div id="boundaryDots"></div>
+<figcaption class="small"><b style="color:#6ae8bf">Zone 3</b> bildet ein Dreieck. <b style="color:#ffbc6b">Zone 4</b> liefert die einzelne Reihe.<br>Jeder Punkt zählt eine Einheit der Summe m.</figcaption>
+</figure>
+<div id="boundaryResults">
+<div aria-live="polite"><h3 id="boundaryName"></h3>
+<table><thead><tr><th scope="col">Größe</th><th scope="col">Vorher</th><th scope="col">Nachher</th></tr></thead>
+<tbody id="boundaryTable"></tbody></table>
+<p id="boundaryMeaning"></p><p id="boundaryDetail" class="small"></p></div>
+<div class="line"><span class="small">Skala aus η(0) · Buch S. 328 und 341</span><button id="boundaryJump">Im Rechner ansehen ↑</button></div>
+</div></div>
 </section>
 <section class="block">
 <h2>Die Rechnung prüfen</h2>
@@ -437,7 +478,7 @@ function trace(){
   const [a,b,c,d,m,w,log]=data.series[N];
   const r=w-Math.floor(w), g=G(data.series[N]), widths=[a**3-g[1],b*b-g[2],c-d];
   const cond=Math.min(...widths);
-  const assessment=cond<0?"Mindestens eine Bandbreite ist negativ. Der Rechenwert bleibt für die Prüfung sichtbar.":cond===0?"Eine Bandbreite ist null. Der Sonderfall eines Zonenzusammenbruchs bleibt offen.":"Alle drei Bandbreiten sind positiv.";
+  const assessment=data.eta107a.some(row=>row.N===N)?"Die vierte Bandbreite ist null. Der Vergleich beim Umbau zeigt, was eine Erhöhung von x₃ um eins bewirken würde.":cond<0?"Mindestens eine Bandbreite ist negativ. Der Rechenwert bleibt für die Prüfung sichtbar.":cond===0?"Eine Bandbreite ist null. Der Sonderfall eines Zonenzusammenbruchs bleibt offen.":"Alle drei Bandbreiten sind positiv.";
   $("workTitle").textContent="Rechenweg für N = "+N+" · "+(cond<0?"negative Bandbreite":cond===0?"Bandbreite null":"positive Bandbreiten");
   $("trace").innerHTML="<p>Wir setzen B = P = Q = κ = q = 0, k = 1 und alle Y-Faktoren auf eins. Für diese feste Wahl ist der Feldterm Φ gleich null. Die Größen xⱼ entsprechen hier Heims verschobenen Besetzungen N₍ⱼ₎.</p>"+
     '<ol class="steps"><li>Die Anregung nach (108–110) ergibt <b>W₁ ≈ '+de(w,8)+"</b>. Für N ≥ 2 gilt f(N) = aN/(N+2) + b√(N(N−2)). Für N = 0 gilt f = 0, für N = 1 gilt f = a/3. Dabei sind a ≈ "+de(data.params.a,8)+" und b ≈ "+de(data.params.b,8)+".</li>"+
@@ -467,6 +508,7 @@ function refresh(){
   const L=data.limit;
   $("limitInfo").textContent="Bei N = "+L.N_floor+" beträgt die Energie mit der gewählten Skala "+de(energy(L.N_floor),5)+" MeV. Die maximalen Besetzungen ("+L.top.x.join(", ")+") ergeben dagegen "+de(unit()*L.top.m,5)+" MeV. Heim druckt als Maximum "+printed(L.maximum_check.printed_MeV)+" MeV. Der letzte ganzzahlige Schritt liegt unter dieser Grenze.";
   if(data.gaps[N])gapView(N);
+  if(data.eta107a.some(row=>row.N===N))showBoundary(N);
   trace();plot();
 }
 function setOrder(n){
@@ -574,6 +616,60 @@ all("[data-gap]").forEach(b=>b.onclick=()=>setOrder(+b.dataset.gap));
 $("chooseGap").onchange=e=>setOrder(+e.target.value);
 $("gapJump").onclick=()=>{setOrder(+$("chooseGap").value);$("eta").scrollIntoView()};
 gapView(21);
+
+function triangle(state,after){
+  const [, ,w,d]=state.x;
+  const [,,g3]=G(state.x);
+  const t=Math.max(2,w+(after?0:1)),pitch=Math.min(34,171/t);
+  const r=pitch*.31;
+  let dots="";
+  for(let row=1;row<=w;row++){
+    for(let i=0;i<row;i++){
+      const extra=after&&row===w&&i===w-1;
+      const x=110+pitch*(i-(row-1)/2),y=100+pitch*(row-(t+1)/2)*.86;
+      dots+=circle(x,y,r,'fill="'+(extra?"white":colors[2])+'"');
+      if(extra){
+        dots+=circle(x,y,r+3,'fill="none" stroke="'+colors[2]+'" stroke-width="1.5"')+
+          line(x-r*.55,y,x+r*.55,y,'stroke="#0b233d" stroke-width="2.4"')+
+          line(x,y-r*.55,x,y+r*.55,'stroke="#0b233d" stroke-width="2.4"');
+      }
+    }
+  }
+  if(!w)dots+='<text x="110" y="106" text-anchor="middle" fill="#bed3e4" font-size="21">Leer</text>';
+  if(!after&&w){
+    dots+=line(22,100+pitch*(w-t/2)*.86,198,100+pitch*(w-t/2)*.86,'stroke="#5c7890" stroke-dasharray="3 4"');
+    for(let i=0;i<d;i++)dots+=circle(110+pitch*(i-(d-1)/2),100+pitch*(w+1-(t+1)/2)*.86,r,'fill="'+colors[3]+'"');
+  }
+  return '<div><b>'+(after?"Nachher":"Vorher")+'</b>'+svg(220,200,dots)+
+    '<strong><span style="color:'+colors[2]+'">'+g3+'</span> + <span style="color:'+colors[3]+'">'+d+'</span> = '+(g3+d)+'</strong></div>';
+}
+function showBoundary(n){
+  const row=data.eta107a.find(c=>c.N===n),before=row.selected,after=row.reset.after;
+  const w=before.x[2];
+  press("[data-boundary]","boundary",n);
+  $("boundaryDots").innerHTML=triangle(before,false)+'<span class="arrow" aria-hidden="true">→</span>'+triangle(after,true);
+  $("boundaryName").textContent="Buchwert η("+n+")"+row.mark+" · "+printed(row.printed_MeV)+"\u00a0MeV";
+  const values=[
+    ["Zonen (x₃, x₄)",v=>"("+v.x.slice(2).join(", ")+")"],
+    ["Bandbreite β₄",v=>v.beta[2]],
+    ["Summe m",v=>de(v.m)],
+    ["Rest in (108)",v=>"+"+de(v.residual_108[0],5)]
+  ];
+  $("boundaryTable").innerHTML=values.map(([name,fmt])=>'<tr><th scope="row">'+name+'</th><td>'+fmt(before)+'</td><td>'+fmt(after)+'</td></tr>').join("");
+  const message=w?"Die neue Reihe braucht "+(w+1)+" Einheiten. Zone 4 liefert "+(w===1?"nur eine":"nur "+w)+".":
+    "Beide Zonen sind leer. Es fehlt ein Vorgänger mit β₄ = 1 bei gleichem x₃. Das Bild zeigt nur die formale Ersetzung.";
+  $("boundaryMeaning").textContent=message+" Die Summe wächst um eins, die Energie um "+de(data.stepKeV,4)+" keV.";
+  $("boundaryDetail").textContent="Der Rest ist die linke Seite von (108) minus W₁. Er wächst beim Umbau. Auch die Energie liegt danach außerhalb der Drucktoleranz."+(row.mark?" Das Sternchen verweist auf Heims Mittelwerthinweis.":"");
+  $("boundaryJump").onclick=()=>{setOrder(n);$("eta").scrollIntoView()};
+}
+for(const row of data.eta107a){
+  const button=document.createElement("button");
+  button.dataset.boundary=row.N;
+  button.textContent="η("+row.N+")"+row.mark;
+  button.onclick=()=>setOrder(row.N);
+  $("boundaryTabs").append(button);
+}
+showBoundary(130);
 let probeOrder=62;
 function showProbe(){
   const width=$("probeWidth").value;
@@ -712,7 +808,7 @@ window.addEventListener("resize",()=>{plot();intervals()});
 function route(){
   const target=location.hash.slice(1);
   page(choices.some(s=>s.id===target)?target:"eta");
-  if(target==="structure")$("structure").scrollIntoView();
+  if(target==="structure"||target==="eta107a")$(target).scrollIntoView();
   if(target==="eta114"){$("eta114").open=true;$("eta114").scrollIntoView()}
 }
 window.addEventListener("hashchange",route);

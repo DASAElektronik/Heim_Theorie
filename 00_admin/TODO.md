@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist die [Prüfung zu Spin und Ladung](../06_docs/ETA_114_2026-12-14.md)
-aus Etappe 61 mit 69 Befundgruppen und 455 bestandenen Tests.
+Aktuell ist die [Prüfung des Umbaus bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md)
+aus Etappe 62 mit 71 Befundgruppen und 465 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -17,13 +17,16 @@ aus Etappe 61 mit 69 Befundgruppen und 455 bestandenen Tests.
   vergleichen. Der historische Einzelausdruck bleibt offen.
 - [x] (114) mit dem Tabellenanhang und H006, H013 und H014 vergleichen.
   Die geprüften direkten Ersetzungen schließen die Lücke nicht.
-- [ ] Die fünf η-Fälle mit minimaler Bandbreite null gesondert prüfen.
-  Was ändert der Umbau nach (107a) an W₁ und Energie?
+- [x] Die fünf η-Fälle mit minimaler Bandbreite null prüfen.
+  Bei festem N erhöht der Umbau nach (107a) die Summe m um eins.
+- [ ] Die Sternchen auf S. 373–375 und den Mittelwerthinweis auf
+  S. 374 klären. Mit η(6) und η(9) beginnen.
+- [ ] Für η(130), η(36) und η(307) nach Originalausgaben der äußeren
+  Zonen suchen. Gibt es eine Genauigkeitsvorgabe für (108) nach TRC?
 - [ ] Rechenblätter zur unmarkierten η(62) auf eine abweichende
   Strukturregel oder eine dokumentierte Änderung nach (114) prüfen.
   Keine neuen Quantenzahlen nach Trefferlage einsetzen.
-- [ ] Originalausgaben mit mehr Stellen suchen. Die Sternchen auf 373–375
-  und die Mittelwertkonvention auf 374 gesondert klären.
+- [ ] Originalausgaben mit mehr Stellen suchen.
 - [ ] Originale Rechenblätter für Aᵥ, α₋/α₊ und die Kopplungen zu (111b)
   gegen Druck 342–343 und 376 prüfen. Die Feldverhältnisse passen zu
   (111), der gemeinsame Beitrag weicht auch bei breiter Toleranz ab.

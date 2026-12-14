@@ -1,11 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 61
+## Aktuelle Anschlussfragen nach Etappe 62
 
-Stand vom 14.12.2026 nach Prüfung von [Spin und Ladung bei η(62)](../06_docs/ETA_114_2026-12-14.md).
+Stand vom 14.12.2026 nach Prüfung des [Umbaus bei Bandbreite null](../06_docs/ETA_107A_2026-12-14.md).
 
-- Wie ist der Umbau bei Bandbreite null auf S. 328 auf die fünf
-  betroffenen η-Ordnungen anzuwenden? Bleiben W₁ und Energie erhalten?
+- Welche Zwischenwerte sind bei η(130) und den leeren äußeren Zonen
+  von η(36) und η(307) gespeichert? Wie wird der Rest von (108)
+  nach der Ganzzahlentscheidung bewertet?
 
 - Wurde η(62) mit einer anderen Strukturregel oder anderen Quantenzahlen
   berechnet? Welche Rechenblätter dokumentieren den Übergang (114)?

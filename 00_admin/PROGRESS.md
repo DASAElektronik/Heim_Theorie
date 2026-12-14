@@ -1,5 +1,13 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 62, Umbau bei Bandbreite null
+
+[Bericht](../06_docs/ETA_107A_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#eta107a).
+Prüfplan 9f68b96. FIND-070 behandelt die drei besetzten und zwei leeren
+Randfälle. FIND-071 trennt die exakte Gleichung (108) von der numerischen
+Auswahl für alle 34 η-Ordnungen. Zehn neue Tests, 465 insgesamt bestanden.
+Alle 69 alten Befunde erhalten.
+
 ## 14.12.2026 – Etappe 61, Zuordnung nach (114)
 
 [Bericht](../06_docs/ETA_114_2026-12-14.md) · [Interaktive Gegenprobe](../07_outputs/Heims_Theorie.html#eta114).
