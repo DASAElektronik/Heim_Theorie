@@ -2574,6 +2574,177 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_h015_output.py --check",
       "next_check": "Anschlussseiten mit Familienkopf und N = 17 bis 24 suchen. Andere Ausgabefassungen getrennt halten."
+    },
+    {
+      "finding_id": "FIND-104",
+      "kind": "own_diagnostic",
+      "claim": "Alle 21 Referenzwerte des Ports sind auf acht Nachkommastellen reproduziert. Das feste Profil heim_1989 trifft bei ±2 eV 0 von 21 H013-Massen. Mit dem mittleren Faktor der 17 Nicht-Δ-Zeilen treffen 19, auch beim Auslassen der jeweiligen Zeile.",
+      "source_ids": [
+        "S012",
+        "H013",
+        "H021"
+      ],
+      "source_locator": "S012 887848b, test_reference_masses.py 43–63, constants.py 41–75, full_reproduction.py 126–155. H013 PDF 50–51, H021 Druck 704 und 709.",
+      "assumptions": "Feste Portquantenzahlen, additive Ladungsmasse und eigener Nachbau der Grundfunktion.",
+      "scope": "Rekonstruktion von Tabelle II mit gesonderter Skalenanpassung.",
+      "not_established": "Keine unabhängige Bestimmung der absoluten Skala oder experimentelle Vorhersage.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_ground.py",
+        "05_analysis/wessel_ground_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_ground.py --check",
+      "next_check": "Originale Konstantenliste der Rechnung zu Tabelle II ausfindig machen."
+    },
+    {
+      "finding_id": "FIND-105",
+      "kind": "own_diagnostic",
+      "claim": "Von 18 vorgesehenen Tupeln liegen acht im veröffentlichten Suchraum und eines trifft bei 2 eV. Mit φ allein treffen acht, mit negativen Einträgen allein zwei, zusammen alle 18.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 887848b, lattice_density_check.py 41–129 und 145–160, particle.py 51–58. H013 PDF 50–51.",
+      "assumptions": "Zunächst die berechneten Grundmassen des Ports. Bei Alternativen bleibt W₀ in φ fest.",
+      "scope": "Dichte und Identität im vorgegebenen Gitter.",
+      "not_established": "Ein Median null belegt keine Eindeutigkeit. Die alternativen Kandidaten sind nicht alle aus W₀ erzeugbar.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_ground.py",
+        "05_analysis/wessel_ground_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_ground.py --check",
+      "next_check": "Bei neuen Dichteläufen immer das Wiederfinden des vorgesehenen Tupels prüfen."
+    },
+    {
+      "finding_id": "FIND-106",
+      "kind": "own_diagnostic",
+      "claim": "Mit Kₘ bis 40 treffen bei 1 % acht von zwölf bzw. fünf von zehn Zielen, mit 70 zehn bzw. acht. In Gruppe 1 ergeben alle 12! Zuordnungen acht oder neun Treffer, in Gruppe 2 erreichen 5/6 mindestens fünf.",
+      "source_ids": [
+        "S012"
+      ],
+      "source_locator": "S012 887848b, POST_1989_PREREGISTRATION.md, post_1989_test.py 24–55, 60–184 und 238–262.",
+      "assumptions": "Vorhandene Massen je Gruppe unter den festen Labels gleichverteilt vertauscht. Gleichstand zählt.",
+      "scope": "Nachträglicher Test der Trennschärfe.",
+      "not_established": "Die Vertauschbarkeit ist eine Annahme. Der Test entscheidet nicht über alle Spektralmodelle.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_slots.py",
+        "05_analysis/wessel_slots_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_slots.py --check",
+      "next_check": "Eine Auswahlregel vor der Kenntnis weiterer Zielmassen festlegen."
+    },
+    {
+      "finding_id": "FIND-107",
+      "kind": "own_diagnostic",
+      "claim": "Alle 23 neutralen Zeilen treffen K_B exakt und die Masse innerhalb 0,2 MeV. Die zusätzliche lokale Bedingung lässt sieben beste Lösungen und insgesamt zehn Zeilen mit mindestens einer Lösung zu. Sieben von zehn Kurvengruppen besitzen keine Restfreiheitsgrade.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 887848b, resonance_wscan.py 21–97 und 106–154, resonance_consistency.py 53–148. H013 PDF 17, 25 und 53.",
+      "assumptions": "Portgrenzen, neutrale Besetzung, festes Q, Auswahl nach K_B und Masse. Lokale Prüfung mit Restintervall und (9b–d).",
+      "scope": "Separate Suche zu Tabelle IV.",
+      "not_established": "Kein Nachweis einer zulässigen Ordnung oder eindeutiger Kurvenparameter in kleinen Gruppen.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_transfer.py",
+        "05_analysis/wessel_transfer_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
+      "next_check": "Die drei größeren Gruppen mit einer von der Zielmasse unabhängigen Zustandswahl untersuchen."
+    },
+    {
+      "finding_id": "FIND-108",
+      "kind": "own_diagnostic",
+      "claim": "Bei N von 1 bis 25 aus 21 gegebenen Grundzuständen fehlen zehn der 22 Labelkombinationen. Nach (9a–d) trifft bei 1 % im Portprofil ein Ziel, in der eigenen (14)-Lesart keines.",
+      "source_ids": [
+        "S012",
+        "H013"
+      ],
+      "source_locator": "S012 887848b, POST_1989_PREREGISTRATION.md. H013 PDF 16–25 und 50.",
+      "assumptions": "ε=+1, Zuordnung über absolute Ladung sowie P und Q. Erst Zustände erzeugen, dann Ziele anlegen.",
+      "scope": "Begrenzte Anschlussprobe zur Ordnung.",
+      "not_established": "Keine vollständige Durchmusterung aller möglichen Teilchenfamilien.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_transfer.py",
+        "05_analysis/wessel_transfer_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
+      "next_check": "Geltungsbereich der Anregungen und erlaubte Familien an den Quellen prüfen."
+    },
+    {
+      "finding_id": "FIND-109",
+      "kind": "own_diagnostic",
+      "claim": "Bei den H013-Koeffizienten trennen sich die Skalenintervalle der 17 Grundmassen und elf Δ-Resonanzen. Für den neutralen η-Zweig erreicht bei ±2 eV am Grundwert und ±50 eV am Ziel in H013 kein ganzzahliges Vielfaches die zehn Zeilen, in H014 sind fünf möglich.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 50, 51, 53 und 55, H014 PDF 41, 42, 44 und 46. Etappe 77 mit elf Δ-Besetzungen.",
+      "assumptions": "Feste Grundterme beider Fassungen, für η gilt P=Q=κ=q=z=0, N₂=2/3 und N₃=2.",
+      "scope": "Notwendige Bedingung ohne Wahl eines angeregten η-Tupels.",
+      "not_established": "Kein Beleg für die historische Entstehungsreihenfolge oder eine anderweitige Selbstkopplung.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_transfer.py",
+        "05_analysis/wessel_transfer_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check",
+      "next_check": "Datierten Ausdruck mit M₀, Energieeinheit und N=49 suchen."
+    },
+    {
+      "finding_id": "FIND-110",
+      "kind": "own_diagnostic",
+      "claim": "Nach Korrektur der Δ-Ladung und zweier Massen ändert allein der Austausch von N₃(2,2) bei erneuter Suche zehn von zwölf Besetzungen. Bei neun der zwölf vorherigen Lösungen verschiebt sich die Masse um mehr als 0,05 MeV. Die gemeinsame Trefferzahl bleibt zwölf.",
+      "source_ids": [
+        "S012",
+        "H013",
+        "H014",
+        "S006"
+      ],
+      "source_locator": "S012 887848b, resonance_wscan_baryons.py 134–155 und formulae.py 166–176. H013 PDF 40, 55 und 57–60, H014 PDF 30 und 46, S006 PDF 7.",
+      "assumptions": "Kombinierte Auswahl mit den Portgrenzen und 2006er Einheit, beim letzten Eingriff alle übrigen Koeffizienten fest.",
+      "scope": "Fehlerfortpflanzung und erneute Zielsuche in der Δ-Reihe.",
+      "not_established": "Ursache der Abweichung von N₃ und historische Auswahl bleiben offen.",
+      "evidence_paths": [
+        "03_notes/WESSEL_TESTS_2026-12-14.md",
+        "06_docs/WESSEL_TESTS_2026-12-14.md",
+        "04_reconstruction/alpha_audit/wessel_tests.json",
+        "scripts/wessel_grid.py",
+        "scripts/audit_wessel_propagation.py",
+        "05_analysis/wessel_propagation_results.json",
+        "tests/test_wessel_checks.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_wessel_propagation.py --check",
+      "next_check": "N₃ und Besetzung auf einem unabhängigen Ausdruck für q=2 vergleichen."
     }
   ]
 }

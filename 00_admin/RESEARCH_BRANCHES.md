@@ -5,6 +5,16 @@ Zwischenstände committen und pullen; bei Sackgassen zur letzten sachlichen
 Verzweigung zurückkehren. Keine historischen Ergebnisse löschen oder Git
 destruktiv zurücksetzen. Gesicherte Einheiten41/42:f241ee1,43:2802434,44:ce0d311.
 
+## Etappen 83–86 · Rückkehrpunkte
+
+[Wessels Suchrechnungen](../06_docs/WESSEL_TESTS_2026-12-14.md)
+führen zurück zu den Skalen aus Etappe 77 und zu den
+[η-Grundtermen](../03_notes/ETA_PRIME_SOURCES_2026-12-14.md).
+Bei Δ getrennt zum Zahlenstand von S012, den korrigierten Ladungen
+oder den [Massen aus H013](../03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md)
+zurückgehen. Eine Änderung von N₃ erfordert auch die Prüfung vor
+erneuter Zustandswahl.
+
 ## Ausgangsfrage: Was kann unabhängig geprüft werden?
 
 Voraussetzungen: feste Formel-/Versionszuordnung, Zustand und Eingaben;

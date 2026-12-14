@@ -4,7 +4,12 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 81 vom 14.12.2026
+## Stand nach Etappe 86 vom 14.12.2026
+
+Die [neuen Referenzzahlen](alpha_audit/wessel_tests.json) ergänzen
+[Wessels Teilchen und Resonanzen](alpha_audit/wessel_inputs.json).
+[Herkunft und getrennte Rechenprofile](../03_notes/WESSEL_TESTS_2026-12-14.md)
+erklären den Vergleich mit den Typoskripten.
 
 Die [Prüfung der weiteren Etappen](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 unterscheidet die Übereinstimmung mit den Tabellen und die Erfüllung

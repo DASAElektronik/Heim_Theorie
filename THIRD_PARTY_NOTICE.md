@@ -22,6 +22,11 @@ non-commercial use for the upstream materials. See the
 for individual tables, scripts and outputs. The calculations in this
 repository were implemented independently.
 
+The [additional numeric references](04_reconstruction/alpha_audit/wessel_tests.json)
+for the ground masses, searches, density tests and appendix comparisons
+use the same revision and attribution. The [source notes](03_notes/WESSEL_TESTS_2026-12-14.md)
+identify the individual tables and the separately implemented checks.
+
 ## Current Excluded Areas
 
 - `01_sources/heim_primary/`

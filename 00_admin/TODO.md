@@ -3,7 +3,15 @@
 Laufende Untersuchung · [Wiedereinstieg](RESUME.md) ·
 [Berichte nach Themen](../06_docs/README.md) · [Offene Fragen](QUESTIONS.md)
 
-## Aktueller Einstieg vom 14.12.2026
+## Aktueller Einstieg nach Etappe 86
+
+- [x] [Wessels Suchläufe, Grundmassen und Dichte prüfen](../06_docs/WESSEL_TESTS_2026-12-14.md).
+- [x] Bei Δ die Wirkung der Ladung, der Massenabschrift und von N₃ trennen.
+- [ ] Für η nach einer datierten Rechenliste mit Grundterm und N=49 suchen.
+- [ ] Für q=2 N₃ und Zonenzahlen auf demselben Ausdruck prüfen, besonders N=419.
+- [ ] Den Λ-Zweig mit festem Q und unabhängigen Koeffizienten gegen die zwölf Kurvenpunkte rechnen.
+
+## Weitere Quellenfragen vom 14.12.2026
 
 Aus der [Prüfung bis Etappe 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 folgen zwei getrennte Quellenfragen.

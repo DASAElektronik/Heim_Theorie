@@ -1,6 +1,12 @@
 # Analyse
 
-## Stand nach Etappe 82 vom 14.12.2026
+## Stand nach Etappe 86 vom 14.12.2026
+
+Zum [Wessel-Vergleich](../06_docs/WESSEL_TESTS_2026-12-14.md) gehören
+[Grundmassen und Dichte](wessel_ground_results.json),
+[Suchräume und Vertauschungen](wessel_slots_results.json),
+[Übertragung, Kurven und N bis 25](wessel_transfer_results.json)
+und [Änderungen in der Δ-Reihe](wessel_propagation_results.json).
 
 Die [Prüfung der zweiten Zone](../06_docs/K0_TRANSFER_2026-12-14.md)
 trennt die Grenzen für die Anregung von der Suche allein nach der

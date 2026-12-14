@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 82 vom 14.12.2026
+## Prüfstand nach Etappe 86 vom 14.12.2026
 
-624 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+648 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
@@ -25,6 +25,25 @@ die vier HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
 Ergebnis auf die Konsole. Die Fallprüfung dazu steht in `test_book_wz.py`.
 Die privaten Quellkopien sind hierfür entbehrlich. Wo vorhanden, prüft
 `--verify-sources` zusätzlich die lokalen Dateien.
+
+### Wessels Vergleichsrechnungen und weitere Kontrollen
+
+[Bericht](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Quelle und Datenfelder](../03_notes/WESSEL_TESTS_2026-12-14.md)
+
+```powershell
+py -3.13 -B -X utf8 scripts/audit_wessel_ground.py --check
+py -3.13 -B -X utf8 scripts/audit_wessel_slots.py --check
+py -3.13 -B -X utf8 scripts/audit_wessel_transfer.py --check
+py -3.13 -B -X utf8 scripts/audit_wessel_propagation.py --check
+py -3.13 -B -X utf8 -m unittest discover -s tests -p test_wessel_checks.py
+```
+
+`--write` erzeugt die jeweilige Ergebnisdatei und beim zweiten
+Aufruf auch die [Grafik](../07_outputs/figures/wessel_zuordnung.svg).
+`wessel_grid.py` berechnet die zulässigen Intervalle der letzten
+Besetzungszahl für beide Gittertests. Für die Übertragung und die
+Δ-Probe bleibt die Auswahl aus `resonance_scale.json` fest.
 
 ### K⁰ und die zweite Zone
 

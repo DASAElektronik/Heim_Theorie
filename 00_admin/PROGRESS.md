@@ -1,12 +1,13 @@
 # Fortschritt
 
-**Stand vom 14. Dezember 2026 · Etappe 82**
+**Stand vom 14. Dezember 2026 · Etappe 86**
 
-Die Untersuchung läuft. Von 22 Mesonen treffen fünf bei vorgegebener
-Ordnung sowohl die theoretische Masse als auch die Bandbreite und
-erfüllen die vier geprüften Zonengrenzen. Bei K⁰ mit N = 98 passt
-die Masse, doch die zweite Zone überschreitet ihre Grenze. Wie die
-Tabellenzeile zustande kam, ist weiter offen.
+Die Untersuchung läuft. Wir haben Michael Wessels Python-Massen und
+beide Suchtests nachgerechnet. Eine gemeinsame Anpassung der Skala
+bringt 19 von 21 Grundmassen auf ±2 eV an H013 heran. In der ersten
+Suchgruppe liefern alle Vertauschungen der zwölf Massen mindestens
+die acht ursprünglichen Treffer. Bei Δ kann eine neue Suche die
+Wirkung einer Korrektur verdecken.
 
 [Projektübersicht](../README.md) · [Berichte nach Themen](../06_docs/README.md) ·
 [Offene Fragen](QUESTIONS.md) · [Nächste Schritte](TODO.md)
@@ -16,6 +17,29 @@ in älteren Einträgen gelten für den jeweiligen Stand. Die beiden
 Rückblicke zu den [Etappen 1 bis 15](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 und [16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) verlinken
 die Einzelberichte und ordnen spätere Korrekturen ein.
+
+## 14.12.2026 – Etappen 83–86, Wessels Rechnungen und mögliche Folgefehler
+
+[Bericht](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Quellen](../03_notes/WESSEL_TESTS_2026-12-14.md) ·
+[Prüfplan](WESSEL_TESTPLAN.md) in `b40f789` mit Nachtrag `5c5c5fa` ·
+[Grafik](../07_outputs/figures/wessel_zuordnung.svg)
+
+- **83 · FIND-104 und 105.** Die 21 Python-Referenzen stimmen
+  auf acht Nachkommastellen. Bei festen `heim_1989`-Werten erreicht
+  keine H013-Masse ±2 eV. Der Dichtetest findet nur eines von 18
+  vorgesehenen Tupeln. Mit Grundterm und negativen Einträgen alle 18.
+- **84 · FIND-106.** Bei 1 % erreichen drei Viertel der vertauschten
+  Zuordnungen in Gruppe 1 sogar neun Treffer. In Gruppe 2 erreichen
+  fünf Sechstel mindestens die ursprünglichen fünf.
+- **85 · FIND-107 bis 109.** Alle 23 neutralen Mesonen treffen nach
+  Zielsuche. Bei sieben von zehn Kurven bleiben keine Freiheitsgrade.
+  Die zusätzliche Probe bis N=25 und die ganzzahligen η-Stufen grenzen
+  die Übertragbarkeit ein. Die Skalen der 17 Grundmassen und elf
+  Δ-Resonanzen sind unter den geprüften Annahmen getrennt.
+- **86 · FIND-110.** Die Δ-Reihe wurde mit q=0 verarbeitet. Wir trennen
+  Ladung, zwei abweichende Tabellenzeilen und N₃. Die letzte Änderung
+  wechselt zehn der zwölf gewählten Tupel bei gleicher Trefferzahl.
 
 ## 14.12.2026 – Etappe 82, Grenze der zweiten Zone
 

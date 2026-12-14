@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 82 vom 14.12.2026
+## Aktuell · Etappe 86 vom 14.12.2026
+
+[Wessel-Vergleich](../06_docs/WESSEL_TESTS_2026-12-14.md) ·
+[Quellstellen und Abhängigkeiten](../03_notes/WESSEL_TESTS_2026-12-14.md) ·
+[Alle zwölf Δ-Läufe](../05_analysis/wessel_propagation_results.json)
+
+FIND-104 bis 110. Die Portreproduktion bleibt als Kontrolle erhalten.
+Für Aussagen über die Typoskripte zuerst q, Tabellenfassung und
+Koeffizienten vergleichen. Vor jeder erneuten Suche die Wirkung
+auf das bisherige Tupel ausgeben. Bei N=419 verdeckt die Auswahl
+eines anderen Tupels eine Änderung von 2,368 MeV.
+
+**Anschluss.** Für η zuerst nach Rechnungen mit Grundterm,
+Energieeinheit und N=49 suchen. Beide Fassungen von Tabelle IV
+sind gleich gedruckt. Mit dem Grundwert aus H013 ist bei z=0
+keine der zehn η-Stufen erreichbar. Für Δ sind der historische
+Wert von N₃(2,2) und der Ausdruck zu N=302 offen.
+
+## Verlauf · Etappe 82 vom 14.12.2026
 
 [Zweite Zone bei K⁰](../06_docs/K0_TRANSFER_2026-12-14.md) ·
 [Quellen](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md) ·

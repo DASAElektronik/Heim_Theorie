@@ -1,0 +1,2083 @@
+{
+  "mesons": {
+    "n": 23,
+    "hits": 23,
+    "max_abs_MeV": 0.164362218,
+    "local": 7,
+    "any_local": 10,
+    "rows": [
+      {
+        "name": "ε",
+        "N": 49,
+        "P": 0,
+        "Q": 0,
+        "KB": 10,
+        "zones": [
+          22,
+          30,
+          44,
+          34
+        ],
+        "ties": 1,
+        "in_window": 2,
+        "legal_in_window": 1,
+        "dM_MeV": 0.052861039,
+        "reachable": true,
+        "failed": [
+          "9c"
+        ]
+      },
+      {
+        "name": "ω(783)",
+        "N": 64,
+        "P": 0,
+        "Q": 2,
+        "KB": 51,
+        "zones": [
+          22,
+          38,
+          52,
+          1
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.024323949,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "η'(958)",
+        "N": 144,
+        "P": 0,
+        "Q": 0,
+        "KB": 28,
+        "zones": [
+          24,
+          33,
+          31,
+          3
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 1,
+        "dM_MeV": -0.029745592,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "S*(993)",
+        "N": 170,
+        "P": 0,
+        "Q": 0,
+        "KB": -1,
+        "zones": [
+          25,
+          15,
+          5,
+          6
+        ],
+        "ties": 1,
+        "in_window": 9,
+        "legal_in_window": 0,
+        "dM_MeV": 0.024896679,
+        "reachable": true,
+        "failed": [
+          "9d"
+        ]
+      },
+      {
+        "name": "Φ(1019)",
+        "N": 153,
+        "P": 0,
+        "Q": 2,
+        "KB": 63,
+        "zones": [
+          24,
+          37,
+          66,
+          3
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.031646104,
+        "reachable": true,
+        "failed": [
+          "9b",
+          "9c"
+        ]
+      },
+      {
+        "name": "f(1270)",
+        "N": 253,
+        "P": 0,
+        "Q": 4,
+        "KB": 26,
+        "zones": [
+          26,
+          33,
+          54,
+          28
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": 0.016178919,
+        "reachable": true,
+        "failed": [
+          "9c"
+        ]
+      },
+      {
+        "name": "D(1285)",
+        "N": 255,
+        "P": 0,
+        "Q": 2,
+        "KB": 27,
+        "zones": [
+          26,
+          34,
+          56,
+          29
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": 0.164362218,
+        "reachable": true,
+        "failed": [
+          "9c"
+        ]
+      },
+      {
+        "name": "E(1420)",
+        "N": 272,
+        "P": 0,
+        "Q": 2,
+        "KB": 82,
+        "zones": [
+          26,
+          42,
+          83,
+          1
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.043883936,
+        "reachable": true,
+        "failed": [
+          "9b",
+          "9c"
+        ]
+      },
+      {
+        "name": "f'(1514)",
+        "N": 323,
+        "P": 0,
+        "Q": 4,
+        "KB": 2,
+        "zones": [
+          27,
+          39,
+          5,
+          3
+        ],
+        "ties": 1,
+        "in_window": 5,
+        "legal_in_window": 0,
+        "dM_MeV": 0.008550267,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "ω(1675)",
+        "N": 342,
+        "P": 0,
+        "Q": 6,
+        "KB": 71,
+        "zones": [
+          27,
+          46,
+          74,
+          3
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.051598931,
+        "reachable": true,
+        "failed": [
+          "9b",
+          "9c"
+        ]
+      },
+      {
+        "name": "K*(892)⁰",
+        "N": 23,
+        "P": 1,
+        "Q": 2,
+        "KB": 29,
+        "zones": [
+          24,
+          24,
+          45,
+          16
+        ],
+        "ties": 1,
+        "in_window": 3,
+        "legal_in_window": 0,
+        "dM_MeV": -0.116667803,
+        "reachable": true,
+        "failed": [
+          "9c"
+        ]
+      },
+      {
+        "name": "K_A(1240)⁰",
+        "N": 83,
+        "P": 1,
+        "Q": 2,
+        "KB": 6,
+        "zones": [
+          26,
+          31,
+          7,
+          1
+        ],
+        "ties": 1,
+        "in_window": 4,
+        "legal_in_window": 2,
+        "dM_MeV": 0.030352521,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "K*(1420)⁰",
+        "N": 98,
+        "P": 1,
+        "Q": 4,
+        "KB": 25,
+        "zones": [
+          26,
+          44,
+          26,
+          1
+        ],
+        "ties": 1,
+        "in_window": 3,
+        "legal_in_window": 2,
+        "dM_MeV": -0.054841624,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "L(1770)⁰",
+        "N": 161,
+        "P": 1,
+        "Q": 4,
+        "KB": 65,
+        "zones": [
+          28,
+          41,
+          70,
+          5
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.065753659,
+        "reachable": true,
+        "failed": [
+          "9b",
+          "9c"
+        ]
+      },
+      {
+        "name": "ρ(770)⁰",
+        "N": 8,
+        "P": 2,
+        "Q": 2,
+        "KB": 30,
+        "zones": [
+          23,
+          26,
+          32,
+          2
+        ],
+        "ties": 1,
+        "in_window": 2,
+        "legal_in_window": 1,
+        "dM_MeV": -0.013163459,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "δ(970)⁰",
+        "N": 39,
+        "P": 2,
+        "Q": 0,
+        "KB": 19,
+        "zones": [
+          24,
+          35,
+          21,
+          2
+        ],
+        "ties": 1,
+        "in_window": 3,
+        "legal_in_window": 0,
+        "dM_MeV": -0.030310169,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "A1(1100)⁰",
+        "N": 76,
+        "P": 2,
+        "Q": 2,
+        "KB": 41,
+        "zones": [
+          25,
+          33,
+          45,
+          4
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 1,
+        "dM_MeV": -0.023578687,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "B(1235)⁰",
+        "N": 93,
+        "P": 2,
+        "Q": 2,
+        "KB": 27,
+        "zones": [
+          25,
+          43,
+          28,
+          1
+        ],
+        "ties": 1,
+        "in_window": 4,
+        "legal_in_window": 2,
+        "dM_MeV": -0.027721317,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "A2(1310)⁰",
+        "N": 127,
+        "P": 2,
+        "Q": 4,
+        "KB": 22,
+        "zones": [
+          26,
+          37,
+          25,
+          3
+        ],
+        "ties": 1,
+        "in_window": 2,
+        "legal_in_window": 1,
+        "dM_MeV": -0.019162837,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "F1(1540)⁰",
+        "N": 182,
+        "P": 2,
+        "Q": 2,
+        "KB": 37,
+        "zones": [
+          27,
+          40,
+          38,
+          1
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.037001421,
+        "reachable": true,
+        "failed": [
+          "9b"
+        ]
+      },
+      {
+        "name": "ρ'(1600)⁰",
+        "N": 215,
+        "P": 2,
+        "Q": 2,
+        "KB": 43,
+        "zones": [
+          28,
+          27,
+          45,
+          2
+        ],
+        "ties": 1,
+        "in_window": 1,
+        "legal_in_window": 0,
+        "dM_MeV": -0.039118824,
+        "reachable": true,
+        "failed": [
+          "9c"
+        ]
+      },
+      {
+        "name": "A3(1640)⁰",
+        "N": 221,
+        "P": 2,
+        "Q": 4,
+        "KB": 4,
+        "zones": [
+          28,
+          32,
+          5,
+          1
+        ],
+        "ties": 1,
+        "in_window": 4,
+        "legal_in_window": 4,
+        "dM_MeV": -0.029289163,
+        "reachable": true,
+        "failed": []
+      },
+      {
+        "name": "g(1680)⁰",
+        "N": 228,
+        "P": 2,
+        "Q": 6,
+        "KB": 28,
+        "zones": [
+          28,
+          36,
+          31,
+          3
+        ],
+        "ties": 1,
+        "in_window": 2,
+        "legal_in_window": 1,
+        "dM_MeV": -0.020123681,
+        "reachable": true,
+        "failed": []
+      }
+    ],
+    "fits": [
+      {
+        "P": 0,
+        "Q": 0,
+        "n": 3,
+        "dof": 1,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": -0.0040858065,
+            "b": 0.0035590149,
+            "leave_one_out_df": {
+              "49": 0.002465933,
+              "144": 0.0005369548,
+              "170": 0.000684633
+            },
+            "max_df": 0.0003229736
+          },
+          {
+            "kappa": 1,
+            "a": 0.28612966,
+            "b": 0.0045336123,
+            "leave_one_out_df": {
+              "49": 0.0004999914,
+              "144": 0.0001088727,
+              "170": 0.0001388158
+            },
+            "max_df": 6.548596e-05
+          }
+        ]
+      },
+      {
+        "P": 0,
+        "Q": 2,
+        "n": 4,
+        "dof": 2,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 66873.675,
+            "b": 227.7475,
+            "leave_one_out_df": {
+              "64": 386.2329,
+              "153": 183.0721,
+              "255": 242.5982,
+              "272": 379.6233
+            },
+            "max_df": 184.6826
+          },
+          {
+            "kappa": 1,
+            "a": 13.193013,
+            "b": 0.048449933,
+            "leave_one_out_df": {
+              "64": 0.07526673,
+              "153": 0.03512541,
+              "255": 0.05196821,
+              "272": 0.07877778
+            },
+            "max_df": 0.03832454
+          }
+        ]
+      },
+      {
+        "P": 0,
+        "Q": 4,
+        "n": 2,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 22627249.0,
+            "b": 81976.061,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 81.068267,
+            "b": 0.2973622,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 0,
+        "Q": 6,
+        "n": 1,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 45.934968,
+            "b": 15755.694,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 2.9169788e-05,
+            "b": 0.010005237,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 1,
+        "Q": 2,
+        "n": 2,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 85559.629,
+            "b": 387.57495,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 14.775746,
+            "b": 0.072239009,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 1,
+        "Q": 4,
+        "n": 2,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 40685326.0,
+            "b": 200049.71,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 91.020684,
+            "b": 0.45261001,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 2,
+        "Q": 2,
+        "n": 5,
+        "dof": 3,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 239650.02,
+            "b": 701.01409,
+            "leave_one_out_df": {
+              "8": 5664.161,
+              "76": 2725.654,
+              "93": 2189.907,
+              "182": 450.745,
+              "215": 2503.786
+            },
+            "max_df": 2513.19
+          },
+          {
+            "kappa": 1,
+            "a": 35.432394,
+            "b": 0.10724465,
+            "leave_one_out_df": {
+              "8": 0.766559,
+              "76": 0.3688725,
+              "93": 0.2963792,
+              "182": 0.06102008,
+              "215": 0.3388308
+            },
+            "max_df": 0.3401224
+          }
+        ]
+      },
+      {
+        "P": 2,
+        "Q": 0,
+        "n": 1,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 0.00218302,
+            "b": 0.087320799,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 0.0016841121,
+            "b": 0.067364486,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 2,
+        "Q": 4,
+        "n": 2,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 6070008300.0,
+            "b": 18666923.0,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 212.72287,
+            "b": 0.65732969,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      },
+      {
+        "P": 2,
+        "Q": 6,
+        "n": 1,
+        "dof": 0,
+        "choices": [
+          {
+            "kappa": 0,
+            "a": 16475609.0,
+            "b": 3772914500.0,
+            "leave_one_out_df": {},
+            "max_df": null
+          },
+          {
+            "kappa": 1,
+            "a": 0.00014828601,
+            "b": 0.033957497,
+            "leave_one_out_df": {},
+            "max_df": null
+          }
+        ]
+      }
+    ]
+  },
+  "neutral": {
+    "H013": {
+      "step_keV": "9.28717168161346",
+      "accessible": [
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "N": 49,
+          "nearest": 74480,
+          "error_eV": -853.15343,
+          "spans": [
+            [
+              74481,
+              74480
+            ],
+            [
+              74481,
+              74480
+            ]
+          ],
+          "min_ground_change_eV": 637.22015
+        },
+        {
+          "N": 64,
+          "nearest": 84407,
+          "error_eV": -999.87005,
+          "spans": [
+            [
+              84408,
+              84407
+            ],
+            [
+              84408,
+              84407
+            ]
+          ],
+          "min_ground_change_eV": 664.99194
+        },
+        {
+          "N": 144,
+          "nearest": 103028,
+          "error_eV": -1275.98673,
+          "spans": [
+            [
+              103029,
+              103028
+            ],
+            [
+              103029,
+              103028
+            ]
+          ],
+          "min_ground_change_eV": 703.17132
+        },
+        {
+          "N": 170,
+          "nearest": 106880,
+          "error_eV": -1290.66915,
+          "spans": [
+            [
+              106881,
+              106880
+            ],
+            [
+              106881,
+              106880
+            ]
+          ],
+          "min_ground_change_eV": 685.94641
+        },
+        {
+          "N": 153,
+          "nearest": 109789,
+          "error_eV": -1308.24734,
+          "spans": [
+            [
+              109790,
+              109789
+            ],
+            [
+              109790,
+              109789
+            ]
+          ],
+          "min_ground_change_eV": 677.23258
+        },
+        {
+          "N": 253,
+          "nearest": 137237,
+          "error_eV": -1619.93041,
+          "spans": [
+            [
+              137238,
+              137237
+            ],
+            [
+              137238,
+              137237
+            ]
+          ],
+          "min_ground_change_eV": 675.98932
+        },
+        {
+          "N": 255,
+          "nearest": 138489,
+          "error_eV": -1680.98503,
+          "spans": [
+            [
+              138490,
+              138489
+            ],
+            [
+              138490,
+              138489
+            ]
+          ],
+          "min_ground_change_eV": 695.92966
+        },
+        {
+          "N": 272,
+          "nearest": 152273,
+          "error_eV": -1806.52567,
+          "spans": [
+            [
+              152274,
+              152273
+            ],
+            [
+              152274,
+              152273
+            ]
+          ],
+          "min_ground_change_eV": 681.65127
+        },
+        {
+          "N": 323,
+          "nearest": 163436,
+          "error_eV": -2009.04382,
+          "spans": [
+            [
+              163437,
+              163436
+            ],
+            [
+              163437,
+              163436
+            ]
+          ],
+          "min_ground_change_eV": 708.31604
+        },
+        {
+          "N": 342,
+          "nearest": 179173,
+          "error_eV": -2088.29027,
+          "spans": [
+            [
+              179174,
+              179173
+            ],
+            [
+              179174,
+              179173
+            ]
+          ],
+          "min_ground_change_eV": 672.23963
+        }
+      ]
+    },
+    "H014": {
+      "step_keV": "9.28718311880627",
+      "accessible": [
+        5,
+        9
+      ],
+      "rows": [
+        {
+          "N": 49,
+          "nearest": 74480,
+          "error_eV": -1.31131,
+          "spans": [
+            [
+              74480,
+              74480
+            ],
+            [
+              74480,
+              74480
+            ]
+          ],
+          "min_ground_change_eV": 0.0
+        },
+        {
+          "N": 64,
+          "nearest": 84407,
+          "error_eV": -34.49092,
+          "spans": [
+            [
+              84407,
+              84407
+            ],
+            [
+              84407,
+              84407
+            ]
+          ],
+          "min_ground_change_eV": 0.0
+        },
+        {
+          "N": 144,
+          "nearest": 103028,
+          "error_eV": -97.63563,
+          "spans": [
+            [
+              103029,
+              103028
+            ],
+            [
+              103028,
+              103028
+            ]
+          ],
+          "min_ground_change_eV": 27.3207
+        },
+        {
+          "N": 170,
+          "nearest": 106880,
+          "error_eV": -68.26199,
+          "spans": [
+            [
+              106881,
+              106880
+            ],
+            [
+              106880,
+              106880
+            ]
+          ],
+          "min_ground_change_eV": 10.09641
+        },
+        {
+          "N": 153,
+          "nearest": 109789,
+          "error_eV": -52.56938,
+          "spans": [
+            [
+              109789,
+              109789
+            ],
+            [
+              109789,
+              109789
+            ]
+          ],
+          "min_ground_change_eV": 1.38288
+        },
+        {
+          "N": 253,
+          "nearest": 137237,
+          "error_eV": -50.32438,
+          "spans": [
+            [
+              137237,
+              137237
+            ],
+            [
+              137237,
+              137237
+            ]
+          ],
+          "min_ground_change_eV": 0.13967
+        },
+        {
+          "N": 255,
+          "nearest": 138489,
+          "error_eV": -97.05964,
+          "spans": [
+            [
+              138490,
+              138489
+            ],
+            [
+              138489,
+              138489
+            ]
+          ],
+          "min_ground_change_eV": 20.0793
+        },
+        {
+          "N": 272,
+          "nearest": 152273,
+          "error_eV": -64.95001,
+          "spans": [
+            [
+              152274,
+              152273
+            ],
+            [
+              152273,
+              152273
+            ]
+          ],
+          "min_ground_change_eV": 5.80141
+        },
+        {
+          "N": 323,
+          "nearest": 163436,
+          "error_eV": -139.79478,
+          "spans": [
+            [
+              163437,
+              163436
+            ],
+            [
+              163437,
+              163436
+            ]
+          ],
+          "min_ground_change_eV": 32.46524
+        },
+        {
+          "N": 342,
+          "nearest": 179173,
+          "error_eV": -39.05412,
+          "spans": [
+            [
+              179173,
+              179173
+            ],
+            [
+              179173,
+              179173
+            ]
+          ],
+          "min_ground_change_eV": 0.0
+        }
+      ]
+    }
+  },
+  "scales": {
+    "S012": {
+      "ground17": {
+        "interval_keV": [
+          9.2871716852915,
+          9.2871716978022
+        ],
+        "lower_row": "XI_-",
+        "upper_row": "SIGMA_+",
+        "bounds_keV": [
+          9.2871716852915,
+          9.2871716978022
+        ]
+      },
+      "delta11": {
+        "interval_keV": null,
+        "lower_row": "125",
+        "upper_row": "129",
+        "bounds_keV": [
+          9.2916958140917,
+          9.2872197527897
+        ]
+      },
+      "combined_possible": false,
+      "ground_median_keV": 9.2871716880837,
+      "delta_median_keV": 9.2904266077921,
+      "dE_ground_at_ground_eV": {
+        "e_0": -0.00344,
+        "e_-": -0.00229,
+        "miu_-": 0.19892,
+        "eta": 0.38234,
+        "KAPPA_+": 1.16959,
+        "KAPPA_0": 0.57189,
+        "pi_+-": 0.24757,
+        "pi_0": 0.1394,
+        "LAMBDA": 0.0,
+        "OMEGA_-": -0.95332,
+        "p": -1.02485,
+        "n": -0.71786,
+        "XI_0": -0.70078,
+        "XI_-": -1.60275,
+        "SIGMA_+": 0.75539,
+        "SIGMA_0": -0.81522,
+        "SIGMA_-": 0.72954
+      },
+      "dE_ground_at_delta_eV": {
+        "e_0": 180.90131,
+        "e_-": 179.09154,
+        "miu_-": 37031.18662,
+        "eta": 192340.96528,
+        "KAPPA_+": 173035.57693,
+        "KAPPA_0": 174439.94449,
+        "pi_+-": 48915.44555,
+        "pi_0": 47300.23387,
+        "LAMBDA": 390989.62172,
+        "OMEGA_-": 586054.32361,
+        "p": 328842.33422,
+        "n": 329296.07469,
+        "XI_0": 460839.34586,
+        "XI_-": 463078.39751,
+        "SIGMA_+": 416846.41325,
+        "SIGMA_0": 417932.6638,
+        "SIGMA_-": 419625.76927
+      },
+      "dE_delta_at_ground_eV": {
+        "44": -60713.40535,
+        "48": -674901.64051,
+        "71": -29034.80499,
+        "124": -276343.99678,
+        "125": -925578.66712,
+        "129": -9862.2452,
+        "134": -837776.4763,
+        "137": -701163.73413,
+        "211": -754630.95395,
+        "419": -1216822.06837,
+        "572": -626641.93218
+      }
+    },
+    "H013": {
+      "ground17": {
+        "interval_keV": [
+          9.2871716654118,
+          9.2871716876276
+        ],
+        "lower_row": "OMEGA_-",
+        "upper_row": "OMEGA_-",
+        "bounds_keV": [
+          9.2871716654118,
+          9.2871716876276
+        ]
+      },
+      "delta11": {
+        "interval_keV": [
+          9.2871836228054,
+          9.2871837212248
+        ],
+        "lower_row": "129",
+        "upper_row": "125",
+        "bounds_keV": [
+          9.2871836228054,
+          9.2871837212248
+        ]
+      },
+      "combined_possible": false,
+      "ground_median_keV": 9.2871716772446,
+      "delta_median_keV": 9.2871837003764,
+      "dE_ground_at_ground_eV": {
+        "e_0": 0.00032,
+        "e_-": 0.00167,
+        "miu_-": 0.00346,
+        "eta": -0.25817,
+        "KAPPA_+": 0.00044,
+        "KAPPA_0": -0.01116,
+        "pi_+-": -0.00344,
+        "pi_0": -0.0094,
+        "LAMBDA": -6e-05,
+        "OMEGA_-": 0.13051,
+        "p": -0.00252,
+        "n": 0.00185,
+        "XI_0": -0.08647,
+        "XI_-": 0.00024,
+        "SIGMA_+": 0.0,
+        "SIGMA_0": -0.00436,
+        "SIGMA_-": 0.00094
+      },
+      "dE_ground_at_delta_eV": {
+        "e_0": 0.66855,
+        "e_-": 0.66321,
+        "miu_-": 136.78976,
+        "eta": 710.21595,
+        "KAPPA_+": 639.16075,
+        "KAPPA_0": 644.33886,
+        "pi_+-": 180.68117,
+        "pi_0": 174.70928,
+        "LAMBDA": 1444.25056,
+        "OMEGA_-": 2164.9212,
+        "p": 1214.69014,
+        "n": 1216.36942,
+        "XI_0": 1702.18,
+        "XI_-": 1710.54072,
+        "SIGMA_+": 1539.75851,
+        "SIGMA_0": 1543.77238,
+        "SIGMA_-": 1550.02602
+      },
+      "dE_delta_at_ground_eV": {
+        "44": -2108.07322,
+        "48": -2173.13674,
+        "71": -2159.18403,
+        "124": -2452.14894,
+        "125": -2415.10934,
+        "129": -2513.50789,
+        "134": -2484.25861,
+        "137": -2560.29058,
+        "211": -2814.68062,
+        "419": -3676.7975,
+        "572": -4182.38917
+      }
+    }
+  },
+  "order25": {
+    "port": {
+      "generation": {
+        "no_zones": 90,
+        "zone_9": 276,
+        "passed": 159
+      },
+      "summary": {
+        "1": {
+          "n": 12,
+          "missing": [
+            "J/psi",
+            "psi(2S)",
+            "Upsilon(1S)",
+            "Ds+",
+            "W boson",
+            "Z boson",
+            "Lambda_c+"
+          ],
+          "all": {
+            "available": 5,
+            "closest_pct": 0.3054274,
+            "cumulative": [
+              1,
+              1,
+              1
+            ]
+          },
+          "strict": {
+            "available": 5,
+            "closest_pct": 0.944194,
+            "cumulative": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        "2": {
+          "n": 10,
+          "missing": [
+            "Bc+",
+            "Sigma_c++",
+            "Omega_b-"
+          ],
+          "all": {
+            "available": 7,
+            "closest_pct": 2.7764349,
+            "cumulative": [
+              0,
+              1,
+              1
+            ]
+          },
+          "strict": {
+            "available": 7,
+            "closest_pct": 3.0026602,
+            "cumulative": [
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "tau (τ)",
+          "tier": 1,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 90,
+            "closest_MeV": 1782.2870181,
+            "N": 9,
+            "source": "XI_-",
+            "error_pct": 0.3054274,
+            "maximum_MeV": 1984.3545591
+          },
+          "strict": {
+            "trials": 42,
+            "closest_MeV": 1793.6370056,
+            "N": 10,
+            "source": "XI_-",
+            "error_pct": 0.944194,
+            "maximum_MeV": 1984.3545591
+          }
+        },
+        {
+          "name": "J/psi",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "psi(2S)",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Upsilon(1S)",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "D0",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_0"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1076.6920986,
+            "N": 22,
+            "source": "KAPPA_0",
+            "error_pct": 42.2635669,
+            "maximum_MeV": 1076.6920986
+          },
+          "strict": {
+            "trials": 7,
+            "closest_MeV": 991.633424,
+            "N": 25,
+            "source": "KAPPA_0",
+            "error_pct": 46.8247451,
+            "maximum_MeV": 991.633424
+          }
+        },
+        {
+          "name": "D+",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_+"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1163.148673,
+            "N": 25,
+            "source": "KAPPA_+",
+            "error_pct": 37.788225,
+            "maximum_MeV": 1163.148673
+          },
+          "strict": {
+            "trials": 7,
+            "closest_MeV": 1073.9287354,
+            "N": 17,
+            "source": "KAPPA_+",
+            "error_pct": 42.5602123,
+            "maximum_MeV": 1073.9287354
+          }
+        },
+        {
+          "name": "Ds+",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "B0",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_0"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1076.6920986,
+            "N": 22,
+            "source": "KAPPA_0",
+            "error_pct": 79.606791,
+            "maximum_MeV": 1076.6920986
+          },
+          "strict": {
+            "trials": 7,
+            "closest_MeV": 991.633424,
+            "N": 25,
+            "source": "KAPPA_0",
+            "error_pct": 81.2178545,
+            "maximum_MeV": 991.633424
+          }
+        },
+        {
+          "name": "B+",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_+"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1163.148673,
+            "N": 25,
+            "source": "KAPPA_+",
+            "error_pct": 77.9679151,
+            "maximum_MeV": 1163.148673
+          },
+          "strict": {
+            "trials": 7,
+            "closest_MeV": 1073.9287354,
+            "N": 17,
+            "source": "KAPPA_+",
+            "error_pct": 79.6578979,
+            "maximum_MeV": 1073.9287354
+          }
+        },
+        {
+          "name": "W boson",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Z boson",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Lambda_c+",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "top quark",
+          "tier": 2,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 90,
+            "closest_MeV": 1984.3545591,
+            "N": 25,
+            "source": "XI_-",
+            "error_pct": 98.8501162,
+            "maximum_MeV": 1984.3545591
+          },
+          "strict": {
+            "trials": 42,
+            "closest_MeV": 1984.3545591,
+            "N": 25,
+            "source": "XI_-",
+            "error_pct": 98.8501162,
+            "maximum_MeV": 1984.3545591
+          }
+        },
+        {
+          "name": "Higgs H0",
+          "tier": 2,
+          "source_states": [
+            "eta"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 659.193119,
+            "N": 21,
+            "source": "eta",
+            "error_pct": 99.4736981,
+            "maximum_MeV": 659.193119
+          },
+          "strict": {
+            "trials": 5,
+            "closest_MeV": 599.6548329,
+            "N": 25,
+            "source": "eta",
+            "error_pct": 99.5212337,
+            "maximum_MeV": 599.6548329
+          }
+        },
+        {
+          "name": "Bs0",
+          "tier": 2,
+          "source_states": [
+            "eta"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 659.193119,
+            "N": 21,
+            "source": "eta",
+            "error_pct": 87.7175011,
+            "maximum_MeV": 659.193119
+          },
+          "strict": {
+            "trials": 5,
+            "closest_MeV": 599.6548329,
+            "N": 25,
+            "source": "eta",
+            "error_pct": 88.8268557,
+            "maximum_MeV": 599.6548329
+          }
+        },
+        {
+          "name": "Bc+",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Sigma_c++",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Sigma_c0",
+          "tier": 2,
+          "source_states": [
+            "SIGMA_0"
+          ],
+          "all": {
+            "trials": 14,
+            "closest_MeV": 2385.6232279,
+            "N": 17,
+            "source": "SIGMA_0",
+            "error_pct": 2.7764349,
+            "maximum_MeV": 2385.6232279
+          },
+          "strict": {
+            "trials": 4,
+            "closest_MeV": 2380.0722253,
+            "N": 25,
+            "source": "SIGMA_0",
+            "error_pct": 3.0026602,
+            "maximum_MeV": 2380.0722253
+          }
+        },
+        {
+          "name": "Xi_c+",
+          "tier": 2,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 90,
+            "closest_MeV": 1984.3545591,
+            "N": 25,
+            "source": "XI_-",
+            "error_pct": 19.587206,
+            "maximum_MeV": 1984.3545591
+          },
+          "strict": {
+            "trials": 42,
+            "closest_MeV": 1984.3545591,
+            "N": 25,
+            "source": "XI_-",
+            "error_pct": 19.587206,
+            "maximum_MeV": 1984.3545591
+          }
+        },
+        {
+          "name": "Lambda_b0",
+          "tier": 2,
+          "source_states": [
+            "LAMBDA"
+          ],
+          "all": {
+            "trials": 15,
+            "closest_MeV": 1446.3918746,
+            "N": 24,
+            "source": "LAMBDA",
+            "error_pct": 74.2616579,
+            "maximum_MeV": 1446.3918746
+          },
+          "strict": {
+            "trials": 4,
+            "closest_MeV": 1307.4281763,
+            "N": 18,
+            "source": "LAMBDA",
+            "error_pct": 76.7344975,
+            "maximum_MeV": 1307.4281763
+          }
+        },
+        {
+          "name": "Sigma_b+",
+          "tier": 2,
+          "source_states": [
+            "SIGMA_+",
+            "SIGMA_-"
+          ],
+          "all": {
+            "trials": 38,
+            "closest_MeV": 2537.5172436,
+            "N": 25,
+            "source": "SIGMA_-",
+            "error_pct": 56.3292136,
+            "maximum_MeV": 2537.5172436
+          },
+          "strict": {
+            "trials": 13,
+            "closest_MeV": 2462.3973116,
+            "N": 23,
+            "source": "SIGMA_-",
+            "error_pct": 57.6220311,
+            "maximum_MeV": 2462.3973116
+          }
+        },
+        {
+          "name": "Omega_b-",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        }
+      ]
+    },
+    "reading": {
+      "generation": {
+        "no_zones": 79,
+        "zone_9": 297,
+        "passed": 149
+      },
+      "summary": {
+        "1": {
+          "n": 12,
+          "missing": [
+            "J/psi",
+            "psi(2S)",
+            "Upsilon(1S)",
+            "Ds+",
+            "W boson",
+            "Z boson",
+            "Lambda_c+"
+          ],
+          "all": {
+            "available": 5,
+            "closest_pct": 0.2773969,
+            "cumulative": [
+              1,
+              1,
+              1
+            ]
+          },
+          "strict": {
+            "available": 5,
+            "closest_pct": 2.1417521,
+            "cumulative": [
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        "2": {
+          "n": 10,
+          "missing": [
+            "Bc+",
+            "Sigma_c++",
+            "Omega_b-"
+          ],
+          "all": {
+            "available": 7,
+            "closest_pct": 8.8116779,
+            "cumulative": [
+              0,
+              0,
+              1
+            ]
+          },
+          "strict": {
+            "available": 7,
+            "closest_pct": 8.8116779,
+            "cumulative": [
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "rows": [
+        {
+          "name": "tau (τ)",
+          "tier": 1,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 93,
+            "closest_MeV": 1781.7889547,
+            "N": 9,
+            "source": "XI_-",
+            "error_pct": 0.2773969,
+            "maximum_MeV": 2250.2633437
+          },
+          "strict": {
+            "trials": 31,
+            "closest_MeV": 1814.915936,
+            "N": 10,
+            "source": "XI_-",
+            "error_pct": 2.1417521,
+            "maximum_MeV": 2250.2633437
+          }
+        },
+        {
+          "name": "J/psi",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "psi(2S)",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Upsilon(1S)",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "D0",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_0"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 915.852358,
+            "N": 14,
+            "source": "KAPPA_0",
+            "error_pct": 50.8884216,
+            "maximum_MeV": 915.852358
+          },
+          "strict": {
+            "trials": 12,
+            "closest_MeV": 908.4321286,
+            "N": 25,
+            "source": "KAPPA_0",
+            "error_pct": 51.2863233,
+            "maximum_MeV": 908.4321286
+          }
+        },
+        {
+          "name": "D+",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_+"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1032.1239659,
+            "N": 25,
+            "source": "KAPPA_+",
+            "error_pct": 44.796168,
+            "maximum_MeV": 1032.1239659
+          },
+          "strict": {
+            "trials": 10,
+            "closest_MeV": 953.6188244,
+            "N": 18,
+            "source": "KAPPA_+",
+            "error_pct": 48.9950673,
+            "maximum_MeV": 953.6188244
+          }
+        },
+        {
+          "name": "Ds+",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "B0",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_0"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 915.852358,
+            "N": 14,
+            "source": "KAPPA_0",
+            "error_pct": 82.6531944,
+            "maximum_MeV": 915.852358
+          },
+          "strict": {
+            "trials": 12,
+            "closest_MeV": 908.4321286,
+            "N": 25,
+            "source": "KAPPA_0",
+            "error_pct": 82.7937381,
+            "maximum_MeV": 908.4321286
+          }
+        },
+        {
+          "name": "B+",
+          "tier": 1,
+          "source_states": [
+            "KAPPA_+"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 1032.1239659,
+            "N": 25,
+            "source": "KAPPA_+",
+            "error_pct": 80.4497538,
+            "maximum_MeV": 1032.1239659
+          },
+          "strict": {
+            "trials": 10,
+            "closest_MeV": 953.6188244,
+            "N": 18,
+            "source": "KAPPA_+",
+            "error_pct": 81.9367795,
+            "maximum_MeV": 953.6188244
+          }
+        },
+        {
+          "name": "W boson",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Z boson",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Lambda_c+",
+          "tier": 1,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "top quark",
+          "tier": 2,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 93,
+            "closest_MeV": 2250.2633437,
+            "N": 24,
+            "source": "XI_-",
+            "error_pct": 98.6960287,
+            "maximum_MeV": 2250.2633437
+          },
+          "strict": {
+            "trials": 31,
+            "closest_MeV": 2250.2633437,
+            "N": 24,
+            "source": "XI_-",
+            "error_pct": 98.6960287,
+            "maximum_MeV": 2250.2633437
+          }
+        },
+        {
+          "name": "Higgs H0",
+          "tier": 2,
+          "source_states": [
+            "eta"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 659.193119,
+            "N": 21,
+            "source": "eta",
+            "error_pct": 99.4736981,
+            "maximum_MeV": 659.193119
+          },
+          "strict": {
+            "trials": 5,
+            "closest_MeV": 599.6548329,
+            "N": 25,
+            "source": "eta",
+            "error_pct": 99.5212337,
+            "maximum_MeV": 599.6548329
+          }
+        },
+        {
+          "name": "Bs0",
+          "tier": 2,
+          "source_states": [
+            "eta"
+          ],
+          "all": {
+            "trials": 25,
+            "closest_MeV": 659.193119,
+            "N": 21,
+            "source": "eta",
+            "error_pct": 87.7175011,
+            "maximum_MeV": 659.193119
+          },
+          "strict": {
+            "trials": 5,
+            "closest_MeV": 599.6548329,
+            "N": 25,
+            "source": "eta",
+            "error_pct": 88.8268557,
+            "maximum_MeV": 599.6548329
+          }
+        },
+        {
+          "name": "Bc+",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Sigma_c++",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        },
+        {
+          "name": "Sigma_c0",
+          "tier": 2,
+          "source_states": [
+            "SIGMA_0"
+          ],
+          "all": {
+            "trials": 23,
+            "closest_MeV": 1557.5392148,
+            "N": 25,
+            "source": "SIGMA_0",
+            "error_pct": 36.5241278,
+            "maximum_MeV": 1557.5392148
+          },
+          "strict": {
+            "trials": 9,
+            "closest_MeV": 1510.7797151,
+            "N": 23,
+            "source": "SIGMA_0",
+            "error_pct": 38.429762,
+            "maximum_MeV": 1510.7797151
+          }
+        },
+        {
+          "name": "Xi_c+",
+          "tier": 2,
+          "source_states": [
+            "e_-",
+            "miu_-",
+            "p",
+            "XI_-"
+          ],
+          "all": {
+            "trials": 93,
+            "closest_MeV": 2250.2633437,
+            "N": 24,
+            "source": "XI_-",
+            "error_pct": 8.8116779,
+            "maximum_MeV": 2250.2633437
+          },
+          "strict": {
+            "trials": 31,
+            "closest_MeV": 2250.2633437,
+            "N": 24,
+            "source": "XI_-",
+            "error_pct": 8.8116779,
+            "maximum_MeV": 2250.2633437
+          }
+        },
+        {
+          "name": "Lambda_b0",
+          "tier": 2,
+          "source_states": [
+            "LAMBDA"
+          ],
+          "all": {
+            "trials": 15,
+            "closest_MeV": 1446.3918746,
+            "N": 24,
+            "source": "LAMBDA",
+            "error_pct": 74.2616579,
+            "maximum_MeV": 1446.3918746
+          },
+          "strict": {
+            "trials": 4,
+            "closest_MeV": 1307.4281763,
+            "N": 18,
+            "source": "LAMBDA",
+            "error_pct": 76.7344975,
+            "maximum_MeV": 1307.4281763
+          }
+        },
+        {
+          "name": "Sigma_b+",
+          "tier": 2,
+          "source_states": [
+            "SIGMA_+",
+            "SIGMA_-"
+          ],
+          "all": {
+            "trials": 36,
+            "closest_MeV": 1627.2466336,
+            "N": 25,
+            "source": "SIGMA_+",
+            "error_pct": 71.995012,
+            "maximum_MeV": 1627.2466336
+          },
+          "strict": {
+            "trials": 9,
+            "closest_MeV": 1512.8133846,
+            "N": 21,
+            "source": "SIGMA_+",
+            "error_pct": 73.9644133,
+            "maximum_MeV": 1512.8133846
+          }
+        },
+        {
+          "name": "Omega_b-",
+          "tier": 2,
+          "source_states": [],
+          "all": null,
+          "strict": null
+        }
+      ]
+    }
+  }
+}

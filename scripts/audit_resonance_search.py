@@ -38,10 +38,16 @@ def inputs():
     return [Target(*r) for r in json.loads(INPUT.read_text(encoding="utf-8"))["resonances"]]
 
 
-@lru_cache(maxsize=12)
-def grid(k, q, m_limit=None, p_limit=None, *, u_limit=None):
-    """Enumerate exactly the positive capacities for the first three indices."""
+def _coefficients(k, q, n3):
+    """Optional one-coefficient intervention for the Delta propagation test."""
     c = eq.coefficients(k, q)
+    return c if n3 is None else c._replace(n3=n3)
+
+
+@lru_cache(maxsize=12)
+def grid(k, q, m_limit=None, p_limit=None, *, u_limit=None, n3=None):
+    """Enumerate exactly the positive capacities for the first three indices."""
+    c = _coefficients(k, q, n3)
     a, b, rho = c.weights
     indices = []
     for u in range(u_limit or LIMITS[k][0]):
@@ -56,10 +62,10 @@ def grid(k, q, m_limit=None, p_limit=None, *, u_limit=None):
     return u, v, w, eq.energy(c, u, v, w, 0), rho*w
 
 
-def zone_checks(k, q, x):
+def zone_checks(k, q, x, *, n3=None):
     """Existence of a nonempty interval in (16), plus separate tests (9b-d)."""
     u, v, w, d = x
-    a, b, rho = eq.coefficients(k, q).weights
+    a, b, rho = _coefficients(k, q, n3).weights
     room = min(rho, a*(3*u*u+3*u+1)-b*v*v-rho*w, b*(2*v+1)-rho*w)
     checks = [b*v*(v+1)*(2*v+1) <= 6*a*u**3,
               rho*w*(w+1) <= 2*b*v*v, d <= rho*w]
@@ -67,7 +73,7 @@ def zone_checks(k, q, x):
                 failed=[code for code, ok in zip(("9b", "9c", "9d"), checks) if not ok])
 
 
-def search(row, limits=(None, None), *, free_last=False):
+def search(row, limits=(None, None), *, free_last=False, n3=None):
     """Target-guided search. The final index minimises a convex piecewise linear score.
 
     Only floor and ceil of rho*w - KB can win after clipping. Moving one step
@@ -75,7 +81,7 @@ def search(row, limits=(None, None), *, free_last=False):
     """
     k, P, charge = row.k, row.P, row.charge
     q = abs(charge)
-    u, v, w, mass0, bandwidth = grid(k, q, *limits)
+    u, v, w, mass0, bandwidth = grid(k, q, *limits, n3=n3)
     dmax = LIMITS[k][3]-1
     if free_last:
         # Post hoc diagnostic. For any u,v,w the score increases above this d.
@@ -104,9 +110,9 @@ def search(row, limits=(None, None), *, free_last=False):
         kb = float(bandwidth[i]-d0)
         # No omitted u can improve this Q if its first term alone exceeds
         # target plus best cost (after accounting for the constant offset).
-        first = eq.energy(eq.coefficients(k, q), LIMITS[k][0], 0, 0, 0)+offset
+        first = eq.energy(_coefficients(k, q, n3), LIMITS[k][0], 0, 0, 0)+offset
         first_excluded.append(first-row.mass-score)
-        a, b, rho = eq.coefficients(k, q).weights
+        a, b, rho = _coefficients(k, q, n3).weights
         t = a*x[0]**3 + b*x[1]**2 + rho*x[2] + exp(-eq.beta(k)*(d0+.5))
         for h, W in weights:
             if not 0 < W <= 1e8:
@@ -123,7 +129,7 @@ def search(row, limits=(None, None), *, free_last=False):
         selected = min(choices, key=lambda r: r["score"]+50*r["df"])
     if free_last and min(first_excluded) <= 0:
         raise ArithmeticError("Need a larger first-index limit")
-    return dict(**selected, **zone_checks(k, q, selected["x"]),
+    return dict(**selected, **zone_checks(k, q, selected["x"], n3=n3),
                 mass_only_dM=by_mass["mass"]-row.mass, mass_only_dKB=by_mass["kb"]-row.kb)
 
 

@@ -26,18 +26,19 @@ def family(k, P, Q, h, x):
     return int(C), int(qx)
 
 
-def coupling(k, P, Q, h, q, zones, W):
+def coupling(k, P, Q, h, q, zones, W, *, factors=(1, 1, 1)):
     """Ground self-coupling; the fourth root and pi/e ratios are inherited assumptions."""
     H, B = eq.constants(k)
     i, j, l, s = eq.OFFSETS[k]
     p, sig = zones[2]-l, zones[3]-s
+    # Independent multipliers for the three constants in the S012 sweep.
     root = 2**.25
     U = (P*P+1.5*(P-Q)+P*(1-q)+4*h*B*(1-Q)/(3-2*q)
-         +(k-1)*(P+2*Q-4*pi*(P-Q)*(1-q)/root))
+         +(k-1)*(P+2*Q-4*pi*(P-Q)*(1-q)/root*factors[2]))
     U *= 2**(k+P+Q+h)/eq.eta(q, k)**2
     outer = eq.coefficients(k, q).n4*p*p*zones[3]/((1+p*p)*sqrt(1+sig*sig))
     extra = P*(P-2)**2*(j-i)*sqrt(eq.eta(1, 2))*(pi/e)**2
-    return (outer*(root-4*B*U/W) + extra*(1+h*(1-q)/(2*eq.ALPHA*eq.TH))
+    return (outer*(root*factors[0]-4*B*U/W) + extra*factors[1]*(1+h*(1-q)/(2*eq.ALPHA*eq.TH))
             - (P+1)*comb(Q, 3)/eq.ALPHA)
 
 

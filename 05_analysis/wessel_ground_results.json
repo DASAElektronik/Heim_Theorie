@@ -1,0 +1,4247 @@
+{
+  "masses": {
+    "summary": {
+      "matches_port": 21,
+      "H013_within_2eV": {
+        "legacy_2006": 0,
+        "corrected_2006": 0,
+        "legacy_1989": 0,
+        "corrected_1989": 0,
+        "fit17": 19,
+        "leave_one_out": 19,
+        "proton_only": 17
+      },
+      "S012_fit_within_2eV": 17
+    },
+    "scale_1989": 1.0000253610846832,
+    "scale_fit17": 1.0000297557445765,
+    "scale_proton": 1.000029756492717,
+    "common_17_at_2eV": {
+      "lower": [
+        "XI_-",
+        1.0000297550997566
+      ],
+      "upper": [
+        "SIGMA_+",
+        1.000029756446891
+      ],
+      "overlap": true
+    },
+    "common_17_at_half_digit": {
+      "lower": [
+        "XI_-",
+        1.0000297566096858
+      ],
+      "upper": [
+        "KAPPA_+",
+        1.0000297530415097
+      ],
+      "overlap": false
+    },
+    "rows": [
+      {
+        "name": "e_0",
+        "port_MeV": 0.5161551282,
+        "H013_MeV": 0.51617049,
+        "reference_match": true,
+        "nmps": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_table_I": null,
+        "dE_eV": {
+          "legacy_2006": -15.36184,
+          "corrected_2006": -15.36184,
+          "legacy_1989": -2.27159,
+          "corrected_1989": -2.27159,
+          "fit17": -0.00326,
+          "leave_one_out": -0.00346,
+          "proton_only": -0.00287
+        },
+        "dE_fit17_S012_eV": -0.00326
+      },
+      {
+        "name": "e_-",
+        "port_MeV": 0.510988223,
+        "H013_MeV": 0.51100343,
+        "reference_match": true,
+        "nmps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_table_I": null,
+        "dE_eV": {
+          "legacy_2006": -4059.72087,
+          "corrected_2006": -15.20695,
+          "legacy_1989": -4046.86422,
+          "corrected_1989": -2.24773,
+          "fit17": -0.00212,
+          "leave_one_out": -0.00225,
+          "proton_only": -0.00173
+        },
+        "dE_fit17_S012_eV": -0.00212
+      },
+      {
+        "name": "miu_-",
+        "port_MeV": 105.6563412822,
+        "H013_MeV": 105.65948493,
+        "reference_match": true,
+        "nmps": [
+          11,
+          6,
+          11,
+          6
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -7188.16174,
+          "corrected_2006": -3143.64782,
+          "legacy_1989": -4508.70489,
+          "corrected_1989": -464.0884,
+          "fit17": 0.23528,
+          "leave_one_out": 0.24999,
+          "proton_only": 0.31433
+        },
+        "dE_fit17_S012_eV": 0.23528
+      },
+      {
+        "name": "eta",
+        "port_MeV": 548.7836954237,
+        "H013_MeV": 548.80002432,
+        "reference_match": true,
+        "nmps": [
+          18,
+          22,
+          17,
+          14
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -16328.89626,
+          "corrected_2006": -16328.89626,
+          "legacy_1989": -2411.14649,
+          "corrected_1989": -2411.14649,
+          "fit17": 0.57121,
+          "leave_one_out": 0.60691,
+          "proton_only": 0.98178
+        },
+        "dE_fit17_S012_eV": 0.57121
+      },
+      {
+        "name": "KAPPA_+",
+        "port_MeV": 493.6995616814,
+        "H013_MeV": 493.71425074,
+        "reference_match": true,
+        "nmps": [
+          17,
+          26,
+          30,
+          28
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -18733.57247,
+          "corrected_2006": -14689.05855,
+          "legacy_1989": -6212.91865,
+          "corrected_1989": -2168.30216,
+          "fit17": 1.3395,
+          "leave_one_out": 1.42322,
+          "proton_only": 1.70886
+        },
+        "dE_fit17_S012_eV": 1.3395
+      },
+      {
+        "name": "KAPPA_0",
+        "port_MeV": 497.7081906554,
+        "H013_MeV": 497.72299959,
+        "reference_match": true,
+        "nmps": [
+          18,
+          5,
+          5,
+          2
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -14808.93462,
+          "corrected_2006": -14808.93462,
+          "legacy_1989": -2186.51505,
+          "corrected_1989": -2186.51505,
+          "fit17": 0.74318,
+          "leave_one_out": 0.78963,
+          "proton_only": 1.11553
+        },
+        "dE_fit17_S012_eV": 0.74318
+      },
+      {
+        "name": "pi_+-",
+        "port_MeV": 139.5642183384,
+        "H013_MeV": 139.56837088,
+        "reference_match": true,
+        "nmps": [
+          12,
+          9,
+          2,
+          3
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -8197.05555,
+          "corrected_2006": -4152.54164,
+          "legacy_1989": -4657.65816,
+          "corrected_1989": -613.04168,
+          "fit17": 0.2956,
+          "leave_one_out": 0.31407,
+          "proton_only": 0.40001
+        },
+        "dE_fit17_S012_eV": 0.2956
+      },
+      {
+        "name": "pi_0",
+        "port_MeV": 134.9560256088,
+        "H013_MeV": 134.96004114,
+        "reference_match": true,
+        "nmps": [
+          12,
+          3,
+          6,
+          4
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -4015.53118,
+          "corrected_2006": -4015.53118,
+          "legacy_1989": -592.89999,
+          "corrected_1989": -592.89999,
+          "fit17": 0.18585,
+          "leave_one_out": 0.19746,
+          "proton_only": 0.28681
+        },
+        "dE_fit17_S012_eV": 0.18585
+      },
+      {
+        "name": "LAMBDA",
+        "port_MeV": 1115.5665965092,
+        "H013_MeV": 1115.59979064,
+        "reference_match": true,
+        "nmps": [
+          1,
+          3,
+          0,
+          -11
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -33194.13077,
+          "corrected_2006": -33194.13077,
+          "legacy_1989": -4902.15185,
+          "corrected_1989": -4902.15185,
+          "fit17": 0.38393,
+          "leave_one_out": 0.40793,
+          "proton_only": 1.21853
+        },
+        "dE_fit17_S012_eV": 0.38393
+      },
+      {
+        "name": "OMEGA_-",
+        "port_MeV": 1672.1254333049,
+        "H013_MeV": 1672.17518902,
+        "reference_match": true,
+        "nmps": [
+          4,
+          4,
+          -1,
+          -15
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -53800.22905,
+          "corrected_2006": -49755.71514,
+          "legacy_1989": -11393.41691,
+          "corrected_1989": -7348.80042,
+          "fit17": -0.37784,
+          "leave_one_out": -0.40146,
+          "proton_only": 0.87314
+        },
+        "dE_fit17_S012_eV": -0.37784
+      },
+      {
+        "name": "p",
+        "port_MeV": 938.2516733809,
+        "H013_MeV": 938.27959246,
+        "reference_match": true,
+        "nmps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -31963.593,
+          "corrected_2006": -27919.07909,
+          "legacy_1989": -8168.61543,
+          "corrected_1989": -4123.99894,
+          "fit17": -0.70194,
+          "leave_one_out": -0.74582,
+          "proton_only": 0.0
+        },
+        "dE_fit17_S012_eV": -0.70194
+      },
+      {
+        "name": "n",
+        "port_MeV": 939.5454040124,
+        "H013_MeV": 939.57336128,
+        "reference_match": true,
+        "nmps": [
+          0,
+          0,
+          -2,
+          17
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -27957.26757,
+          "corrected_2006": -27957.26757,
+          "legacy_1989": -4129.37701,
+          "corrected_1989": -4129.37701,
+          "fit17": -0.39451,
+          "leave_one_out": -0.41917,
+          "proton_only": 0.3084
+        },
+        "dE_fit17_S012_eV": -0.39451
+      },
+      {
+        "name": "XI_0",
+        "port_MeV": 1314.862937026,
+        "H013_MeV": 1314.902062,
+        "reference_match": true,
+        "nmps": [
+          2,
+          6,
+          -1,
+          6
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -39124.97397,
+          "corrected_2006": -39124.97397,
+          "legacy_1989": -5778.62367,
+          "corrected_1989": -5778.62367,
+          "fit17": -0.24826,
+          "leave_one_out": -0.26378,
+          "proton_only": 0.73544
+        },
+        "dE_fit17_S012_eV": -0.24826
+      },
+      {
+        "name": "XI_-",
+        "port_MeV": 1321.2539440871,
+        "H013_MeV": 1321.29326013,
+        "reference_match": true,
+        "nmps": [
+          2,
+          7,
+          -17,
+          2
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -43360.55682,
+          "corrected_2006": -39316.04291,
+          "legacy_1989": -9852.22623,
+          "corrected_1989": -5807.60975,
+          "fit17": -1.14803,
+          "leave_one_out": -1.21978,
+          "proton_only": -0.15955
+        },
+        "dE_fit17_S012_eV": -1.14803
+      },
+      {
+        "name": "SIGMA_+",
+        "port_MeV": 1189.3387086759,
+        "H013_MeV": 1189.37409717,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -7,
+          -12,
+          10
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -39433.00803,
+          "corrected_2006": -35388.49412,
+          "legacy_1989": -9270.1909,
+          "corrected_1989": -5225.57441,
+          "fit17": 1.16471,
+          "leave_one_out": 1.2375,
+          "proton_only": 2.0545
+        },
+        "dE_fit17_S012_eV": 1.16471
+      },
+      {
+        "name": "SIGMA_0",
+        "port_MeV": 1192.4424661217,
+        "H013_MeV": 1192.47794854,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -7,
+          -14,
+          -2
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -35482.41827,
+          "corrected_2006": -35482.41827,
+          "legacy_1989": -5240.78391,
+          "corrected_1989": -5240.78391,
+          "fit17": -0.40483,
+          "leave_one_out": -0.43013,
+          "proton_only": 0.48729
+        },
+        "dE_fit17_S012_eV": -0.40483
+      },
+      {
+        "name": "SIGMA_-",
+        "port_MeV": 1197.2688055368,
+        "H013_MeV": 1197.30443002,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -6,
+          -5,
+          -8
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -39668.99709,
+          "corrected_2006": -35624.48318,
+          "legacy_1989": -9305.0641,
+          "corrected_1989": -5260.44761,
+          "fit17": 1.14159,
+          "leave_one_out": 1.21294,
+          "proton_only": 2.03731
+        },
+        "dE_fit17_S012_eV": 1.14159
+      },
+      {
+        "name": "DELTA_++",
+        "port_MeV": 1234.4423966835,
+        "H013_MeV": 1232.91663788,
+        "reference_match": true,
+        "nmps": [
+          2,
+          1,
+          11,
+          -6
+        ],
+        "matches_table_I": false,
+        "dE_eV": {
+          "legacy_2006": 1517669.77565,
+          "corrected_2006": 1525758.80348,
+          "legacy_1989": 1548976.36867,
+          "corrected_1989": 1557065.60164,
+          "fit17": 1562490.55613,
+          "leave_one_out": 1562490.55613,
+          "proton_only": 1562491.47967
+        },
+        "dE_fit17_S012_eV": -1544203.81387
+      },
+      {
+        "name": "DELTA_+",
+        "port_MeV": 1234.573074488,
+        "H013_MeV": 1234.60981181,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -1,
+          -1,
+          -6
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -40781.83596,
+          "corrected_2006": -36737.32204,
+          "legacy_1989": -9471.82624,
+          "corrected_1989": -5427.20975,
+          "fit17": -1.68098,
+          "leave_one_out": -1.68098,
+          "proton_only": -0.75734
+        },
+        "dE_fit17_S012_eV": -1386653.93098
+      },
+      {
+        "name": "DELTA_0",
+        "port_MeV": 1235.1384179143,
+        "H013_MeV": 1237.06132359,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -1,
+          -5,
+          -1
+        ],
+        "matches_table_I": false,
+        "dE_eV": {
+          "legacy_2006": -1922905.67569,
+          "corrected_2006": -1922905.67569,
+          "legacy_1989": -1891581.22568,
+          "corrected_1989": -1891581.22568,
+          "fit17": -1886153.21241,
+          "leave_one_out": -1886153.21241,
+          "proton_only": -1886152.28835
+        },
+        "dE_fit17_S012_eV": -816265.29241
+      },
+      {
+        "name": "DELTA_-",
+        "port_MeV": 1229.9586997649,
+        "H013_MeV": 1229.99529979,
+        "reference_match": true,
+        "nmps": [
+          2,
+          -1,
+          -16,
+          -15
+        ],
+        "matches_table_I": true,
+        "dE_eV": {
+          "legacy_2006": -40644.53898,
+          "corrected_2006": -36600.02506,
+          "legacy_1989": -9451.55481,
+          "corrected_1989": -5406.93832,
+          "fit17": -1.68815,
+          "leave_one_out": -1.68815,
+          "proton_only": -0.76797
+        },
+        "dE_fit17_S012_eV": -1209553.86815
+      }
+    ]
+  },
+  "appendix": {
+    "constants": {
+      "n": 24,
+      "tolerance": 1e-06,
+      "absolute": 24,
+      "counts": {
+        "match": 24,
+        "near": 0,
+        "miss": 0
+      },
+      "rows": {
+        "η": {
+          "difference": 8.19e-10,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "θ": {
+          "difference": 6.914e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "η_1,1": {
+          "difference": -1.894e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "θ_1,1": {
+          "difference": -7.257e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "η_1,2": {
+          "difference": 3.578e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "θ_1,2": {
+          "difference": 3.096e-08,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "η_2,2": {
+          "difference": -3.898e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "θ_2,2": {
+          "difference": -3.3639e-08,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "α_+": {
+          "difference": 1.397e-08,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "α_-": {
+          "difference": 3.747e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "n(1)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "m(1)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "p(1)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "sigma(1)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "B(1)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "H(1)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "A(1)": {
+          "difference": 4.1313e-08,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "n(2)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "m(2)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "p(2)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "sigma(2)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "B(2)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "H(2)": {
+          "difference": 0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "A(2)": {
+          "difference": -1.95025e-07,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        }
+      }
+    },
+    "coefficients": {
+      "n": 30,
+      "tolerance": 1e-06,
+      "absolute": 24,
+      "counts": {
+        "match": 24,
+        "near": 4,
+        "miss": 2
+      },
+      "rows": {
+        "N1(1,0)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N2(1,0)": {
+          "difference": -3.333e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N3(1,0)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N4(1,0)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N5(1,0)": {
+          "difference": -9.43664e-07,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N6(1,0)": {
+          "difference": 4.458e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": false
+        },
+        "N1(1,1)": {
+          "difference": 5.53e-10,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N2(1,1)": {
+          "difference": 2.526e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N3(1,1)": {
+          "difference": 2.6291e-08,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N4(1,1)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N5(1,1)": {
+          "difference": -9.43664e-07,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N6(1,1)": {
+          "difference": 4.458e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": false
+        },
+        "N1(2,0)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N2(2,0)": {
+          "difference": -3.333e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N3(2,0)": {
+          "difference": -1.541e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N4(2,0)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N5(2,0)": {
+          "difference": -9.43664e-07,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N6(2,0)": {
+          "difference": -0.000285224955,
+          "status": "miss",
+          "absolute": false,
+          "relative": false
+        },
+        "N1(2,1)": {
+          "difference": -1.732e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N2(2,1)": {
+          "difference": -4.129e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N3(2,1)": {
+          "difference": -4.28e-10,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N4(2,1)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N5(2,1)": {
+          "difference": -8.3034071e-05,
+          "status": "near",
+          "absolute": false,
+          "relative": false
+        },
+        "N6(2,1)": {
+          "difference": 6.8420921e-05,
+          "status": "near",
+          "absolute": false,
+          "relative": false
+        },
+        "N1(2,2)": {
+          "difference": -8.537e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N2(2,2)": {
+          "difference": -1.223e-09,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N3(2,2)": {
+          "difference": -0.105128718559,
+          "status": "miss",
+          "absolute": false,
+          "relative": false
+        },
+        "N4(2,2)": {
+          "difference": 0.0,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "N5(2,2)": {
+          "difference": -0.000261537237,
+          "status": "near",
+          "absolute": false,
+          "relative": false
+        },
+        "N6(2,2)": {
+          "difference": -7.4413202e-05,
+          "status": "near",
+          "absolute": false,
+          "relative": false
+        }
+      }
+    },
+    "W0": {
+      "n": 21,
+      "tolerance": 0.0001,
+      "absolute": 16,
+      "counts": {
+        "match": 20,
+        "near": 0,
+        "miss": 1
+      },
+      "rows": {
+        "e_0": {
+          "difference": -3.212846e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "e_-": {
+          "difference": -3.293507e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "miu_-": {
+          "difference": -1.0485188e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "eta": {
+          "difference": 3.3561613e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "KAPPA_+": {
+          "difference": -3.987157e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "KAPPA_0": {
+          "difference": -7.589018e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "pi_+-": {
+          "difference": 9.656513e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "pi_0": {
+          "difference": 7.31628e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "LAMBDA": {
+          "difference": -2.2437198e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "OMEGA_-": {
+          "difference": -0.000117285148,
+          "status": "match",
+          "absolute": false,
+          "relative": true
+        },
+        "p": {
+          "difference": -8.6718499e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "n": {
+          "difference": 2.8372509e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "XI_0": {
+          "difference": 8.7000539e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "XI_-": {
+          "difference": 0.000158355455,
+          "status": "match",
+          "absolute": false,
+          "relative": true
+        },
+        "SIGMA_+": {
+          "difference": -0.000103571059,
+          "status": "match",
+          "absolute": false,
+          "relative": true
+        },
+        "SIGMA_0": {
+          "difference": -4.6706275e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "SIGMA_-": {
+          "difference": 2.8825816e-05,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "DELTA_++": {
+          "difference": -0.000102733877,
+          "status": "match",
+          "absolute": false,
+          "relative": true
+        },
+        "DELTA_+": {
+          "difference": -1.080341e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        },
+        "DELTA_0": {
+          "difference": 6.846423889932,
+          "status": "miss",
+          "absolute": false,
+          "relative": false
+        },
+        "DELTA_-": {
+          "difference": -5.078204e-06,
+          "status": "match",
+          "absolute": true,
+          "relative": true
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "n": 20,
+    "baseline": 2.501334695e-05,
+    "order": [
+      "fourth_root_2",
+      "pi_over_e_squared",
+      "four_pi_over_root"
+    ],
+    "affected": [
+      15,
+      8,
+      1
+    ],
+    "sweeps": [
+      {
+        "axes": [
+          0
+        ],
+        "loss": 2.49751813e-05,
+        "factors": [
+          0.9,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "axes": [
+          1
+        ],
+        "loss": 2.496290853e-05,
+        "factors": [
+          1.0,
+          0.9,
+          1.0
+        ]
+      },
+      {
+        "axes": [
+          2
+        ],
+        "loss": 2.501190823e-05,
+        "factors": [
+          1.0,
+          1.0,
+          1.1
+        ]
+      },
+      {
+        "axes": [
+          0,
+          1
+        ],
+        "loss": 2.496888315e-05,
+        "factors": [
+          0.95,
+          0.95,
+          1.0
+        ]
+      },
+      {
+        "axes": [
+          0,
+          2
+        ],
+        "loss": 2.499343549e-05,
+        "factors": [
+          0.95,
+          1.0,
+          1.05
+        ]
+      },
+      {
+        "axes": [
+          1,
+          2
+        ],
+        "loss": 2.498731056e-05,
+        "factors": [
+          1.0,
+          0.95,
+          1.05
+        ]
+      }
+    ]
+  },
+  "windows_eV": [
+    2,
+    100,
+    1000,
+    10000,
+    100000,
+    1000000,
+    10000000
+  ],
+  "density": {
+    "published": {
+      "common18": {
+        "n": 18,
+        "present": 8,
+        "hit": 1,
+        "unique": 1,
+        "medians": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          10.0,
+          93.0,
+          951.0
+        ]
+      },
+      "all_rows": {
+        "n": 18,
+        "present": 8,
+        "hit": 1,
+        "unique": 1,
+        "medians": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          10.0,
+          93.0,
+          951.0
+        ]
+      },
+      "rows": {
+        "e_-": {
+          "target_MeV": 0.510988223,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.0,
+            0.009286895353
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            23,
+            1165,
+            12516
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "miu_-": {
+          "target_MeV": 105.6563412822,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.00013042187,
+            0.000675165668
+          ],
+          "counts": [
+            0,
+            0,
+            3,
+            19,
+            168,
+            2138,
+            16363
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "eta": {
+          "target_MeV": 548.7836954237,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.002475236448,
+            0.002475236448
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            16,
+            162,
+            1477,
+            9784
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.6995616814,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.001824273243,
+            0.004328205757
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            4,
+            33,
+            879,
+            11835
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.7081906554,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.001704048836,
+            0.001704048836
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            33,
+            330,
+            2358,
+            12925
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "pi_+-": {
+          "target_MeV": 139.5642183384,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.000741417197,
+            0.001205156708
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            16,
+            187,
+            1935,
+            17066
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "pi_0": {
+          "target_MeV": 134.9560256088,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.002602514869,
+            0.002602514869
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            25,
+            265,
+            2486,
+            14354
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.5665965092,
+          "total": 878825,
+          "ranks_MeV": [
+            0.102155848881,
+            0.111442744233
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            51,
+            779
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.1254333049,
+          "total": 916800,
+          "ranks_MeV": [
+            0.368668215709,
+            0.377955111062
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            40,
+            1075
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "p": {
+          "target_MeV": 938.2516733809,
+          "total": 916800,
+          "ranks_MeV": [
+            0.002972597401,
+            0.006314297952
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            14,
+            68,
+            425
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "n": {
+          "target_MeV": 939.5454040124,
+          "total": 878825,
+          "ranks_MeV": [
+            0.661879145205,
+            0.671166040558
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            325
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "XI_0": {
+          "target_MeV": 1314.862937026,
+          "total": 878825,
+          "ranks_MeV": [
+            0.163442570361,
+            0.172729465714
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            50,
+            801
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "XI_-": {
+          "target_MeV": 1321.2539440871,
+          "total": 916800,
+          "ranks_MeV": [
+            0.003130216098,
+            0.006156679254
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            20,
+            75,
+            950
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.3387086759,
+          "total": 916800,
+          "ranks_MeV": [
+            0.174035985211,
+            0.183322880563
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            76,
+            946
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.4424661217,
+          "total": 878825,
+          "ranks_MeV": [
+            0.225624697288,
+            0.234911592641
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            58,
+            850
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.2688055368,
+          "total": 916800,
+          "ranks_MeV": [
+            0.044663500724,
+            0.053950396077
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            99,
+            875
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.573074488,
+          "total": 916800,
+          "ranks_MeV": [
+            0.104817415923,
+            0.114104311275
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            87,
+            952
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.9586997649,
+          "total": 916800,
+          "ranks_MeV": [
+            0.133549298382,
+            0.142836193735
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            900
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0,
+          "verified": true
+        }
+      }
+    },
+    "restore_phi": {
+      "common18": {
+        "n": 18,
+        "present": 8,
+        "hit": 8,
+        "unique": 8,
+        "medians": [
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          10.0,
+          84.5,
+          1005.5
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 9,
+        "hit": 9,
+        "unique": 9,
+        "medians": [
+          0,
+          0,
+          0,
+          2,
+          11,
+          93,
+          1061
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.5161551282,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.0,
+            0.000813980238
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            21,
+            198,
+            1460,
+            11795
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "e_-": {
+          "target_MeV": 0.510988223,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.0,
+            0.000428062287
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            11,
+            114,
+            1434,
+            12658
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.6563412822,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.0,
+            0.000596606354
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            18,
+            171,
+            2138,
+            16360
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.7836954237,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.0,
+            0.000103237548
+          ],
+          "counts": [
+            1,
+            1,
+            7,
+            23,
+            156,
+            1476,
+            9784
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.6995616814,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.0,
+            0.009395408058
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            39,
+            961,
+            11875
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.7081906554,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.0,
+            0.000813493118
+          ],
+          "counts": [
+            1,
+            1,
+            4,
+            33,
+            346,
+            2370,
+            12945
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.5642183384,
+          "total": 4922190,
+          "ranks_MeV": [
+            0.0,
+            0.000222682581
+          ],
+          "counts": [
+            1,
+            1,
+            3,
+            18,
+            189,
+            1932,
+            17067
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.9560256088,
+          "total": 4842708,
+          "ranks_MeV": [
+            0.0,
+            7.3194454e-05
+          ],
+          "counts": [
+            1,
+            2,
+            3,
+            27,
+            253,
+            2491,
+            14358
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.5665965092,
+          "total": 878825,
+          "ranks_MeV": [
+            0.102155848881,
+            0.111442744233
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            50,
+            779
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.1254333049,
+          "total": 916800,
+          "ranks_MeV": [
+            0.54959778971,
+            0.558884685063
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            50,
+            1061
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.2516733809,
+          "total": 916800,
+          "ranks_MeV": [
+            0.0,
+            0.009286895353
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            11,
+            65,
+            425
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.5454040124,
+          "total": 878825,
+          "ranks_MeV": [
+            0.683425533312,
+            0.692712428664
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            325
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.862937026,
+          "total": 878825,
+          "ranks_MeV": [
+            0.370924882706,
+            0.380211778059
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            46,
+            825
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.2539440871,
+          "total": 916800,
+          "ranks_MeV": [
+            0.002778678473,
+            0.006098752461
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            24,
+            75,
+            950
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.3387086759,
+          "total": 916800,
+          "ranks_MeV": [
+            0.182265795707,
+            0.183182713539
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            75,
+            947
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.4424661217,
+          "total": 878825,
+          "ranks_MeV": [
+            0.263293136331,
+            0.272452503523
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            54,
+            850
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.2688055368,
+          "total": 916800,
+          "ranks_MeV": [
+            0.053605044995,
+            0.063040764656
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            5,
+            100,
+            875
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1234.4423966835,
+          "total": 957100,
+          "ranks_MeV": [
+            0.00011992099,
+            0.007542721999
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            2,
+            16,
+            184,
+            1506
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.573074488,
+          "total": 916800,
+          "ranks_MeV": [
+            0.002637375254,
+            0.009956545538
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            9,
+            76,
+            1092
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1235.1384179143,
+          "total": 878825,
+          "ranks_MeV": [
+            0.026242864474,
+            0.046166795986
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            73,
+            888
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.9586997649,
+          "total": 916800,
+          "ranks_MeV": [
+            0.013076314876,
+            0.039289404985
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            93,
+            888
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        }
+      }
+    },
+    "negative_only": {
+      "common18": {
+        "n": 18,
+        "present": 18,
+        "hit": 2,
+        "unique": 2,
+        "medians": [
+          0.0,
+          0.0,
+          0.0,
+          5.0,
+          54.0,
+          743.5,
+          8335.5
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 21,
+        "hit": 3,
+        "unique": 2,
+        "medians": [
+          0,
+          0,
+          0,
+          5,
+          51,
+          781,
+          8239
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.5161551282,
+          "total": 5198440,
+          "ranks_MeV": [
+            0.0,
+            0.0
+          ],
+          "counts": [
+            25,
+            25,
+            25,
+            77,
+            542,
+            3339,
+            17279
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 24
+        },
+        "e_-": {
+          "target_MeV": 0.510988223,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.0,
+            0.000125879266
+          ],
+          "counts": [
+            1,
+            1,
+            12,
+            71,
+            666,
+            3953,
+            19120
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.6563412822,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.00013042187,
+            0.000675165668
+          ],
+          "counts": [
+            0,
+            0,
+            3,
+            19,
+            187,
+            2353,
+            18705
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.7836954237,
+          "total": 5198439,
+          "ranks_MeV": [
+            0.002475236448,
+            0.002475236448
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            16,
+            165,
+            1594,
+            10354
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.6995616814,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.001824273243,
+            0.004328205757
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            4,
+            33,
+            1583,
+            13693
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.7081906554,
+          "total": 5198439,
+          "ranks_MeV": [
+            0.001704048836,
+            0.001704048836
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            43,
+            405,
+            2751,
+            14900
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.5642183384,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.000741417197,
+            0.001205156708
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            20,
+            238,
+            2063,
+            19425
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.9560256088,
+          "total": 5198440,
+          "ranks_MeV": [
+            0.002602514869,
+            0.002602514869
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            28,
+            295,
+            3198,
+            16445
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.5665965092,
+          "total": 4461799,
+          "ranks_MeV": [
+            0.0,
+            0.009286895353
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            15,
+            185,
+            3837
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.1254333049,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.003514837249,
+            0.005772058104
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            20,
+            248,
+            4114
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.2516733809,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.002972597401,
+            0.006314297952
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            22,
+            194,
+            4046
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.5454040124,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.001929689771,
+            0.007357205582
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            16,
+            191,
+            3835
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.862937026,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.024139140069,
+            0.033426035422
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            16,
+            184,
+            3643
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.2539440871,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.001297093079,
+            0.003130216098
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            5,
+            57,
+            706,
+            9160
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.3387086759,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.0033682313,
+            0.004423025219
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            6,
+            59,
+            781,
+            8239
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.4424661217,
+          "total": 4461797,
+          "ranks_MeV": [
+            0.000507203514,
+            0.003384626667
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            5,
+            51,
+            703,
+            7947
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.2688055368,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.004617321637,
+            0.004669573716
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            30,
+            386,
+            8432
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1234.4423966835,
+          "total": 5166440,
+          "ranks_MeV": [
+            0.000299869157,
+            0.004420332477
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            4,
+            31,
+            347,
+            5114
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.573074488,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.002325256533,
+            0.002661567042
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            4,
+            37,
+            397,
+            7150
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1235.1384179143,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.001249816076,
+            0.001932750604
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            4,
+            47,
+            793,
+            7008
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.9586997649,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.003196452934,
+            0.003251280927
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            8,
+            86,
+            988,
+            7873
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        }
+      }
+    },
+    "include_negative": {
+      "common18": {
+        "n": 18,
+        "present": 18,
+        "hit": 18,
+        "unique": 18,
+        "medians": [
+          1.0,
+          1.0,
+          1.5,
+          5.0,
+          53.0,
+          740.0,
+          8334.0
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 21,
+        "hit": 21,
+        "unique": 20,
+        "medians": [
+          1,
+          1,
+          2,
+          6,
+          56,
+          779,
+          8242
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.5161551282,
+          "total": 5198123,
+          "ranks_MeV": [
+            0.0,
+            0.0
+          ],
+          "counts": [
+            6,
+            6,
+            7,
+            52,
+            477,
+            3497,
+            17182
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 5
+        },
+        "e_-": {
+          "target_MeV": 0.510988223,
+          "total": 5286161,
+          "ranks_MeV": [
+            0.0,
+            0.0002006735
+          ],
+          "counts": [
+            1,
+            1,
+            11,
+            68,
+            639,
+            4155,
+            19143
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.6563412822,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.0,
+            0.000596606354
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            18,
+            188,
+            2353,
+            18702
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.7836954237,
+          "total": 5198439,
+          "ranks_MeV": [
+            0.0,
+            0.000103237548
+          ],
+          "counts": [
+            1,
+            1,
+            7,
+            23,
+            159,
+            1593,
+            10354
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.6995616814,
+          "total": 5286244,
+          "ranks_MeV": [
+            0.0,
+            0.009395408058
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            39,
+            1678,
+            13746
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.7081906554,
+          "total": 5198435,
+          "ranks_MeV": [
+            0.0,
+            0.000773309824
+          ],
+          "counts": [
+            1,
+            1,
+            6,
+            42,
+            417,
+            2760,
+            14920
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.5642183384,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.0,
+            0.000222682581
+          ],
+          "counts": [
+            1,
+            1,
+            3,
+            22,
+            241,
+            2060,
+            19426
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.9560256088,
+          "total": 5198440,
+          "ranks_MeV": [
+            0.0,
+            7.3194454e-05
+          ],
+          "counts": [
+            1,
+            2,
+            3,
+            28,
+            283,
+            3203,
+            16449
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.5665965092,
+          "total": 4461799,
+          "ranks_MeV": [
+            0.0,
+            0.009286895353
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            15,
+            183,
+            3836
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.1254333049,
+          "total": 4591042,
+          "ranks_MeV": [
+            0.0,
+            0.009606843285
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            19,
+            236,
+            4122
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.2516733809,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.0,
+            0.009286895353
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            195,
+            4046
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.5454040124,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.0,
+            0.009159442739
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            19,
+            192,
+            3837
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.862937026,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.0,
+            0.008945430287
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            194,
+            3634
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.2539440871,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.0,
+            0.001024724028
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            6,
+            63,
+            655,
+            9154
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.3387086759,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.0,
+            0.000581415154
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            6,
+            56,
+            779,
+            8242
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.4424661217,
+          "total": 4461797,
+          "ranks_MeV": [
+            0.0,
+            0.001170284092
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            50,
+            701,
+            7934
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.2688055368,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.0,
+            0.001708063903
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            4,
+            30,
+            386,
+            8426
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1234.4423966835,
+          "total": 5165848,
+          "ranks_MeV": [
+            0.0,
+            0.00011992099
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            4,
+            34,
+            369,
+            4985
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.573074488,
+          "total": 4587968,
+          "ranks_MeV": [
+            0.0,
+            0.000414603898
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            20,
+            124,
+            887,
+            7075
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1235.1384179143,
+          "total": 4458842,
+          "ranks_MeV": [
+            0.0,
+            0.000105561581
+          ],
+          "counts": [
+            1,
+            1,
+            3,
+            6,
+            87,
+            994,
+            6694
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.9586997649,
+          "total": 4587966,
+          "ranks_MeV": [
+            0.0,
+            0.00023228551
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            3,
+            50,
+            639,
+            7495
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        }
+      }
+    },
+    "H013_1989": {
+      "common18": {
+        "n": 18,
+        "present": 18,
+        "hit": 0,
+        "unique": 0,
+        "medians": [
+          0.0,
+          0.0,
+          0.0,
+          6.5,
+          55.5,
+          737.5,
+          8335.0
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 21,
+        "hit": 0,
+        "unique": 0,
+        "medians": [
+          0,
+          0,
+          0,
+          7,
+          57,
+          700,
+          8244
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.51617049,
+          "total": 5198123,
+          "ranks_MeV": [
+            2.271586e-06,
+            2.271586e-06
+          ],
+          "counts": [
+            0,
+            6,
+            7,
+            52,
+            477,
+            3497,
+            17182
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "e_-": {
+          "target_MeV": 0.51100343,
+          "total": 5286161,
+          "ranks_MeV": [
+            2.247735e-06,
+            0.000198430854
+          ],
+          "counts": [
+            0,
+            1,
+            11,
+            68,
+            639,
+            4155,
+            19142
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.65948493,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.000464088402,
+            0.001060709886
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            17,
+            186,
+            2353,
+            18702
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.80002432,
+          "total": 5198439,
+          "ranks_MeV": [
+            0.000497228375,
+            0.001985603553
+          ],
+          "counts": [
+            0,
+            0,
+            1,
+            17,
+            164,
+            1594,
+            10354
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.71425074,
+          "total": 5286244,
+          "ranks_MeV": [
+            0.00216830216,
+            0.007227344176
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            38,
+            1681,
+            13746
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.72299959,
+          "total": 5198435,
+          "ranks_MeV": [
+            0.000337617097,
+            0.000482422994
+          ],
+          "counts": [
+            0,
+            0,
+            6,
+            44,
+            421,
+            2761,
+            14920
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.56837088,
+          "total": 5286280,
+          "ranks_MeV": [
+            0.000172077121,
+            0.000390353448
+          ],
+          "counts": [
+            0,
+            0,
+            3,
+            22,
+            241,
+            2059,
+            19425
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.96004114,
+          "total": 5198440,
+          "ranks_MeV": [
+            0.000288922559,
+            0.000519703676
+          ],
+          "counts": [
+            0,
+            0,
+            6,
+            26,
+            281,
+            3201,
+            16449
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.59979064,
+          "total": 4461799,
+          "ranks_MeV": [
+            0.004384979028,
+            0.004902151851
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            16,
+            183,
+            3837
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.17518902,
+          "total": 4591042,
+          "ranks_MeV": [
+            0.002258286503,
+            0.007348800422
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            19,
+            236,
+            4123
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.27959246,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.004123998943,
+            0.005163131936
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            22,
+            194,
+            4045
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.57336128,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.004129377014,
+            0.005044364071
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            18,
+            191,
+            3837
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.902062,
+          "total": 4461800,
+          "ranks_MeV": [
+            0.003260648453,
+            0.005778623673
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            22,
+            193,
+            3635
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.29326013,
+          "total": 4591400,
+          "ranks_MeV": [
+            0.000183316939,
+            0.000291297386
+          ],
+          "counts": [
+            0,
+            0,
+            3,
+            9,
+            64,
+            662,
+            9154
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.37409717,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.001119708174,
+            0.003718331535
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            7,
+            57,
+            775,
+            8244
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.47794854,
+          "total": 4461797,
+          "ranks_MeV": [
+            0.003610743508,
+            0.00524078391
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            3,
+            49,
+            700,
+            7937
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.30443002,
+          "total": 4591394,
+          "ranks_MeV": [
+            0.002611497438,
+            0.005260447613
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            3,
+            30,
+            385,
+            8426
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1232.91663788,
+          "total": 5165848,
+          "ranks_MeV": [
+            0.002299238156,
+            0.007825987595
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            2,
+            39,
+            365,
+            5004
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.60981181,
+          "total": 4587968,
+          "ranks_MeV": [
+            0.00121913176,
+            0.001453079421
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            10,
+            121,
+            887,
+            7075
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1237.06132359,
+          "total": 4458842,
+          "ranks_MeV": [
+            0.001393918708,
+            0.004687022285
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            7,
+            58,
+            618,
+            6552
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.99529979,
+          "total": 4587966,
+          "ranks_MeV": [
+            0.004615986099,
+            0.004672612304
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            6,
+            54,
+            637,
+            7495
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        }
+      }
+    },
+    "H013_fit17": {
+      "common18": {
+        "n": 18,
+        "present": 18,
+        "hit": 18,
+        "unique": 18,
+        "medians": [
+          1.0,
+          1.0,
+          1.5,
+          5.0,
+          53.0,
+          740.0,
+          8334.0
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 21,
+        "hit": 19,
+        "unique": 18,
+        "medians": [
+          1,
+          1,
+          1,
+          6,
+          56,
+          701,
+          8242
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.51617049,
+          "total": 5198123,
+          "ranks_MeV": [
+            3.259e-09,
+            3.259e-09
+          ],
+          "counts": [
+            6,
+            6,
+            7,
+            52,
+            477,
+            3497,
+            17182
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 5
+        },
+        "e_-": {
+          "target_MeV": 0.51100343,
+          "total": 5286161,
+          "ranks_MeV": [
+            2.116e-09,
+            0.000200677355
+          ],
+          "counts": [
+            1,
+            1,
+            11,
+            68,
+            639,
+            4155,
+            19142
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.65948493,
+          "total": 5286280,
+          "ranks_MeV": [
+            2.35284e-07,
+            0.000596388823
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            18,
+            188,
+            2353,
+            18702
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.80002432,
+          "total": 5198439,
+          "ranks_MeV": [
+            5.71209e-07,
+            0.000102669411
+          ],
+          "counts": [
+            1,
+            1,
+            7,
+            23,
+            159,
+            1593,
+            10353
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.71425074,
+          "total": 5286244,
+          "ranks_MeV": [
+            1.339503e-06,
+            0.009397027129
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            39,
+            1678,
+            13746
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.72299959,
+          "total": 5198435,
+          "ranks_MeV": [
+            7.43177e-07,
+            0.000772589657
+          ],
+          "counts": [
+            1,
+            1,
+            6,
+            42,
+            417,
+            2760,
+            14920
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.56837088,
+          "total": 5286280,
+          "ranks_MeV": [
+            2.95597e-07,
+            0.000222984804
+          ],
+          "counts": [
+            1,
+            1,
+            3,
+            22,
+            241,
+            2060,
+            19425
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.96004114,
+          "total": 5198440,
+          "ranks_MeV": [
+            1.85847e-07,
+            7.3382479e-05
+          ],
+          "counts": [
+            1,
+            2,
+            3,
+            28,
+            283,
+            3202,
+            16449
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.59979064,
+          "total": 4461799,
+          "ranks_MeV": [
+            3.8393e-07,
+            0.009286787762
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            15,
+            183,
+            3836
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.17518902,
+          "total": 4591042,
+          "ranks_MeV": [
+            3.77844e-07,
+            0.0096067513
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            19,
+            236,
+            4122
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.27959246,
+          "total": 4591400,
+          "ranks_MeV": [
+            7.01944e-07,
+            0.009286469747
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            195,
+            4046
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.57336128,
+          "total": 4461800,
+          "ranks_MeV": [
+            3.94509e-07,
+            0.009160109794
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            19,
+            192,
+            3837
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.902062,
+          "total": 4461800,
+          "ranks_MeV": [
+            2.48259e-07,
+            0.008945944724
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            194,
+            3634
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.29326013,
+          "total": 4591400,
+          "ranks_MeV": [
+            1.148029e-06,
+            0.001023606491
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            6,
+            63,
+            655,
+            9154
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.37409717,
+          "total": 4591394,
+          "ranks_MeV": [
+            1.164711e-06,
+            0.000582597165
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            6,
+            56,
+            779,
+            8242
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.47794854,
+          "total": 4461797,
+          "ranks_MeV": [
+            4.04829e-07,
+            0.001170723744
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            50,
+            701,
+            7934
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.30443002,
+          "total": 4591394,
+          "ranks_MeV": [
+            1.141588e-06,
+            0.00170697314
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            4,
+            30,
+            386,
+            8426
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1232.91663788,
+          "total": 5165848,
+          "ranks_MeV": [
+            0.002407910096,
+            0.003118863631
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            4,
+            39,
+            367,
+            5003
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.60981181,
+          "total": 4587968,
+          "ranks_MeV": [
+            1.680977e-06,
+            0.000412935258
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            20,
+            124,
+            887,
+            7075
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1237.06132359,
+          "total": 4458842,
+          "ranks_MeV": [
+            9.1981287e-05,
+            0.00133497763
+          ],
+          "counts": [
+            0,
+            1,
+            1,
+            8,
+            61,
+            616,
+            6551
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.99529979,
+          "total": 4587966,
+          "ranks_MeV": [
+            1.68815e-06,
+            0.000233980572
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            3,
+            50,
+            639,
+            7495
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        }
+      }
+    },
+    "H013_fit17_local": {
+      "common18": {
+        "n": 18,
+        "present": 14,
+        "hit": 14,
+        "unique": 14,
+        "medians": [
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          19.0,
+          189.5,
+          1854.0
+        ]
+      },
+      "all_rows": {
+        "n": 21,
+        "present": 17,
+        "hit": 15,
+        "unique": 15,
+        "medians": [
+          1,
+          1,
+          1,
+          2,
+          19,
+          187,
+          1858
+        ]
+      },
+      "rows": {
+        "e_0": {
+          "target_MeV": 0.51617049,
+          "total": 2010123,
+          "ranks_MeV": [
+            3.259e-09,
+            0.009287168432
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            8,
+            98,
+            774
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "e_-": {
+          "target_MeV": 0.51100343,
+          "total": 1968049,
+          "ranks_MeV": [
+            2.116e-09,
+            0.009287173807
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            8,
+            72,
+            642
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "miu_-": {
+          "target_MeV": 105.65948493,
+          "total": 1968049,
+          "ranks_MeV": [
+            0.042335856386,
+            0.051424828997
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            8,
+            176,
+            1568
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "eta": {
+          "target_MeV": 548.80002432,
+          "total": 2010125,
+          "ranks_MeV": [
+            5.71209e-07,
+            0.009231071185
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            22,
+            215,
+            2062
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "KAPPA_+": {
+          "target_MeV": 493.71425074,
+          "total": 1968049,
+          "ranks_MeV": [
+            0.314392597483,
+            0.32379671894
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            51,
+            1300
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "KAPPA_0": {
+          "target_MeV": 497.72299959,
+          "total": 2010125,
+          "ranks_MeV": [
+            7.43177e-07,
+            0.001704842719
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            22,
+            187,
+            1288
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "pi_+-": {
+          "target_MeV": 139.56837088,
+          "total": 1968049,
+          "ranks_MeV": [
+            0.009614841561,
+            0.01370307489
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            1,
+            19,
+            187,
+            1445
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "pi_0": {
+          "target_MeV": 134.96004114,
+          "total": 2010126,
+          "ranks_MeV": [
+            1.85847e-07,
+            0.009640138154
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            17,
+            185,
+            1466
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "LAMBDA": {
+          "target_MeV": 1115.59979064,
+          "total": 1941074,
+          "ranks_MeV": [
+            3.8393e-07,
+            0.009286787762
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            15,
+            183,
+            1850
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "OMEGA_-": {
+          "target_MeV": 1672.17518902,
+          "total": 1954027,
+          "ranks_MeV": [
+            3.77844e-07,
+            0.0096067513
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            19,
+            200,
+            1858
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "p": {
+          "target_MeV": 938.27959246,
+          "total": 1954037,
+          "ranks_MeV": [
+            7.01944e-07,
+            0.009286469747
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            195,
+            1964
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "n": {
+          "target_MeV": 939.57336128,
+          "total": 1941075,
+          "ranks_MeV": [
+            3.94509e-07,
+            0.009160109794
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            19,
+            192,
+            1931
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_0": {
+          "target_MeV": 1314.902062,
+          "total": 1941075,
+          "ranks_MeV": [
+            2.48259e-07,
+            0.008945944724
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            3,
+            21,
+            194,
+            1392
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "XI_-": {
+          "target_MeV": 1321.29326013,
+          "total": 1954037,
+          "ranks_MeV": [
+            0.789875648212,
+            0.799302643323
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            15,
+            817
+          ],
+          "intended_in_grid": false,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "SIGMA_+": {
+          "target_MeV": 1189.37409717,
+          "total": 1954035,
+          "ranks_MeV": [
+            1.164711e-06,
+            0.01003804753
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            16,
+            208,
+            1968
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_0": {
+          "target_MeV": 1192.47794854,
+          "total": 1941073,
+          "ranks_MeV": [
+            4.04829e-07,
+            0.01878734204
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            1,
+            21,
+            209,
+            1953
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "SIGMA_-": {
+          "target_MeV": 1197.30443002,
+          "total": 1954035,
+          "ranks_MeV": [
+            1.141588e-06,
+            0.00170697314
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            4,
+            22,
+            174,
+            1982
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_++": {
+          "target_MeV": 1232.91663788,
+          "total": 1979525,
+          "ranks_MeV": [
+            0.003118863631,
+            0.0091017841
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            3,
+            22,
+            199,
+            1938
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_+": {
+          "target_MeV": 1234.60981181,
+          "total": 1953991,
+          "ranks_MeV": [
+            1.680977e-06,
+            0.000412935258
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            2,
+            21,
+            194,
+            1955
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        },
+        "DELTA_0": {
+          "target_MeV": 1237.06132359,
+          "total": 1941035,
+          "ranks_MeV": [
+            0.004304717236,
+            0.006331341923
+          ],
+          "counts": [
+            0,
+            0,
+            0,
+            3,
+            22,
+            177,
+            1906
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": false,
+          "others_at_2eV": 0
+        },
+        "DELTA_-": {
+          "target_MeV": 1229.99529979,
+          "total": 1953991,
+          "ranks_MeV": [
+            1.68815e-06,
+            0.007571616819
+          ],
+          "counts": [
+            1,
+            1,
+            1,
+            2,
+            21,
+            208,
+            1974
+          ],
+          "intended_in_grid": true,
+          "intended_at_2eV": true,
+          "others_at_2eV": 0
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,16 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 82
+## Nach dem [Vergleich mit S012](../06_docs/WESSEL_TESTS_2026-12-14.md)
+
+- Welche Eingabewerte liefern die gemeinsame Skala der Grundmassen,
+  ohne einen Tabellenquotienten einzusetzen?
+- Aus welchem Rechenstand stammen die in beiden Fassungen identischen
+  η-Anregungsmassen? Ist die Annahme z=0 dort durchgängig belegt?
+- Wo sind N₃(2,2), K_B und die Besetzung für dieselbe Δ-Zeile überliefert?
+- Welche Quantenzahlen unterscheiden erlaubte Teilchenfamilien bereits
+  vor dem Vergleich mit der Zielmasse?
+
+## Anschlussfragen nach Etappe 82
 
 [Zweite Zone und Anregung bei K⁰](../06_docs/K0_TRANSFER_2026-12-14.md)
 

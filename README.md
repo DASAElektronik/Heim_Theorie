@@ -8,6 +8,24 @@ berechnen lassen, bevor man die Tabellenwerte kennt.
 [Berichte nach Themen](06_docs/README.md) · [Quellen](01_sources/source_register.md) ·
 [Ergebnisse nachrechnen](scripts/README.md) · [Offene Fragen](00_admin/QUESTIONS.md)
 
+## Was bleibt, wenn man die Quantenzahlen vertauscht?
+
+Wir haben Michael Wessels 21 Python-Referenzmassen und beide
+Suchtests nachgerechnet. In der ersten Gruppe findet die Suche
+acht von zwölf Massen auf ein Prozent genau. **Jede Vertauschung
+der zwölf Massen trifft mindestens acht.** Die Grafik zeigt, warum.
+
+[![Treffer für jede Kombination aus Quantenzahlen und Masse](07_outputs/figures/wessel_zuordnung.svg)](06_docs/WESSEL_TESTS_2026-12-14.md)
+
+Bei den Grundmassen ist die Lage anders. Eine aus 17 Tabellenzeilen
+bestimmte Skala bringt 19 von 21 Werten auf ±2 eV an Heims Tabelle
+heran. Für die Resonanzen lässt sich dieselbe Skala unter den
+geprüften Annahmen nicht durchhalten.
+
+**[Vergleich mit Wessel und mögliche Folgefehler](06_docs/WESSEL_TESTS_2026-12-14.md)** ·
+[Quellen und Rechenprofile](03_notes/WESSEL_TESTS_2026-12-14.md) ·
+[Fortschritt](00_admin/PROGRESS.md)
+
 ## Welche Treffer erfüllen auch die Strukturbedingungen?
 
 [![22 Mesonen, zwei Wege der Besetzungswahl und vier Strukturbedingungen](07_outputs/figures/mesonen_22.svg)](06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)

@@ -4,6 +4,8 @@
 
 ## Häufig verwendete Quellenvergleiche
 
+- [Wessels Suchtests und Abhängigkeiten](WESSEL_TESTS_2026-12-14.md)
+
 - [K⁰, zweite Zone und Übertrag](K0_TRANSFER_SOURCES_2026-12-14.md)
 
 - [Erste Massen und Referenzdaten](GRUNDLAGEN_QUELLEN_2026-12-14.md)

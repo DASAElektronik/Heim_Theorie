@@ -1,0 +1,1188 @@
+{
+  "n3_port": 2.016775711441,
+  "n3_print": 2.12190443,
+  "summary": {
+    "port": {
+      "z0": 1,
+      "kb_half": 12,
+      "joint": 11,
+      "max_error_MeV": 5.24307227,
+      "median_error_MeV": 0.15856899
+    },
+    "charge": {
+      "z0": 0,
+      "kb_half": 12,
+      "joint": 12,
+      "max_error_MeV": 0.81803747,
+      "median_error_MeV": 0.1603348
+    },
+    "manuscript_mass": {
+      "z0": 0,
+      "kb_half": 12,
+      "joint": 12,
+      "max_error_MeV": 0.81803747,
+      "median_error_MeV": 0.12504598
+    },
+    "replace_n3": {
+      "z0": 0,
+      "kb_half": 12,
+      "joint": 12,
+      "max_error_MeV": 0.81803747,
+      "median_error_MeV": 0.04089866
+    },
+    "fixed_search": {
+      "over_50keV": 9,
+      "min_MeV": 0.0,
+      "max_MeV": 2.368062724
+    },
+    "fixed_stage77": {
+      "over_50keV": 10,
+      "min_MeV": 0.007322396,
+      "max_MeV": 1.213076864
+    }
+  },
+  "changes_after_new_search": {
+    "zones": 10,
+    "Q": 0,
+    "kappa": 0,
+    "z0": 0
+  },
+  "rows": [
+    {
+      "N": 44,
+      "port": {
+        "q": 0,
+        "target_MeV": 1651.0807,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          27,
+          46,
+          44,
+          49
+        ],
+        "dM_MeV": 0.07769259,
+        "dKB": -0.19779977,
+        "df": 0.53088886,
+        "z0": false,
+        "failed": [
+          "9b"
+        ],
+        "mass_only_dM": 0.06351921,
+        "mass_only_dKB": -0.19779977
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1651.0807,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          35,
+          54,
+          43
+        ],
+        "dM_MeV": -0.18932791,
+        "dKB": 0.45294421,
+        "df": 1.63419627,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03999798,
+        "mass_only_dKB": 0.13420569
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1651.0807,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          35,
+          54,
+          43
+        ],
+        "dM_MeV": -0.18932791,
+        "dKB": 0.45294421,
+        "df": 1.63419627,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03999798,
+        "mass_only_dKB": 0.13420569
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1651.0807,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          35,
+          53,
+          45
+        ],
+        "dM_MeV": 0.02210362,
+        "dKB": 0.23046739,
+        "df": 1.63401565,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.02210362,
+        "mass_only_dKB": 0.23046739
+      },
+      "fixed_search": {
+        "w": 54,
+        "dM_MeV": 0.72491716,
+        "dKB": 2.838475401
+      },
+      "fixed_stage77": {
+        "w": 15,
+        "dM_MeV": 0.058579164,
+        "dKB": 0.788465389
+      }
+    },
+    {
+      "N": 48,
+      "port": {
+        "q": 0,
+        "target_MeV": 1678.6242,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          28,
+          35,
+          38,
+          8
+        ],
+        "dM_MeV": 0.13088855,
+        "dKB": -0.35264526,
+        "df": 0.45863423,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.11671516,
+        "mass_only_dKB": -0.35264526
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1678.6242,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          36,
+          76,
+          33
+        ],
+        "dM_MeV": -0.043904,
+        "dKB": -0.36252297,
+        "df": 1.6634887,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03173032,
+        "mass_only_dKB": -0.3373594
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1678.6242,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          36,
+          76,
+          33
+        ],
+        "dM_MeV": -0.043904,
+        "dKB": -0.36252297,
+        "df": 1.6634887,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03173032,
+        "mass_only_dKB": -0.3373594
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1678.6242,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          28,
+          37,
+          50,
+          9
+        ],
+        "dM_MeV": -0.0137781,
+        "dKB": 0.04761075,
+        "df": 1.65701258,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.0137781,
+        "mass_only_dKB": 0.04761075
+      },
+      "fixed_search": {
+        "w": 76,
+        "dM_MeV": 1.428355294,
+        "dKB": 3.994891305
+      },
+      "fixed_stage77": {
+        "w": 52,
+        "dM_MeV": 0.672684072,
+        "dKB": 2.733346683
+      }
+    },
+    {
+      "N": 71,
+      "port": {
+        "q": 0,
+        "target_MeV": 1690.0383,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          28,
+          36,
+          36,
+          49
+        ],
+        "dM_MeV": 0.18670267,
+        "dKB": -0.07092709,
+        "df": 0.38078719,
+        "z0": false,
+        "failed": [
+          "9d"
+        ],
+        "mass_only_dM": 0.17252929,
+        "mass_only_dKB": -0.07092709
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1690.0383,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          5,
+          1,
+          1
+        ],
+        "dM_MeV": -0.00295869,
+        "dKB": 0.00838786,
+        "df": 1.80737098,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.00295869,
+        "mass_only_dKB": 0.00838786
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1690.0383,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          5,
+          1,
+          1
+        ],
+        "dM_MeV": -0.00295869,
+        "dKB": 0.00838786,
+        "df": 1.80737098,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.00295869,
+        "mass_only_dKB": 0.00838786
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1690.0383,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          5,
+          1,
+          1
+        ],
+        "dM_MeV": -0.00247053,
+        "dKB": 0.06095221,
+        "df": 1.80736562,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.00247053,
+        "mass_only_dKB": 0.06095221
+      },
+      "fixed_search": {
+        "w": 1,
+        "dM_MeV": 0.00048816,
+        "dKB": 0.052564359
+      },
+      "fixed_stage77": {
+        "w": 10,
+        "dM_MeV": 0.026848784,
+        "dKB": 0.525643593
+      }
+    },
+    {
+      "N": 124,
+      "port": {
+        "q": 0,
+        "target_MeV": 1887.9876,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          29,
+          34,
+          22,
+          29
+        ],
+        "dM_MeV": -0.07547603,
+        "dKB": -0.09889989,
+        "df": 0.10308149,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.06130265,
+        "mass_only_dKB": -0.09889989
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1887.9876,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          31,
+          30
+        ],
+        "dM_MeV": 0.09342288,
+        "dKB": 0.26002353,
+        "df": 2.12647129,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.02339588,
+        "mass_only_dKB": 0.28518709
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1887.9876,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          31,
+          30
+        ],
+        "dM_MeV": 0.09342288,
+        "dKB": 0.26002353,
+        "df": 2.12647129,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.02339588,
+        "mass_only_dKB": 0.28518709
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1887.9876,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          30,
+          31
+        ],
+        "dM_MeV": 0.03939547,
+        "dKB": -0.17143355,
+        "df": 2.12641415,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.03939547,
+        "mass_only_dKB": -0.17143355
+      },
+      "fixed_search": {
+        "w": 31,
+        "dM_MeV": 0.242127213,
+        "dKB": 1.629495138
+      },
+      "fixed_stage77": {
+        "w": 33,
+        "dM_MeV": 0.273857594,
+        "dKB": 1.734623856
+      }
+    },
+    {
+      "N": 125,
+      "port": {
+        "q": 0,
+        "target_MeV": 1900.8602,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          28,
+          48,
+          51,
+          13
+        ],
+        "dM_MeV": -0.01739112,
+        "dKB": 0.31618663,
+        "df": 0.15408148,
+        "z0": false,
+        "failed": [
+          "9b"
+        ],
+        "mass_only_dM": -0.00321774,
+        "mass_only_dKB": 0.31618663
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1900.8602,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          61,
+          6
+        ],
+        "dM_MeV": 0.06182292,
+        "dKB": -0.4883408,
+        "df": 2.13235675,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.06182292,
+        "mass_only_dKB": -0.4883408
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1900.8602,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          61,
+          6
+        ],
+        "dM_MeV": 0.06182292,
+        "dKB": -0.4883408,
+        "df": 2.13235675,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.06182292,
+        "mass_only_dKB": -0.4883408
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1900.8602,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          37,
+          59,
+          7
+        ],
+        "dM_MeV": -0.1979874,
+        "dKB": -0.40381932,
+        "df": 2.13225039,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": -0.0590003,
+        "mass_only_dKB": -0.28191489
+      },
+      "fixed_search": {
+        "w": 61,
+        "dM_MeV": 0.92311,
+        "dKB": 3.206425916
+      },
+      "fixed_stage77": {
+        "w": 61,
+        "dM_MeV": 0.92311,
+        "dKB": 3.206425916
+      }
+    },
+    {
+      "N": 129,
+      "port": {
+        "q": 0,
+        "target_MeV": 1915.2764,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          29,
+          36,
+          16,
+          49
+        ],
+        "dM_MeV": -5.24307227,
+        "dKB": -0.25374537,
+        "df": 0.08034361,
+        "z0": false,
+        "failed": [
+          "9d"
+        ],
+        "mass_only_dM": -5.22889889,
+        "mass_only_dKB": -0.25374537
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1915.2764,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          0,
+          27
+        ],
+        "dM_MeV": 0.81803747,
+        "dKB": 0.0,
+        "df": 2.15634694,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9d"
+        ],
+        "mass_only_dM": -0.00137442,
+        "mass_only_dKB": 0.05032713
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1915.2764,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          0,
+          27
+        ],
+        "dM_MeV": 0.81803747,
+        "dKB": 0.0,
+        "df": 2.15634694,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9d"
+        ],
+        "mass_only_dM": -0.00137442,
+        "mass_only_dKB": 0.05032713
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1915.2764,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          0,
+          27
+        ],
+        "dM_MeV": 0.81803747,
+        "dKB": 0.0,
+        "df": 2.15634694,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9d"
+        ],
+        "mass_only_dM": 0.00539425,
+        "mass_only_dKB": -0.08571678
+      },
+      "fixed_search": {
+        "w": 0,
+        "dM_MeV": 0.0,
+        "dKB": 0.0
+      },
+      "fixed_stage77": {
+        "w": 5,
+        "dM_MeV": 0.007322396,
+        "dKB": 0.262821796
+      }
+    },
+    {
+      "N": 134,
+      "port": {
+        "q": 0,
+        "target_MeV": 1949.2695,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          29,
+          38,
+          49,
+          8
+        ],
+        "dM_MeV": 0.25267684,
+        "dKB": -0.4020952,
+        "df": 0.05490695,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.23850346,
+        "mass_only_dKB": -0.4020952
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1949.2695,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          84,
+          26
+        ],
+        "dM_MeV": 0.24795977,
+        "dKB": -0.29542012,
+        "df": 2.19274104,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "mass_only_dM": -0.01853988,
+        "mass_only_dKB": -0.28703226
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1949.3571,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          84,
+          26
+        ],
+        "dM_MeV": 0.16035977,
+        "dKB": -0.29542012,
+        "df": 2.19274104,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "mass_only_dM": -0.10613988,
+        "mass_only_dKB": -0.28703226
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1949.3571,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          40,
+          56,
+          0
+        ],
+        "dM_MeV": -0.14966876,
+        "dKB": 0.41332404,
+        "df": 2.18567394,
+        "z0": false,
+        "failed": [
+          "9b"
+        ],
+        "mass_only_dM": 0.03150871,
+        "mass_only_dKB": 0.05903384
+      },
+      "fixed_search": {
+        "w": 84,
+        "dM_MeV": 1.742730143,
+        "dKB": 4.415406179
+      },
+      "fixed_stage77": {
+        "w": 58,
+        "dM_MeV": 0.835241253,
+        "dKB": 3.048732838
+      }
+    },
+    {
+      "N": 137,
+      "port": {
+        "q": 0,
+        "target_MeV": 1965.3571,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          29,
+          39,
+          51,
+          31
+        ],
+        "dM_MeV": -0.22111459,
+        "dKB": 0.31618663,
+        "df": 0.04123899,
+        "z0": true,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": -0.20694121,
+        "mass_only_dKB": 0.31618663
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 1965.3571,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          30,
+          19,
+          41,
+          3
+        ],
+        "dM_MeV": -0.18137748,
+        "dKB": 0.34390208,
+        "df": 2.10916173,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": -0.01725247,
+        "mass_only_dKB": 0.36906565
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 1965.2695,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          30,
+          19,
+          41,
+          3
+        ],
+        "dM_MeV": -0.09377748,
+        "dKB": 0.34390208,
+        "df": 2.10916173,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": -0.06217499,
+        "mass_only_dKB": -0.29542012
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 1965.2695,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          29,
+          41,
+          51,
+          16
+        ],
+        "dM_MeV": -0.04240184,
+        "dKB": 0.10856296,
+        "df": 2.20346739,
+        "z0": false,
+        "failed": [
+          "9b"
+        ],
+        "mass_only_dM": -0.0403103,
+        "mass_only_dKB": 0.35237182
+      },
+      "fixed_search": {
+        "w": 41,
+        "dM_MeV": 0.420305505,
+        "dKB": 2.15513873
+      },
+      "fixed_stage77": {
+        "w": 53,
+        "dM_MeV": 0.698556536,
+        "dKB": 2.785911042
+      }
+    },
+    {
+      "N": 211,
+      "port": {
+        "q": 0,
+        "target_MeV": 2153.9221,
+        "Q": 3,
+        "kappa": 1,
+        "zones": [
+          29,
+          49,
+          57,
+          44
+        ],
+        "dM_MeV": 0.13198835,
+        "dKB": 0.47103211,
+        "df": 0.25036499,
+        "z0": false,
+        "failed": [
+          "9b"
+        ],
+        "mass_only_dM": 0.11781497,
+        "mass_only_dKB": 0.47103211
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 2153.9221,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          30,
+          38,
+          55,
+          22
+        ],
+        "dM_MeV": 0.22523581,
+        "dKB": 0.46133206,
+        "df": 2.6387779,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.16420201,
+        "mass_only_dKB": -0.32058369
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 2153.9221,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          30,
+          38,
+          55,
+          22
+        ],
+        "dM_MeV": 0.22523581,
+        "dKB": 0.46133206,
+        "df": 2.6387779,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.16420201,
+        "mass_only_dKB": -0.32058369
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 2153.9221,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          30,
+          38,
+          53,
+          23
+        ],
+        "dM_MeV": -0.08768314,
+        "dKB": 0.23046739,
+        "df": 2.63870092,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.00676798,
+        "mass_only_dKB": 0.47427625
+      },
+      "fixed_search": {
+        "w": 55,
+        "dM_MeV": 0.751765944,
+        "dKB": 2.89103976
+      },
+      "fixed_stage77": {
+        "w": 55,
+        "dM_MeV": 0.751765944,
+        "dKB": 2.89103976
+      }
+    },
+    {
+      "N": 302,
+      "port": {
+        "q": 0,
+        "target_MeV": 2422.5186,
+        "Q": 1,
+        "kappa": 1,
+        "zones": [
+          31,
+          34,
+          40,
+          42
+        ],
+        "dM_MeV": 0.06894129,
+        "dKB": 0.36563657,
+        "df": 0.60281969,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.06894129,
+        "mass_only_dKB": 0.36563657
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 2422.5186,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          31,
+          39,
+          13,
+          1
+        ],
+        "dM_MeV": -0.06836191,
+        "dKB": 0.10904212,
+        "df": 3.17054064,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.03926276,
+        "mass_only_dKB": 0.16775711
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 2422.5186,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          31,
+          39,
+          13,
+          1
+        ],
+        "dM_MeV": -0.06836191,
+        "dKB": 0.10904212,
+        "df": 3.17054064,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.03926276,
+        "mass_only_dKB": 0.16775711
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 2422.5186,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          31,
+          39,
+          13,
+          2
+        ],
+        "dM_MeV": -0.01465249,
+        "dKB": -0.20762121,
+        "df": 3.17047689,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.00318257,
+        "mass_only_dKB": 0.46285316
+      },
+      "fixed_search": {
+        "w": 13,
+        "dM_MeV": 0.044422533,
+        "dKB": 0.683336671
+      },
+      "fixed_stage77": {
+        "w": 19,
+        "dM_MeV": 0.092750344,
+        "dKB": 0.998722826
+      }
+    },
+    {
+      "N": 419,
+      "port": {
+        "q": 0,
+        "target_MeV": 2856.6694,
+        "Q": 1,
+        "kappa": 1,
+        "zones": [
+          32,
+          43,
+          46,
+          0
+        ],
+        "dM_MeV": 0.82099687,
+        "dKB": -0.47951795,
+        "df": 0.20037104,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": 0.82099687,
+        "mass_only_dKB": -0.47951795
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 2856.6694,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          32,
+          44,
+          98,
+          36
+        ],
+        "dM_MeV": -0.16435511,
+        "dKB": -0.17799014,
+        "df": 3.85930602,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "mass_only_dM": 0.02809376,
+        "mass_only_dKB": -0.39607439
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 2856.6694,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          32,
+          44,
+          98,
+          36
+        ],
+        "dM_MeV": -0.16435511,
+        "dKB": -0.17799014,
+        "df": 3.85930602,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "mass_only_dM": 0.02809376,
+        "mass_only_dKB": -0.39607439
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 2856.6694,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          32,
+          45,
+          69,
+          10
+        ],
+        "dM_MeV": 0.28409254,
+        "dKB": 0.20570283,
+        "df": 3.85110076,
+        "z0": false,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "mass_only_dM": -0.08870781,
+        "mass_only_dKB": 0.26665505
+      },
+      "fixed_search": {
+        "w": 98,
+        "dM_MeV": 2.368062724,
+        "dKB": 5.151307209
+      },
+      "fixed_stage77": {
+        "w": 70,
+        "dM_MeV": 1.213076864,
+        "dKB": 3.67950515
+      }
+    },
+    {
+      "N": 572,
+      "port": {
+        "q": 0,
+        "target_MeV": 3229.6911,
+        "Q": 1,
+        "kappa": 1,
+        "zones": [
+          33,
+          45,
+          48,
+          31
+        ],
+        "dM_MeV": -0.18514964,
+        "dKB": 0.23876388,
+        "df": 0.32605961,
+        "z0": false,
+        "failed": [],
+        "mass_only_dM": -0.15680288,
+        "mass_only_dKB": 0.23876388
+      },
+      "charge": {
+        "q": 2,
+        "target_MeV": 3229.6911,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          34,
+          25,
+          49,
+          15
+        ],
+        "dM_MeV": -0.15631448,
+        "dKB": 0.41100493,
+        "df": 4.74079258,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03407374,
+        "mass_only_dKB": -0.3373594
+      },
+      "manuscript_mass": {
+        "q": 2,
+        "target_MeV": 3229.6911,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          34,
+          25,
+          49,
+          15
+        ],
+        "dM_MeV": -0.15631448,
+        "dKB": 0.41100493,
+        "df": 4.74079258,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": 0.03407374,
+        "mass_only_dKB": -0.3373594
+      },
+      "replace_n3": {
+        "q": 2,
+        "target_MeV": 3229.6911,
+        "Q": 5,
+        "kappa": 1,
+        "zones": [
+          34,
+          25,
+          48,
+          17
+        ],
+        "dM_MeV": -0.02253971,
+        "dKB": -0.07429368,
+        "df": 4.7406426,
+        "z0": false,
+        "failed": [
+          "9c"
+        ],
+        "mass_only_dM": -0.02253971,
+        "mass_only_dKB": -0.07429368
+      },
+      "fixed_search": {
+        "w": 49,
+        "dM_MeV": 0.597995637,
+        "dKB": 2.575653605
+      },
+      "fixed_stage77": {
+        "w": 50,
+        "dM_MeV": 0.622403622,
+        "dKB": 2.628217964
+      }
+    }
+  ]
+}

@@ -4,6 +4,14 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Rechner und Suchtests S012 vom 14.12.2026
+
+[Quellen der Etappen 83–86](../03_notes/WESSEL_TESTS_2026-12-14.md)
+zu S012 im Stand `887848b`. Die Belege unterscheiden Prüfpläne,
+implementierte Grenzen, numerische Referenzen und spätere
+Aussagen. Der Abgleich mit H013, H014, H021 und S006 hält die
+Fassungen getrennt.
+
 ## Zweite Zone bei K⁰ vom 14.12.2026
 
 [Etappe 82](../03_notes/K0_TRANSFER_SOURCES_2026-12-14.md) vergleicht

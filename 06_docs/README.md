@@ -7,6 +7,8 @@ Die Daten in den Dateinamen bezeichnen Bearbeitungsstände.
 
 ## Einstieg und aktuelle Ergebnisse
 
+- [Was bleibt von Wessels Treffern bei vertauschten Quantenzahlen?](WESSEL_TESTS_2026-12-14.md)
+
 - [K⁰ bei N = 98 · Was passiert an der Grenze der zweiten Zone?](K0_TRANSFER_2026-12-14.md)
 
 - [Etappen 16 bis 80 · Welche Treffer erfüllen die Strukturbedingungen?](PRUEFUNG_16_BIS_80_2026-12-14.md)
