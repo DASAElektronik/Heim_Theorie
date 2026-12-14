@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 76 vom 14.12.2026
+## Prüfstand nach Etappe 78 vom 14.12.2026
 
-542 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+552 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
 Die beiden HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
@@ -32,6 +32,7 @@ py -3.13 -B scripts/audit_excitation_reading.py --check
 py -3.13 -B scripts/audit_order_limit.py --check
 py -3.13 -B scripts/audit_slope_intervals.py --check
 py -3.13 -B scripts/audit_eta_product.py --check
+py -3.13 -B scripts/audit_resonance_scale.py --check
 py -3.13 -B scripts/audit_delta_slope.py --check
 py -3.13 -B scripts/build_resonance_view.py --check
 ```
@@ -60,6 +61,7 @@ Erzeugen Resonanzsuche, Anregung, Δ-Intervalle und Lebensdauern ein.
 | `audit_order_limit.py` | Grenzordnung (15a) aus 21 Grundzuständen |
 | `audit_slope_intervals.py` | Alle mit den Zahlenfenstern und der Zonenzerlegung vereinbaren Steigungen |
 | `audit_eta_product.py` | Nachträgliche Produkthypothese, Bereich für a und b, Vergleich zweier Tabellenfassungen |
+| `audit_resonance_scale.py` | Δ- und η-Skala, Konstanten beider Fassungen und Zonenauswahl für K⁰, π⁰ und π± |
 | `audit_delta_slope.py` | Formeln in H008 für P=3 und Probe mit b+C. Optional prüft `--workbook PFAD` den Quellstand und ausgewählte Formelteile |
 | `build_resonance_view.py` | Offline-Ansicht aus `resonance_view.html` und vier Ergebnisdateien |
 | `audit_eta_prime.py` | Tabelle IV bei N=144, sechs Rechenwege und Gegenproben an zehn P=0-Zeilen |

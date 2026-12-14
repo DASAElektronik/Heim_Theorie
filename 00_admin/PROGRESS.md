@@ -1,5 +1,13 @@
 # Fortschritt
 
+## 14.12.2026 – Etappen 77–78, Energieskala und letzte Zonen
+
+[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) nach dem [Prüfplan](RESONANCE_SCALE_PLAN.md).
+Die aus elf Δ-Zeilen bestimmte Stufe von 9,287183700376 keV liegt
+im Rundungsbereich von H014. Bei K⁰, π⁰ und π± ergeben sich mit
+rückgerechneten Tupeln 21 von 22 Treffern, mit der Formellesart sechs.
+FIND-092 bis FIND-094. Zehn neue Tests, 552 bestanden.
+
 ## 14.12.2026 – Etappe 76, Vergleich mit der Excel-Fassung
 
 [Englische Rechennotiz](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md).

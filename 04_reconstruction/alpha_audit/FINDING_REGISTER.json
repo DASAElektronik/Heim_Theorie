@@ -2255,6 +2255,96 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_delta_slope.py --check",
       "next_check": "Historische Ausgabe zu a, b, C und N₃ bei o⁺⁺ mit der Mappe vergleichen."
+    },
+    {
+      "finding_id": "FIND-092",
+      "kind": "conditional_conflict",
+      "claim": "Nur ohne N=302 besitzen elf der zwölf Δ-Massen einen gemeinsamen Rundungsbereich. Die daraus möglichen Druckwerte 2422,5385 und 2422,5386 MeV schließen den überlieferten Wert 2422,5186 aus.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 3, 16–25, 50–55 und 57–60. H014 PDF 3, 41–46. S012 g_tables.py, Tabellen IV und V mit den Lesarten der Typoskripte aus Etappe 75.",
+      "assumptions": "Feste Tupel aus FIND-088 und Zielmassen nach FIND-089. Gemeinsamer Faktor einschließlich Ladung, ±50 eV.",
+      "scope": "Reihum eine Masse bei der Skalenrechnung ausgelassen. Die Auswahl der Besetzungen nutzt weiterhin alle zwölf Zeilen.",
+      "not_established": "Kein Nachweis eines Schreibfehlers. Beide Typoskripte geben denselben Wert an.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SCALE_PLAN.md",
+        "06_docs/RESONANCE_SCALE_2026-12-14.md",
+        "03_notes/ETA_PRIME_SOURCES_2026-12-14.md",
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/eta_prime_results.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_resonance_scale.py",
+        "05_analysis/resonance_scale.json",
+        "tests/test_resonance_scale.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_scale.py --check",
+      "next_check": "Zeitgenössische Ausgabe mit Besetzungen und Masse für N=302 suchen."
+    },
+    {
+      "finding_id": "FIND-093",
+      "kind": "own_diagnostic",
+      "claim": "Keine der zehn zentralen Vergleichsskalen erreicht den Δ-Bereich. Die Rundung von μ, Umrechnung und α₊ lässt ihn nur in H014 zu. Mit dem Δ-Median treffen neun von zehn η-Vielfachen bei ±50 eV.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 3, 16–25, 50–55 und 57–60. H014 PDF 3, 41–46. S012 g_tables.py, Tabellen IV und V mit den Lesarten der Typoskripte aus Etappe 75.",
+      "assumptions": "Je vier Kombinationen aus Druck und Formel und eine aus der theoretischen η-Grundmasse je Fassung. Halbe letzte Stelle je gedrucktem Faktor.",
+      "scope": "Der Produktbereich begrenzt die Stufe. Die gesonderte Prüfung von U hält μ und beide α fest. Der Widerspruch bei N=323 und 342 bleibt.",
+      "not_established": "Weder die ungerundete Umrechnung noch eine gemeinsame exakte Skala aller Resonanzen ist belegt.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SCALE_PLAN.md",
+        "06_docs/RESONANCE_SCALE_2026-12-14.md",
+        "03_notes/ETA_PRIME_SOURCES_2026-12-14.md",
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/eta_prime_results.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_resonance_scale.py",
+        "05_analysis/resonance_scale.json",
+        "tests/test_resonance_scale.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_scale.py --check",
+      "next_check": "U und die verwendete Fassung in historischen Konstantenlisten prüfen."
+    },
+    {
+      "finding_id": "FIND-094",
+      "kind": "own_diagnostic",
+      "claim": "Mit der festen Δ-Skala treffen 21 von 22 Mesonen bei rekonstruierten Besetzungen Masse und Bandbreite. Mit der Zonenauswahl der Formel treffen sechs. In fünf Fällen weicht zuerst w ab, in elf erst d.",
+      "source_ids": [
+        "H013",
+        "H014",
+        "S012"
+      ],
+      "source_locator": "H013 PDF 3, 16–25, 50–55 und 57–60. H014 PDF 3, 41–46. S012 g_tables.py, Tabellen IV und V mit den Lesarten der Typoskripte aus Etappe 75.",
+      "assumptions": "K⁰, π⁰ und π± aus Tabelle IV mit vorgegebenem N. ±50 eV und ±0,5 bei K_B. N₂=2/3 für neutrale Mesonen.",
+      "scope": "Die erste Auswahl nutzt die gemeinsamen b-Intervalle aus FIND-087. Die zweite verwendet a und b aus der Formellesart ohne erneute Suche.",
+      "not_established": "Keine unabhängige Vorhersage von Messwerten oder Ordnungen. Die Skala stammt aus theoretischen Δ-Massen.",
+      "evidence_paths": [
+        "00_admin/RESONANCE_SCALE_PLAN.md",
+        "06_docs/RESONANCE_SCALE_2026-12-14.md",
+        "03_notes/ETA_PRIME_SOURCES_2026-12-14.md",
+        "03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/eta_prime_results.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_resonance_scale.py",
+        "05_analysis/resonance_scale.json",
+        "tests/test_resonance_scale.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_resonance_scale.py --check",
+      "next_check": "Zwischensummen bei N=161 der neutralen K-Familie und Reste der letzten Zone mit einer Originalausgabe vergleichen."
     }
   ]
 }

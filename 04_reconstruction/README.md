@@ -4,7 +4,12 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 76 vom 14.12.2026
+## Stand nach Etappe 78 vom 14.12.2026
+
+Der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) verwendet die
+[η-Eingaben](alpha_audit/eta_prime_inputs.json) und die Koeffizienten
+der [Grenzrechnung](alpha_audit/order_limit_inputs.json). Die
+Besetzungen aus den b-Intervallen und die Vorwärtsrechnung bleiben getrennt.
 
 Der [Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md)
 setzt die Konstanten aus H013 in die Formeln der Excel-Fassung ein.

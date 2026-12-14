@@ -4,6 +4,13 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Rundungsbereiche der Resonanzen vom 14.12.2026
+
+Der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) prüft die Konstanten
+auf PDF 3 beider Fassungen und die Mesonen in Tabelle IV, H013 PDF 53
+und H014 PDF 44. Die Druckwerte bei Δ mit N=302 und K⁰ mit N=161
+bleiben unverändert.
+
 ## Grenzordnung und Δ-Massen vom 14.12.2026
 
 [Etappen 73–75](../03_notes/ORDER_LIMIT_SOURCES_2026-12-14.md)

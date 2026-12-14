@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist der [Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md)
-aus Etappe 76 mit 91 Befundgruppen und 542 bestandenen Tests.
+Aktuell ist der [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md)
+aus den Etappen 77–78 mit 94 Befundgruppen und 552 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -19,6 +19,8 @@ aus Etappe 76 mit 91 Befundgruppen und 542 bestandenen Tests.
 - [x] Grenzordnungen aus H013 PDF 60 unabhängig von Resonanzmassen testen.
 - [x] Intervalle für b und gemeinsamen Δ-Bereich in beiden Fassungen prüfen.
 - [x] Formeln für a, b und C in H008 prüfen und den Faktor zehn testen.
+- [x] Skalenvergleich und direkte Zonenauswahl für 22 Mesonen prüfen.
+- [ ] Ungerundetes U und Rest vor d bei K⁰ mit N=161 im Originalprogramm suchen.
 - [ ] Historische Zwischenergebnisse zu o⁺⁺ und Ausdruck für N=302 suchen.
 - [ ] Programmbelege zu Resten über eins und historische Einzelausgabe für 15 / 8 suchen.
 

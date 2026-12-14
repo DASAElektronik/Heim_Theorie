@@ -1,6 +1,21 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 76 vom 14.12.2026
+## Aktuell · Etappen 77–78 vom 14.12.2026
+
+[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md) · [Prüfplan](RESONANCE_SCALE_PLAN.md) ·
+[Zahlen](../05_analysis/resonance_scale.json). 94 Befundgruppen, 552 Tests bestanden.
+
+- FIND-092 ergibt nur ohne N=302 einen gemeinsamen Bereich für elf
+  Δ-Massen. 2422,5186 MeV bleibt der Druckwert.
+- FIND-093 zeigt, dass die Rundung der Konstanten in H014 diese Skala
+  zulässt. Bei η verfehlt N=342 mit dem Δ-Median das Fenster ±50 eV.
+- FIND-094 trennt bei gleicher Skala 21 von 22 Treffern mit rekonstruierten
+  Besetzungen von sechs Treffern aus der direkten Formel bei festem N.
+  Die ersten Abweichungen liegen in der dritten und vierten Zone.
+- Gesucht bleiben historische Zwischenwerte für o⁺⁺, ungekürztes U und
+  der Rest vor der vierten Zone, insbesondere für K⁰ mit N=161.
+
+## Verlauf · Etappe 76 vom 14.12.2026
 
 [Rechennotiz auf Englisch](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md) ·
 [Zahlen](../05_analysis/delta_slope.json). 91 Befundgruppen, 542 Tests bestanden.

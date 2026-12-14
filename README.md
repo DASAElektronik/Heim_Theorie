@@ -109,8 +109,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 76 vom 14.12.2026** sind 91 Befundgruppen dokumentiert.
-Alle 542 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 78 vom 14.12.2026** sind 94 Befundgruppen dokumentiert.
+Alle 552 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -154,7 +154,14 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 76
+## Forschungsabschlüsse bis Etappe 78
+
+14.12.2026, Etappen 77–78.
+[Wie weit trägt die aus elf Δ-Zeilen bestimmte Energieskala?](06_docs/RESONANCE_SCALE_2026-12-14.md)
+Mit den aus der Tabelle rekonstruierten Besetzungen treffen 21 von 22
+Mesonen Masse und Bandbreite. Wählt die Formel die Besetzungen selbst,
+bleiben sechs Treffer. Die ersten beiden Besetzungszahlen stimmen in
+allen 22 Fällen überein. Verglichen werden Heims theoretische Tabellenwerte.
 
 14.12.2026, Etappe 76.
 [Two Δ masses and the coefficient b](06_docs/DELTA_COEFFICIENTS_2026-12-14.md)

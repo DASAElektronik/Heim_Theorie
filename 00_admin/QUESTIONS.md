@@ -1,6 +1,13 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 76
+## Aktuelle Anschlussfragen nach Etappe 78
+
+[Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md). Welche ungerundete Umrechnung
+wurde verwendet? Welche Zwischensummen stehen vor der Wahl von w und d
+im historischen Programm? Bei K⁰ mit N=161 unterscheiden sich die
+beiden Tupel nur in der letzten Zahl.
+
+## Verlauf nach Etappe 76
 
 [Vergleich mit H008](../06_docs/DELTA_COEFFICIENTS_2026-12-14.md).
 Welche Quelle lag der Formel in D120 zugrunde? Welche Werte
