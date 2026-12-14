@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 57 vom 14.12.2026
+## Stand nach Etappe 58 vom 14.12.2026
+
+Die [neutralen Resonanzen](alpha_audit/neutral_resonances.json)
+liefern 58 Positionen für die [Schrittprüfung](../06_docs/FIELD_COEFFICIENT_2026-12-14.md).
+Zwei Z-Zuordnungen sind gesondert aufgeführt.
 
 Die [Tabelleneingaben](alpha_audit/book_mass_inputs.json) trennen
 Quantenzahlen, Ladungskomponenten, Zonen und Energien. Der

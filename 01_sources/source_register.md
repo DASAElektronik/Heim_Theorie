@@ -4,6 +4,13 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Feldterme und Resonanzen vom 14.12.2026
+
+[Etappe 58](../03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md)
+vergleicht H004, H012, H017 und S009. Die Zuschreibung in den
+Tabellen 3a und 3b ist ein späteres Zeugnis. Die ursprüngliche
+Eingabe zu (111b) bleibt offen.
+
 ## Massentabelle vom 14.12.2026
 
 Etappe 57 nutzt H004 Druck 372 und 376 für die [Abschrift aller 25
@@ -361,6 +368,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | S006 | Herausgeber-Tabellenzusammenstellung, nicht Heim-Urschrift | Forschungskreis Heimsche Theorie: Ausgewaehlte Ergebnisse, Kapitel G, IGW2003 | https://heim-theory.com/wp-content/uploads/2026/03/G_Ausgewaehlte_Ergebnisse.pdf | PDF1/2/3/6/7 visuell geprueft; N=0-Quantenzahlen von N>0-Delta-Resonanzen getrennt, keine Massenvalidierung |
 | S007 | Nachlassbericht | Holger-Detlef Klein, Der Nachlass des Physikers Burkhard Heim, Northeimer Jahrbuch 2012 | https://burkhardheim.de/media/f/6ba56817-3265-5680-be07-3675c7a0f7a2 | Druck 127–128, 137, 143. Übersicht und Hinweise, keine Einsicht in die Kartons |
 | S008 | Archivfotos | Heim Unterlagen Northeim Fotos | https://burkhardheim.de/media/f/0c116ab4-3936-50f3-b36e-87efa12a2b14 | PDF 42, Foto der Bestandsübersicht. Ergänzt S007 |
+| S009 | Sekundärquelle | I. von Ludwiger, The Physics of Burkhard Heim and its Applications to Space Propulsion, Brighton 2001, M0046 | https://burkhardheim.de/media/f/1cebefc0-8bc4-5572-baa0-15fef52355c9 | PDF 1, 33–36. Tabellen 3a und 3b mit DESY-Zuschreibung |
 
 ## Messdaten und Referenzen
 

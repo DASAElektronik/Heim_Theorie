@@ -1,8 +1,12 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 57
+## Aktuelle Anschlussfragen nach Etappe 58
 
-Stand vom 14.12.2026 nach der [Prüfung der Massentabelle](../06_docs/BOOK_MASS_SCALE_2026-12-14.md).
+Stand vom 14.12.2026 nach dem [Feldvergleich](../06_docs/FIELD_COEFFICIENT_2026-12-14.md).
+
+- Welche Zonentupel liefern (108–110) für die beiden η-Zeilen N=6
+  und N=373? Wie wurde bei der Ausgabe gerundet? Bezieht sich der
+  Mittelwerthinweis auf 374 auf die theoretischen oder empirischen Zahlen?
 
 - Welche Fassung von (111b) liegt den Feldwerten zugrunde? Lassen sich
   Aᵥ, α₋/α₊ und die beiden Kopplungen aus datierten Unterlagen belegen?

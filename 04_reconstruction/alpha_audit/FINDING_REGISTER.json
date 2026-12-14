@@ -1439,6 +1439,58 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_book_mass_scale.py --check. Exakte Brüche für neutrale Summen, Wurzeleinschließung und Feldvergleiche. Elf gemeinsame Tests für Etappe 57.",
       "next_check": "Fassung der Gleichung (111b), insbesondere Aᵥ, α₋/α₊ und die verwendeten Kopplungen, mit datierten Eingaben oder Fahnen zu den Feldwerten vergleichen."
+    },
+    {
+      "finding_id": "FIND-064",
+      "kind": "own_diagnostic",
+      "claim": "Mit dem gedruckten Feldwert ν(e₀) als Eingabe lässt sich Aᵥ aus (111) eliminieren. Dann besitzen alle 25 Grundmassen einen gemeinsamen Skalenbereich bei normaler Druckrundung. Bei den gedruckten Kopplungskehrwerten kann ein beliebiger Wechsel von r allein die drei Zeilen η, ν(e₀) und νβ nicht vereinbaren.",
+      "source_ids": [
+        "H004",
+        "H012",
+        "H017",
+        "S009"
+      ],
+      "source_locator": "H004 Einführung 1, Druck 253, 266–267, 275, 277–278, 291, 302, 342–344, 352–353, 372 und 376. H012 Druck 166 und 170, S009 PDF 1 und 33–36, H017 Foto 47.",
+      "assumptions": "Y=1 und gegebene Zustände. Für den r-Test halbe Stellen einschließlich der Kehrwerte. Im Aᵥ-Test bleiben r und Bᵥ nach (97)/(111b) fest, die Kopplungskehrwerte stehen in der Druckmitte. V ist eine zusätzliche Eingabe.",
+      "scope": "Der Schnitt bei mittlerem V reicht von rund 2321,794618002 bis 2321,794671112 eV. Bei den 23 Zeilen außerhalb des Elektronenpaars ist der Einfluss kleiner als 0,034 halbe letzte Einheiten. νP und der π-Term nach (118b) bleiben getrennt. Bei voller Einheit entfällt der r-Ausschluss.",
+      "not_established": "Keine unabhängige Vorhersage, keine Änderung des Buchprofils und kein Nachweis der ursprünglichen Aᵥ- oder β-Eingabe. Die spätere Zuschreibung an DESY belegt keinen bestimmten Lauf.",
+      "evidence_paths": [
+        "00_admin/FIELD_COEFFICIENT_PLAN.md",
+        "03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md",
+        "06_docs/FIELD_COEFFICIENT_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "scripts/audit_field_coefficient.py",
+        "05_analysis/field_coefficient_results.json",
+        "tests/test_field_coefficient.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_field_coefficient.py --check. Rationale Schranken, 60/90 Dezimalstellen und 50 Rückeinsetzungen.",
+      "next_check": "Datierte Unterlagen zu (111b) und ursprüngliche Rechenausgaben für die beiden Elektronenzeilen und ν(e₀) vergleichen."
+    },
+    {
+      "finding_id": "FIND-065",
+      "kind": "conditional_conflict",
+      "claim": "Bei unveränderten neutralen Grundmusterzahlen widersprechen sich schon die aus η(6) und η(373) folgenden Skalenbereiche unter halber letzter Druckeinheit. Der Feldkoeffizient Aᵥ fällt vollständig heraus.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "H004 Druck 277–278 und 343–344 zu (98e) und (112), Druck 347–348 zu (114), Druck 372–376 zu Grundmassen, Resonanzen und Sternchen.",
+      "assumptions": "k=1, q=0, Q(0), unverändertes Φ pro Familie. Ganzzahlige Schritte 4 S. Alle möglichen Indizes im Skalenbereich der η-Grundmasse. Sternchen im Haupttest eingeschlossen.",
+      "scope": "58 Positionen einschließlich des doppelten η(6). Bei voller Einheit ist der reine Abstandstest gemeinsam erfüllbar. Bei festem V und gebundenen Grundmassen scheitern alle 58 zusammen, die 44 unmarkierten sind dann gemeinsam möglich. Z-Zuordnungen aus 55 separat.",
+      "not_established": "Keine Rechnung der Zonen aus N. Keine Bestimmung der unbekannten Spin- oder Ladungsänderung. Keine eindeutige Interpretation der Sternchen und kein experimenteller Test.",
+      "evidence_paths": [
+        "00_admin/FIELD_COEFFICIENT_PLAN.md",
+        "03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md",
+        "06_docs/FIELD_COEFFICIENT_2026-12-14.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "scripts/audit_field_coefficient.py",
+        "05_analysis/field_coefficient_results.json",
+        "tests/test_field_coefficient.py",
+        "04_reconstruction/alpha_audit/neutral_resonances.json",
+        "scripts/audit_neutral_spacing.py",
+        "05_analysis/neutral_spacing_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_neutral_spacing.py --check. Exakte Bruchrechnung der Schrittbedingung, gemeinsame Grundwerte und getrennte Sternchenkontrolle. 13 gemeinsame Tests in Etappe 58.",
+      "next_check": "Ungerundete η-Ausgaben bei N=6 und 373 und die Mittelwertkonvention der Sternchen suchen. Die Gleichungen (108–110) getrennt von dieser notwendigen Bedingung prüfen."
     }
   ]
 }

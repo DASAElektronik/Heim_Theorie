@@ -8,9 +8,14 @@ Wir untersuchen Burkhard Heims Theorie nicht als Gesamtweltbild, sondern mit ein
 
 Ein Teilchenbeschleuniger oder Detektor-Rohdaten sind erst relevant, wenn die Theorie eine neue experimentelle Signatur liefert. Fuer die erste Pruefung reichen PDG/NIST-Referenzwerte und Heims eigene Tabellen.
 
-## Stand nach Etappe 57 vom 14.12.2026
+## Stand nach Etappe 58 vom 14.12.2026
 
-63 Befundgruppen, 410 Tests erfolgreich geprüft.
+65 Befundgruppen, 423 Tests erfolgreich geprüft.
+Der [Feldvergleich](FIELD_COEFFICIENT_2026-12-14.md) ergibt bei
+gegebenem ν(e₀) einen gemeinsamen Bereich für alle Grundmassen.
+Die beiden η-Resonanzen mit N=6 und N=373 stellen bei halber letzter
+Einheit widersprüchliche Bedingungen an die Skala.
+
 Der [Tabellenvergleich](BOOK_MASS_SCALE_2026-12-14.md) umfasst 25
 Grundmassen. Mit dem γ-Literal aus GINIT liegen 22 in ihrer Druckrundung
 und alle 25 innerhalb einer vollen letzten Einheit. Der gemeinsame

@@ -7,11 +7,14 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Maßgeblich ist [Etappe 57](../06_docs/BOOK_MASS_SCALE_2026-12-14.md)
-mit 63 Befundgruppen und 410 bestandenen Tests.
+Maßgeblich ist [Etappe 58](../06_docs/FIELD_COEFFICIENT_2026-12-14.md)
+mit 65 Befundgruppen und 423 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
+- [ ] η(6) und η(373) mit festem N aus (108–110) prüfen und nach
+  Originalausgaben mit mehr Stellen suchen. Die Sternchen auf 373–375
+  und die Mittelwertkonvention auf 374 gesondert klären.
 - [ ] Originale Rechenblätter für Aᵥ, α₋/α₊ und die Kopplungen zu (111b)
   gegen Druck 342–343 und 376 prüfen. Die Feldverhältnisse passen zu
   (111), der gemeinsame Beitrag weicht auch bei breiter Toleranz ab.
@@ -35,6 +38,8 @@ Reproduktion bleiben die tatsächlichen Konstanteneingaben erforderlich.
 
 ### Abgeschlossen seit Etappe 45
 
+- [x] Etappe 58 prüft die Feldkoeffizienten, die 25 Grundmassen bei
+  gegebenem ν(e₀) und die Schrittbedingung für 58 neutrale Positionen.
 - [x] Etappe 57 vergleicht alle 25 Massen bei vorgegebenen Zonen und
   die sechs Feldwerte, einschließlich separater Rundungsprüfung.
 - [x] Etappe 56 prüft die DESY-Zeitangaben, die beiden Februar-Fassungen,

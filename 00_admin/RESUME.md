@@ -1,6 +1,22 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 57 vom 14.12.2026
+## Aktuell · Etappe 58 vom 14.12.2026
+
+[Feldkoeffizienten und Resonanzen](../06_docs/FIELD_COEFFICIENT_2026-12-14.md)
+und [Quellennotiz](../03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md).
+65 Befundgruppen, 423 Tests bestanden.
+
+- FIND-064 eliminiert Aᵥ mit ν(e₀) als Eingabe. Die 25 Grundmassen haben
+  dann einen gemeinsamen Bereich. Nur die beiden Elektronenzeilen sind
+  gegenüber der Änderung besonders empfindlich.
+- FIND-065 prüft 58 neutrale Resonanzpositionen. Bei halber letzter
+  Stelle widersprechen sich schon η(6) und η(373). Bei einer vollen
+  Stelle passen die 44 unmarkierten Positionen zur gebundenen Skala.
+- [Nächster Vergleich](TODO.md) sind die ungerundeten η-Ausgaben und
+  die Auswahl der Zonen für N=6 und 373. Die historische Fassung von
+  (111b) bleibt offen.
+
+## Verlauf · Etappe 57 vom 14.12.2026
 
 [Massentabelle und Feldwerte](../06_docs/BOOK_MASS_SCALE_2026-12-14.md) ·
 [Grafik](../07_outputs/figures/buchskala_25.svg) ·
@@ -38,8 +54,8 @@ gespeicherte Kalibrierungsrechnung sind erfolgreich geprüft.
 ## Abschluss des Audits am 30.11.2026
 
 Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) bündelt
-die Befunde der Etappen bis 55 und die offenen Fragen. Die beiden
-Dezemberarbeiten ergänzen diesen Stand als Etappen 56 und 57.
+die Befunde der Etappen bis 55 und die offenen Fragen. Die
+Dezemberarbeiten ergänzen diesen Stand ab Etappe 56.
 
 ## Etappe 55 – W-/Z-Rechnung mit festen Resonanzordnungen
 

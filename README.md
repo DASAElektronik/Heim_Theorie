@@ -45,13 +45,18 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 57 vom 14.12.2026** sind 63 Befundgruppen dokumentiert.
-Alle 410 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 58 vom 14.12.2026** sind 65 Befundgruppen dokumentiert.
+Alle 423 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
 - [Forschungszweige und Wiederaufnahmebedingungen](00_admin/RESEARCH_BRANCHES.md)
 - [Rechner und Prüfaufrufe](scripts/README.md)
+
+[Der Feldvergleich](06_docs/FIELD_COEFFICIENT_2026-12-14.md) verwendet
+ν(e₀) als zusätzliche Eingabe. Dann passen alle 25 Grundmassen bei
+üblicher Rundung zu einer gemeinsamen Skala. Zwei unmarkierte η-Resonanzen
+verlangen bei gleicher Rundung unterschiedliche Skalen.
 
 [Die 25 Massenwerte auf Seite 372](06_docs/BOOK_MASS_SCALE_2026-12-14.md)
 sind jetzt mit vorgegebenen Zuständen nachgerechnet. Mit dem DESY-Wert
@@ -85,7 +90,12 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 57
+## Forschungsabschlüsse bis Etappe 58
+
+14.12.2026, Etappe 58.
+[Feldkoeffizienten und neutrale Resonanzen](06_docs/FIELD_COEFFICIENT_2026-12-14.md).
+FIND-064 und FIND-065 vergleichen die Grundmassen und 58 Resonanzpositionen
+bei zwei Rundungsbreiten. 423 Tests.
 
 14.12.2026, Etappe 57.
 [Welche Skala steckt in Heims Massentabelle?](06_docs/BOOK_MASS_SCALE_2026-12-14.md)

@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 57 vom 14.12.2026
+## Prüfstand nach Etappe 58 vom 14.12.2026
 
-410 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+423 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell
@@ -12,15 +12,19 @@ py -3.13 -B scripts/audit_neutrino_table.py --check
 py -3.13 -B scripts/audit_calibration_1982.py --check
 py -3.13 -B scripts/audit_book_mass_scale.py --check
 py -3.13 -B scripts/plot_book_mass_scale.py --check
+py -3.13 -B scripts/audit_field_coefficient.py --check
+py -3.13 -B scripts/audit_neutral_spacing.py --check
 ```
 
 Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
 der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
 
-### Rechner der Etappen 40–57
+### Rechner der Etappen 40–58
 
 | Skript | Prüfbereich |
 |---|---|
+| `audit_field_coefficient.py` | r-Identität und Eliminierung von Aᵥ mit ν(e₀) |
+| `audit_neutral_spacing.py` | Schrittbedingung der 58 neutralen Einträge und getrennte Z-Kontrolle |
 | `audit_book_wz.py` | Vier Resonanzordnungen und W-/Z-Strukturprüfung aus dem Novemberbericht |
 | `audit_book_mass_scale.py` | 25 Zustände im Buchprofil, vier Skalen, neutrale Ganzzahlsummen und Feldwerte |
 | `plot_book_mass_scale.py` | SVG der 25 Rundungsintervalle aus den gespeicherten Ergebnissen |

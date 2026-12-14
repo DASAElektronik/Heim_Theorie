@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 57 vom 14.12.2026
+## Stand nach Etappe 58 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,8 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [field_coefficient_results.json](field_coefficient_results.json) | r-Identität, Kopplungspaare und der Vergleich aller 25 Grundmassen mit ν(e₀) als Eingabe |
+| [neutral_spacing_results.json](neutral_spacing_results.json) | Ganzzahlige Schritte bei 58 Resonanzpositionen, zwei Rundungsbreiten und Z-Gegenprobe |
 | [book_mass_scale_results.json](book_mass_scale_results.json) | 25 Grundmassen, vier Skalenvergleiche und Feldwerte. Zonen vorgegeben, keine Zustandsauswahl |
 | [h015_electron_results.json](h015_electron_results.json) | Historischer Elektron-Grundzustand mit festen H015-Eingaben, Ausgabe innerhalb Druckrundung reproduziert |
 | [electron_versions_results.json](electron_versions_results.json) | Quantitativer Versionsvergleich, keine neue Kalibrierung |

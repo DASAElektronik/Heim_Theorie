@@ -1,5 +1,16 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 58, Feldterm und neutrale Resonanzen
+
+[Bericht](../06_docs/FIELD_COEFFICIENT_2026-12-14.md) und
+[Quellen](../03_notes/FIELD_COEFFICIENT_SOURCES_2026-12-14.md).
+FIND-064 trennt die Eliminierung von r und von Aᵥ. Mit ν(e₀)
+als zusätzlicher Eingabe passen alle 25 Grundmassen bei halber Stelle.
+FIND-065 prüft die ganzzahligen Schritte bei 58 neutralen Positionen.
+Die unmarkierten η(6) und η(373) verlangen bei halber Stelle
+unterschiedliche Skalen. S009 ergänzt die Überlieferung der Tabelle.
+13 neue Tests, 423 insgesamt bestanden. Alle 63 alten Befunde erhalten.
+
 ## 14.12.2026 – Zusammenführung mit dem Novemberstand
 
 Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md)
