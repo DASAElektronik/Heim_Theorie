@@ -4,6 +4,13 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Anregerfunktionen vom 14.12.2026
+
+[Etappe 64](../03_notes/ETA_GRID_SOURCES_2026-12-14.md) vergleicht
+H003, H004, H006–H010, H012–H015 und H018/H019. Statische Lektüre
+der Formeln, keine Ausführung der Archivdateien. H014 Druck 16 und
+16a sind im Scan vorhanden. Die frühere Lückenangabe ist korrigiert.
+
 ## Sternchen und Mittelwerte vom 14.12.2026
 
 [Etappe 63](../03_notes/MESON_STARS_SOURCES_2026-12-14.md) verbindet
@@ -418,7 +425,7 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 Etappe14,2026-09-06: H004 Einfuehrung3 sowieII327/328,347-350,364-366;
 H006 PDF8-10; H007 B32/B37/B39 undSchluss20; H013/H014(14c)/(14d),
 Ergaenzungen undAnwendungskontext eng visuell geprueft. Einzelumfang,
-Quellhashes undScan-LueckeH014Druck16 in
+Quellhashes und korrigierte Seitenangaben zu H014 Druck 16 in
 `03_notes/GAMMA_QN_SOURCE_CONTEXT_2026-09-06.md`. Status bezieht sich
 nuraufdiesen Ausschnitt, nicht aufvollstaendigeWerkvalidierung.
 

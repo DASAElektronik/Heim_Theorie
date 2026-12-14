@@ -52,6 +52,10 @@ Unter **Die Rechnung prüfen** lassen sich alle neun Sternpaare ansehen.
 Die [Herleitung](06_docs/MESON_STARS_2026-12-14.md) trennt die Mittel
 der Druckwerte von Heims Vorschlag für ein feineres Resonanzraster.
 
+[Was ändert das feinere Raster?](07_outputs/Heims_Theorie.html#raster)
+Vergleiche jeden der 2.486 zusätzlichen η-Punkte mit seinen Nachbarn.
+[Formeln und Nachweis des Anstiegs](06_docs/ETA_GRID_2026-12-14.md)
+
 ## Ziel
 
 Wir behandeln Heim nicht als Glaubensfrage, sondern als Audit:
@@ -90,8 +94,8 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 
 ## Nachträge vom 14. Dezember 2026
 
-Mit **Etappe 63 vom 14.12.2026** sind 73 Befundgruppen dokumentiert.
-Alle 474 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+Mit **Etappe 64 vom 14.12.2026** sind 75 Befundgruppen dokumentiert.
+Alle 482 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
 
 - [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
 - [Aktuelle Aufgaben](00_admin/TODO.md)
@@ -135,7 +139,13 @@ und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
 
-## Forschungsabschlüsse bis Etappe 63
+## Forschungsabschlüsse bis Etappe 64
+
+14.12.2026, Etappe 64.
+[Das feinere Raster und die erweiterte Formel](06_docs/ETA_GRID_2026-12-14.md).
+FIND-074 vergleicht Buch, Typoskripte, Listings und Arbeitsmappen.
+FIND-075 erklärt den Anstieg aller 284 Dreiergruppen mit durchweg
+positiven Bandbreiten. 482 Tests.
 
 14.12.2026, Etappe 63.
 [Heims Sternchen und Mittelwerte](06_docs/MESON_STARS_2026-12-14.md).

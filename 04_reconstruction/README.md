@@ -4,7 +4,11 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 63 vom 14.12.2026
+## Stand nach Etappe 64 vom 14.12.2026
+
+Der [Vergleich der Anregerfunktionen](../06_docs/ETA_GRID_2026-12-14.md)
+verwendet unveränderte H004-Eingaben und den Rastervorschlag aus H003.
+Die erweiterte Fassung dient dem Formelvergleich.
 
 Die [Ergänzung zu den Sternchen](alpha_audit/meson_stars_inputs.json)
 enthält die drei zusätzlichen Listen und fünf gesondert gewählte

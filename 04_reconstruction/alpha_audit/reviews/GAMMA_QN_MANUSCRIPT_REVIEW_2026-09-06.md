@@ -101,7 +101,7 @@ als **Approximation**. Der behauptete Approximationsfehler unter
 nachgerechnete Schranke.
 
 H014 besitzt dieselbe Gleichung (14c) und nennt `z(N)` am unmittelbaren
-Formelort ebenfalls ganzzahlig und voellig unbekannt (Druck 15 / PDF 17).
+Formelort ebenfalls ganzzahlig und voellig unbekannt (Druck 15 / PDF 15).
 Eine spaetere H014-Passage, Druck 26 / PDF 28, sagt dagegen, von `z` sei
 „nur bekannt, daß es sich um positive ganze Zahlen handelt“. Im Kontext
 geht es um die noch zu untersuchenden Anregungsspektren, also `N>0`.
@@ -154,7 +154,7 @@ Das Manuskript unterscheidet daraufhin typographisch:
 * **unterstrichenes** `N`: Terme, die nicht stufenweise, sondern nur durch
   einen einzigen energetischen Vorgang entstehen koennen.
 
-H014 Druck 15a / PDF 18 enthaelt denselben Ergaenzungstext und dieselbe
+H014 Druck 15a / PDF 16 enthaelt denselben Ergaenzungstext und dieselbe
 Unterstreichungskonvention. Diese Einteilung ist eine Quellenbehauptung
 ueber den Zugang zu einem Niveau; sie ist weder eine Formel fuer dessen
 Existenzzeit noch fuer die in H006 benannte volle Bandbreite `Gamma`.
@@ -214,12 +214,12 @@ jedoch weder als die in H006 benannte volle Bandbreite `Gamma`
 identifiziert noch mit `T_N` verknuepft. Der Zahlenwert ist hier nur
 transkribierte Quellenangabe und wurde nicht nachgerechnet.
 
-In der gelieferten H014-PDF folgt auf Druck 15a / PDF 18 unmittelbar
-Druck 17 / PDF 19; eine Druckseite 16 ist im Scan nicht vorhanden. Daher
-kann H014 an der korrespondierenden Stelle weder als zweite positive
-Ueberlieferung noch als Gegenbeleg fuer (14e) verwendet werden. Ob die
-Seite in dieser Fassung fehlte oder nur im bereitgestellten Scan fehlt,
-bleibt offen.
+Korrektur vom 14.12.2026 nach [erneuter Sichtung](../../../03_notes/ETA_GRID_SOURCES_2026-12-14.md).
+Die zuvor behauptete Lücke im H014-Scan war ein Fehler der
+Seitenzuordnung. Auf Druck 15a / PDF 16 folgt Druck 16 / PDF 17
+mit (14e) und dem Termabstand. Druck 16a / PDF 18 streicht die
+Bindung an (14d) und lässt externe Anregung nur für K_B > 0 zu.
+Damit ist diese Korrektur in beiden Fassungen belegt.
 
 ## 6. `T_N` schliesst keine Breitenbeziehung
 
@@ -331,7 +331,7 @@ Tragende Vollseitenbilder:
   `z=0`-Approximation, unbekannte `Q(N)`/`T_N`, Kandidatenauswahl und
   Unterstreichungskonvention;
 * `tmp/pdfs/eta22_roles/j0032-phi-context-15.png` und
-  `j0032-phi-context-16.png` - H014 Druck 15/15a / PDF 17/18,
+  `j0032-phi-context-16.png` - H014 Druck 15/15a / PDF 15/16,
   (14c)/(14d) und Ein-Prozess-Ergaenzung;
 * `tmp/pdfs/eta22_roles/j0032-28.png` - H014 Druck 26 / PDF 28,
   positive Ganzzahligkeit von `z` im Anregungskontext und fortbestehender

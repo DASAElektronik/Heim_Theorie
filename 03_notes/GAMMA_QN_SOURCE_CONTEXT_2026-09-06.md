@@ -143,7 +143,7 @@ in GAMMA_QN_MATH_REVIEW_2026-09-06.md.
 
 ## 5. Autorenmanuskripte: Ergaenzung, Energieabstand und Tabellenauswahl
 
-Root hat ferner H013 PDF21/22/23/24/25/32/39/40 sowieH014 PDF17/18/19/28
+Root hat ferner H013 PDF21/22/23/24/25/32/39/40 sowie H014 PDF15/16/19/28
 vollstaendig gegengelesen. H014 PDF20/21 wurden als angrenzender
 Quantenzahlenkontext gelesen, liefern keine Gamma-Schliessung.
 
@@ -166,15 +166,16 @@ Quantenzahlenkontext gelesen, liefern keine Gamma-Schliessung.
   wurden fuer TabellenIV-Vb empirisch gut passende Massenterme gewaehlt.
   Das ist eine Autorenbeschreibung der Auswahl, kein von uns erhobener
   quantitativer Treffer-/Fehlerbefund. UnterstricheneN bleiben tabelliert.
-- H01415/15a/PDF17/18: gleiche Form(14c) und gleiche Ergaenzung zu(14d).
+- H01415/15a/PDF15/16: gleiche Form(14c) und gleiche Ergaenzung zu(14d).
   H01426/PDF28 nennt im Anregungskontext positive ganzez, aber keine
   Bestimmungsfunktion. N>0-Kontext wahren; kein neuer Endpunktfehler
   aus einer unnoetigen Uebertragung aufN=0.
 
-Der gelieferte H014-Scan springt vonDruck15a/PDF18 zuDruck17/PDF19.
-Die korrespondierendeDruck16 fehlt; das erlaubt keinen sicheren
-Vergleich des dort vermutetenK_B-Blocks. Fehlende Scan-Seite ist
-nicht gleich fehlende Gleichung im urspruenglichen Manuskript.
+Korrektur vom 14.12.2026 nach [erneuter Seitenprüfung](ETA_GRID_SOURCES_2026-12-14.md).
+Die frühere Angabe einer Scanlücke beruhte auf einer falschen
+Seitenzuordnung. In H014 stehen Druck 15, 15a, 16, 16a und 17
+auf PDF 15 bis 19. PDF 17 enthält (14e) und PDF 18 die Korrektur
+zur externen Anregung. Beide Versionen enthalten diesen Zusammenhang.
 
 ## 6. Unabhaengige Kontrolle
 

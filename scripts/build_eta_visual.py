@@ -1,13 +1,14 @@
 """Build the portable interactive H004 illustration, with no network or JS dependencies."""
 import argparse
-from decimal import localcontext
+from decimal import Decimal, localcontext
 import json
 
 if __package__:
-    from . import audit_eta_107a as boundary, audit_meson_stars as stars
+    from . import audit_eta_107a as boundary, audit_eta_grid as grid, audit_meson_stars as stars
     from . import audit_eta_114 as substitutions, audit_eta_resonance as eta, audit_eta_structure as structure
 else:
     import audit_eta_107a as boundary
+    import audit_eta_grid as grid
     import audit_meson_stars as stars
     import audit_eta_114 as substitutions
     import audit_eta_resonance as eta
@@ -22,6 +23,11 @@ def payload(precision=60):
         ctx.prec = precision
         params = dict(eta.parameters())["printed_inverses"]
         rows = [eta.select(i, params) for i in range(eta.LIMIT+1)]
+        fine = json.loads(grid.OUTPUT.read_text(encoding="utf-8"))["profiles"][grid.PRIMARY]
+        zones = [rows[r//2]["x"] if r%2 == 0 else eta.select_real(Decimal(r)/2, params)["x"]
+                 for r in range(grid.FIRST, grid.LAST+1)]
+        if grid.digest(zones) != fine["zones_sha256"]:
+            raise ArithmeticError("Half orders differ from interval reconstruction")
         tokens, scales = eta.inputs()
         ground = eta.book.load_table()["rows"]
         profiles = eta.calculate(precision)["profiles"]
@@ -40,6 +46,7 @@ def payload(precision=60):
                     params=primary["params"], limit=primary["limit"],
                     gaps=gaps, massGap=bounds["mass_gap_62"],
                     stars=json.loads(stars.OUTPUT.read_text(encoding="utf-8")),
+                    refined=dict(odd=zones[1::2], counts=fine["odd"], triples=fine["local_triples"]),
                     eta107a=cases, stepKeV=edge["step_keV"][0],
                     eta114=json.loads(substitutions.OUTPUT.read_text(encoding="utf-8")),
                     roots=profiles["equation_105"]["summary"])

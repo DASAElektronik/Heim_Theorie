@@ -1,5 +1,14 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 64, Verwendung des feineren Rasters
+
+[Bericht](../06_docs/ETA_GRID_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#raster).
+Prüfplan efdb165. FIND-074 vergleicht Formeln und historische
+Programmstellen. H014 Druck 16 und 16a sind im Scan vorhanden.
+Seitenanker zu FIND-025 und FIND-026 korrigiert. FIND-075 zählt
+alle Zwischenpunkte im festen Vergleichsbereich. Der Beweis für
+den Anstieg entstand nach der Zählung. Acht neue Tests, 482 bestanden.
+
 ## 14.12.2026 – Etappe 63, Sternchen und Resonanzraster
 
 [Bericht](../06_docs/MESON_STARS_2026-12-14.md) · [Grafik](../07_outputs/Heims_Theorie.html#stars).

@@ -1,6 +1,6 @@
 # Analyse
 
-## Stand nach Etappe 63 vom 14.12.2026
+## Stand nach Etappe 64 vom 14.12.2026
 
 Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
 Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
@@ -8,6 +8,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [eta_grid_results.json](eta_grid_results.json) | Gerade und ungerade Ordnungen in drei Profilen, Bandbreiten, Zonenprüfsummen und Anstieg im η-Raster |
 | [meson_stars_results.json](meson_stars_results.json) | Neun Sternpaare, Intervalle der Mittel, Vergleich mit PDG 1982 und feineres Raster für η |
 | [eta_107a_results.json](eta_107a_results.json) | Fünf η-Randfälle vor und nach dem Umbau, gelockerter Vergleich und Exponentenschranken zu allen 34 Ordnungen |
 | [eta_114_results.json](eta_114_results.json) | Eigene Gegenproben zu (114), Schranke für den Feldbeitrag und gemeinsame Zählung für W₁ und Energie |

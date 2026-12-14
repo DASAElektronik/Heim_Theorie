@@ -1,12 +1,15 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 63
+## Aktuelle Anschlussfragen nach Etappe 64
 
-Stand vom 14.12.2026 nach Prüfung der [Sternchen und Mittelwerte](../06_docs/MESON_STARS_2026-12-14.md).
+Stand vom 14.12.2026 nach dem [Vergleich der Raster](../06_docs/ETA_GRID_2026-12-14.md).
 
-- Wo wurde die Verfeinerung von (110) für κ = 0 aus H003 S. 297
-  rechnerisch umgesetzt? Welche Zusatzbedingung entscheidet über die
-  ungeraden Ordnungen? Welche Vergleichstabelle benennt die Messwerte?
+- Welche Fassung von (14) reproduziert für η′(958) in Tabelle IV
+  gleichzeitig N=144, K_B=28 und die gedruckte Masse? Lässt sich
+  die Unterstreichung mit den vorangehenden Werten prüfen?
+- Gibt es eine Rechnung zu H003 S. 297 mit einer ungeraden neuen
+  Ordnung? Welche Vergleichstabelle benennt die ursprünglichen
+  Messwerte zu den Sternchen?
 
 - Welche Zwischenwerte sind bei η(130) und den leeren äußeren Zonen
   von η(36) und η(307) gespeichert? Wie wird der Rest von (108)

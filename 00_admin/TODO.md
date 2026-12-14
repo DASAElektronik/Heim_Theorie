@@ -7,8 +7,8 @@ frühere Aufgaben und offene Quellenfragen fest.
 
 ## Aktueller Einstieg vom 14.12.2026
 
-Aktuell ist die [Prüfung der Sternchen und Mittelwerte](../06_docs/MESON_STARS_2026-12-14.md)
-aus Etappe 63 mit 73 Befundgruppen und 474 bestandenen Tests.
+Aktuell ist der [Vergleich der Anregerfunktionen](../06_docs/ETA_GRID_2026-12-14.md)
+aus Etappe 64 mit 75 Befundgruppen und 482 bestandenen Tests.
 
 ### Offene nächste Aufgaben
 
@@ -21,8 +21,13 @@ aus Etappe 63 mit 73 Befundgruppen und 474 bestandenen Tests.
   Bei festem N erhöht der Umbau nach (107a) die Summe m um eins.
 - [x] Die Sternchen auf S. 373–375 und den Mittelwerthinweis auf
   S. 374 mit Band I S. 297 vergleichen. Neun gedruckte Zweierblöcke.
-- [ ] Welche Formelfassungen oder Programme verwenden Heims feineres
-  Raster mit j = 4? Gibt es eine Auswahlregel für ungerade Ordnungen?
+- [x] Rastervorschlag mit Manuskripten, GPROG, Excel und Mathcad
+  vergleichen. Kein j=4 in den geprüften Programmwegen.
+- [ ] η′(958) in H013/H014 Tabelle IV bei festem N=144 prüfen.
+  K_B=28 und 956,8400 MeV gemeinsam testen. Fassung, Konstanten
+  und Ganzzahlregeln getrennt festlegen. Kein Wechsel der Ordnung.
+- [ ] Bei neuem Beleg für H003 S. 297 eine konkrete ungerade
+  Ordnung und den zugehörigen f-Wert prüfen.
 - [ ] Eine historische Vergleichstabelle suchen, die Sternterme
   konkreten Teilchen, Datenjahren und Unsicherheiten zuordnet.
 - [ ] Für η(130), η(36) und η(307) nach Originalausgaben der äußeren

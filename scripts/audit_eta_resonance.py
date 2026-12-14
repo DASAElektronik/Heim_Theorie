@@ -44,6 +44,11 @@ def excitation(N, params):
 def select(N, params):
     if type(N) is not int or not 0 <= N <= LIMIT:
         raise ValueError("eta order outside H004 p.372")
+    return select_real(N, params)
+
+
+def select_real(N, params):
+    """Decimal selection, also usable at the half orders of the H003 comparison."""
     f = excitation(N, params)
     total = params["W"]*(1+f)
     # pp.340–341. For unit weights the first three steps use exact integers.

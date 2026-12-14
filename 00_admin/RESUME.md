@@ -1,6 +1,24 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 63 vom 14.12.2026
+## Aktuell · Etappe 64 vom 14.12.2026
+
+[Die drei Raster](../06_docs/ETA_GRID_2026-12-14.md) ·
+[Zwischenpunkte](../07_outputs/Heims_Theorie.html#raster) ·
+[Quellen](../03_notes/ETA_GRID_SOURCES_2026-12-14.md).
+75 Befundgruppen, 482 Tests bestanden.
+
+- FIND-074 unterscheidet den Vorschlag j=4 von der erweiterten
+  Anregerfunktion. In den geprüften Rechenwegen fehlt ein Beleg
+  für die Ausführung des Vorschlags. H014 Druck 16 und 16a sind
+  vorhanden. Die PDF-Verweise zu FIND-025/026 sind berichtigt.
+- FIND-075 zählt 2.486 zusätzliche η-Punkte im festgehaltenen
+  Bereich. Die 284 durchweg positiven Dreiergruppen steigen als
+  Folge der Auswahlvorschrift. Keine Zuordnung zu Messwerten.
+- [Nächster Schritt](TODO.md) ist die erweiterte Tabelle IV.
+  η′(958) hat dort N=144 mit Unterstreichung, K_B=28 und
+  956,8400 MeV. Die Rechnung vorab an eine Fassung binden.
+
+## Verlauf · Etappe 63 vom 14.12.2026
 
 [Warum η(6) zweimal vorkommt](../06_docs/MESON_STARS_2026-12-14.md) ·
 [Sternpaare vergleichen](../07_outputs/Heims_Theorie.html#stars) ·
@@ -1409,8 +1427,8 @@ Keine laufenden Agenten fuer die Fortsetzung erforderlich.
 - H01336/37 sagt selbst: Tabellen IV-Vb zeigen passende Teilmenge aus
   groesserer berechneter Kandidatenmenge. Keine vollstaendige Blindvorhersage;
   spaetere Bewertung muss Restterme und Zuordnungsregeln enthalten.
-- H014-Scan hat keine Druck16 zwischen PDF18/19; daraus keine Fassungsabsenz
-  von K_B ableiten. H013/H014 weiterhin undatiert, keine a/b-Chronologie.
+- Korrektur aus Etappe 64. H014 Druck 16 und 16a stehen auf PDF 17
+  und 18. H013/H014 bleiben undatiert, keine a/b-Chronologie.
 
 Root hat die relevanten Vollseiten gegengelesen und den Reviewcode separat
 ausgefuehrt: zehn illustrative f6-Werte80/120, max.abs.4.7087071e-79;

@@ -525,7 +525,7 @@
         "H013",
         "H014"
       ],
-      "source_locator": "H006 PDF8-10 XXV-XXXV; H004 II3/PDF14, II347-350/PDF353-356 (114)-(116), II365/366/PDF371/372; H007 B37/B39 und Schluss Druck20/PDF11; H013 Druck20/36/37/PDF21/39/40, (14c), (21) Druck29/PDF32; H014 Druck15/26/PDF17/28.",
+      "source_locator": "H006 PDF8-10 XXV-XXXV; H004 II3/PDF14, II347-350/PDF353-356 (114)-(116), II365/366/PDF371/372; H007 B37/B39 und Schluss Druck20/PDF11; H013 Druck20/36/37/PDF21/39/40, (14c), (21) Druck29/PDF32; H014 Druck15/26/PDF15/28.",
       "assumptions": "Q0-Eingabekonvention, z=0-Naeherung und EndpunktN=0 getrennt; Z ausH004 nicht still mit2z oder phi/U-Z gleichgesetzt. Ganzez, weitere Positivitaetsprosa nur imH014-N>0-Kontext. Eigene mathematische Zeugen sind keine vollstaendigen Heim-Zustaende.",
       "scope": "Die gerade Spinverschiebung bestimmt keine Werte: z=N undz=2N erfuellen dieselbe lokale Form mitgleichemEndpunkt. F(Gamma)=0 bestimmt ohneFunktionsgesetz nichtGamma. z=0 laesstN>0 unddelta=0 bestehen; H013(21) ergibt dannnurT=T_N mitunbekanntemT_N. Die behauptete0.1MeV-Naeherungsschranke ist nicht reproduziert. NORM-1982-N-003 bleibtblocked, N-004resolved mitengemScope.",
       "not_established": "Keine Gamma-Lebensdauer-Normierung, eindeutige z-Funktion, volle Resonanzrechnung, allgemeine Fehlergrenze oder Gesamtwiderlegung. Beta_j undK_B sind gezaehlteAnregungsbreiten; der H013-Subraster-Energieabstand ist angegeben, aber keineDefinition vonGamma. Kein Nachlass-weiter Nichtexistenzbeweis.",
@@ -551,7 +551,7 @@
         "H007",
         "H006"
       ],
-      "source_locator": "H013 Druck20/20a/PDF21/22 (14d), Druck21/21a/PDF23/24 (14e), Druck36/37/PDF39/40 Tabellenkontext; H014 Druck15/15a/PDF17/18; H004 II349/350/PDF355/356; H007 Druck20/PDF11 undB32; H006 XXV/PDF8.",
+      "source_locator": "H013 Druck20/20a/PDF21/22 (14d), Druck21/21a/PDF23/24 (14e), Druck36/37/PDF39/40 Tabellenkontext; H014 Druck15/15a/PDF15/16 und Druck16/16a/PDF17/18; H004 II349/350/PDF355/356; H007 Druck20/PDF11 undB32; H006 XXV/PDF8.",
       "assumptions": "UnbekannteChronologie; Ergaenzung als Binnenmanuskript-Scope, nicht als beweisendeUebergangsdynamik. Stufenweg verlangtN_B>N_A undM_B>M_A; gleichef-Symbole verbinden keineFassungen. HistorischeTabellenauswahl ist Quellenangabe, nicht neueempirischePruefung.",
       "scope": "f-Monotonie, diskreteMassenfolge undAnregungsweg getrennt. Buch nennt nichtmonotoneMasse ausdruecklich; Manuskript ergaenzt anderenZugang. H006-N1-Ausschluss nichtaufH007/H013-f=aN/(N+1)+bN uebertragen. LokaleZuwachsformeln unterexplizitenVorzeichenbedingungen geprueft. Tabellen enthalten auchunterstricheneN undsind lautAutor eineAuswahl gutpassenderTerme ausgroessererMenge.",
       "not_established": "Keine nachgewieseneExistenz allerEin-Prozess-Terme, vollstaendigeResonanzfilterung, Bildung/Zerfallsrate oderGesamtvalidierung derTabellen. Kein statistischerWiderlegungs- oderTaeuschungsbefund. Die zweiUngleichungen allein bestimmen wederz nochUebergangswahrscheinlichkeiten.",
@@ -1722,6 +1722,69 @@
       ],
       "reproduction": "py -3.13 -B scripts/audit_meson_stars.py --check. Dezimale Gegenrechnung mit halbzahligen alten Ordnungen und überprüften geraden Punkten.",
       "next_check": "Einen Originalbeleg für die Auswahl oder den Gebrauch der ungeraden neuen Ordnungen suchen. Ohne Auswahlregel keine Anpassung über benachbarte N."
+    },
+    {
+      "finding_id": "FIND-074",
+      "kind": "version_difference",
+      "claim": "Für das neutrale η hat die erweiterte IGW-Fassung nach (B32–34) f_B(N)=b_B·N. Der Vorschlag aus H003 mit j=4 erfüllt im H004-Vergleich f(8)≠2f(4). Die geprüften Programmwege zeigen die Wurzelform mit 2 oder die erweiterte Funktion. H008 verwendet in der Grenzanzeige eine andere Form als für die Zonenauswahl.",
+      "source_ids": [
+        "H003",
+        "H004",
+        "H006",
+        "H007",
+        "H008",
+        "H009",
+        "H010",
+        "H012",
+        "H013",
+        "H014",
+        "H015",
+        "H018",
+        "H019"
+      ],
+      "source_locator": "H003 S. 297, H004 (110) und S. 372, H006 (XXV), H007 (B32–41), H008 D121/D131 und D238/D239, H009 Mathcad 4280/3187 und XLS D121/D237, H010 C 898 und Pascal 458, H012 S. 143, H013 PDF 20–24, 39–40, 53 und H014 PDF 14–18, 44, H015 PDF 4/23, H018/H019 PDF 6.",
+      "assumptions": "Feste Grundquantenzahlen k=1, P=Q=κ=q=0. Nur proportionale Umnummerierungen mit festem Nullpunkt geprüft. Statische Lektüre der Programmstellen.",
+      "scope": "H013/H014 Tabelle IV nennt η′(958) unterstrichen bei N=144 mit K_B=28. (14d) betrifft stufenweise Anregungen. Die Überlieferung unterscheidet zwei Arten der Anregung, ohne die zusätzlichen ungeraden H003-Ordnungen zu bestimmen.",
+      "not_established": "Keine gesicherte Chronologie der Typoskripte, kein Ausschluss nicht überlieferter Rechnungen und kein Nachweis der Identität von η(6) mit der η′-Zeile.",
+      "evidence_paths": [
+        "00_admin/ETA_GRID_PLAN.md",
+        "03_notes/ETA_GRID_SOURCES_2026-12-14.md",
+        "06_docs/ETA_GRID_2026-12-14.md",
+        "scripts/audit_eta_grid.py",
+        "05_analysis/eta_grid_results.json",
+        "tests/test_eta_grid.py"
+      ],
+      "reproduction": "Seiten, Programmzeilen und Zellbezüge aus der Quellennotiz nachlesen. py -3.13 -B scripts/audit_eta_grid.py --check prüft die Zahlen zu f(8)−2f(4).",
+      "next_check": "Die erweiterte η′-Zeile bei N=144 anhand ihrer eigenen Koeffizienten, K_B und theoretischen Masse prüfen."
+    },
+    {
+      "finding_id": "FIND-075",
+      "kind": "conditional_bridge",
+      "claim": "Im η-Vergleich über r=4 bis 4976 liegen unter den 2486 neuen Punkten 1113 mit ausschließlich positiven Bandbreiten im Hauptprofil. Bei 284 sind auch beide Nachbarn durchweg positiv. In allen diesen Dreiergruppen wächst die Energie streng, wie es aus der Ganzzahlauswahl und den Bandbreiten folgt.",
+      "source_ids": [
+        "H003",
+        "H004"
+      ],
+      "source_locator": "H003 S. 297, H004 (107)–(112) und S. 372. Herleitung in Abschnitt 4 des Berichts zu Etappe 64.",
+      "assumptions": "Nur die Anregungsfunktion ausgetauscht, übrige H004-Eingaben fest. Hauptprofil mit Kehrwerten des inversen Druckpaares. TRC vor jedem Umbau. Für den Anstieg genügen ein wachsender ganzzahliger Eingang und nichtnegative Bandbreiten am früheren Punkt.",
+      "scope": "Alle 2487 geraden Punkte in drei Profilen gegen die alten Ordnungen kontrolliert. Die Zählung wurde vorab festgelegt. Die Erklärung des Anstiegs ist eine nachträgliche eigene Ableitung.",
+      "not_established": "Keine neue Grenzordnung, allgemeine Anwendung von (14d), empirische Identifikation, exakte Lösung der Restgleichung oder Folgerung für die erweiterte Formel.",
+      "evidence_paths": [
+        "00_admin/ETA_GRID_PLAN.md",
+        "03_notes/ETA_GRID_SOURCES_2026-12-14.md",
+        "06_docs/ETA_GRID_2026-12-14.md",
+        "scripts/audit_eta_grid.py",
+        "05_analysis/eta_grid_results.json",
+        "tests/test_eta_grid.py",
+        "scripts/audit_eta_resonance.py",
+        "scripts/audit_eta_structure.py",
+        "scripts/audit_eta_107a.py",
+        "scripts/audit_meson_stars.py",
+        "scripts/build_eta_visual.py",
+        "07_outputs/Heims_Theorie.html"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_eta_grid.py --check und py -3.13 -B scripts/build_eta_visual.py --check. Rationale Schranken und dezimale Gegenrechnung mit halben Ordnungen.",
+      "next_check": "Ein datiertes Rechenblatt zu H003 mit ungerader neuer Ordnung, zugehöriger Anregung und begründeter Auswahl suchen."
     }
   ]
 }
