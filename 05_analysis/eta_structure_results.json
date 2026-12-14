@@ -1,0 +1,2635 @@
+{
+  "scope": "H004 fixed eta. Weak bandwidths, [0,1] for exp. Archive profiles conditional at N=21.",
+  "profiles": {
+    "printed_inverses": {
+      "rows": [
+        {
+          "N": 0,
+          "mark": "",
+          "W1": [
+            "9905.002480642",
+            "9905.002480643"
+          ],
+          "possible_prefixes": [
+            [
+              21,
+              25
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 59093,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 2,
+          "mark": "",
+          "W1": [
+            "12977.653928414",
+            "12977.653928415"
+          ],
+          "possible_prefixes": [
+            [
+              23,
+              28
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 84242,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "",
+          "W1": [
+            "14944.490901611",
+            "14944.490901612"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "*",
+          "W1": [
+            "14944.490901611",
+            "14944.490901612"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 9,
+          "mark": "*",
+          "W1": [
+            "15630.485520629",
+            "15630.485520630"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              2
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 105632,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 12,
+          "mark": "",
+          "W1": [
+            "16135.057381074",
+            "16135.057381075"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              22
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 109779,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 21,
+          "mark": "",
+          "W1": [
+            "17271.287708593",
+            "17271.287708594"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            16900,
+            17576
+          ],
+          "energy_candidates": [
+            {
+              "m": 128849,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 35,
+          "mark": "",
+          "W1": [
+            "18704.677428434",
+            "18704.677428435"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 136511,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 36,
+          "mark": "",
+          "W1": [
+            "18801.333656319",
+            "18801.333656320"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 138111,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 37,
+          "mark": "",
+          "W1": [
+            "18897.539546262",
+            "18897.539546263"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 139733,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 56,
+          "mark": "",
+          "W1": [
+            "20670.875168006",
+            "20670.875168007"
+          ],
+          "possible_prefixes": [
+            [
+              27,
+              31
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 153651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 57,
+          "mark": "",
+          "W1": [
+            "20762.358822134",
+            "20762.358822135"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            20752,
+            20772
+          ],
+          "energy_candidates": [
+            {
+              "m": 155867,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 62,
+          "mark": "",
+          "W1": [
+            "21218.086490424",
+            "21218.086490425"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 163536,
+              "weak": 0,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 71,
+          "mark": "",
+          "W1": [
+            "22032.755037597",
+            "22032.755037598"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            22027,
+            22033
+          ],
+          "energy_candidates": [
+            {
+              "m": 165176,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 70,
+          "mark": "",
+          "W1": [
+            "21942.529803014",
+            "21942.529803015"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 179880,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 84,
+          "mark": "",
+          "W1": [
+            "23200.714436764",
+            "23200.714436765"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 180023,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 85,
+          "mark": "",
+          "W1": [
+            "23290.241170305",
+            "23290.241170306"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 181949,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 108,
+          "mark": "",
+          "W1": [
+            "25341.080206928",
+            "25341.080206929"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            25331,
+            25350
+          ],
+          "energy_candidates": [
+            {
+              "m": 200065,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 130,
+          "mark": "",
+          "W1": [
+            "27293.082670137",
+            "27293.082670138"
+          ],
+          "possible_prefixes": [
+            [
+              30,
+              17
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 218024,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 235,
+          "mark": "",
+          "W1": [
+            "36561.649848333",
+            "36561.649848334"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            36547,
+            36562
+          ],
+          "energy_candidates": [
+            {
+              "m": 320798,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 244,
+          "mark": "",
+          "W1": [
+            "37354.453753989",
+            "37354.453753990"
+          ],
+          "possible_prefixes": [
+            [
+              33,
+              37
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 333474,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 279,
+          "mark": "",
+          "W1": [
+            "40436.420447904",
+            "40436.420447905"
+          ],
+          "possible_prefixes": [
+            [
+              34,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 367502,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 285,
+          "mark": "",
+          "W1": [
+            "40964.604631986",
+            "40964.604631987"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            40961,
+            40985
+          ],
+          "energy_candidates": [
+            {
+              "m": 377996,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 287,
+          "mark": "*",
+          "W1": [
+            "41140.657558173",
+            "41140.657558174"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            41127,
+            41153
+          ],
+          "energy_candidates": [
+            {
+              "m": 382239,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 266,
+          "mark": "*",
+          "W1": [
+            "39291.880405414",
+            "39291.880405415"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            38212,
+            39304
+          ],
+          "energy_candidates": [
+            {
+              "m": 383651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 307,
+          "mark": "",
+          "W1": [
+            "42900.975039607",
+            "42900.975039608"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              5
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 396955,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 317,
+          "mark": "",
+          "W1": [
+            "43781.003869919",
+            "43781.003869920"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              30
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 406382,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 333,
+          "mark": "",
+          "W1": [
+            "45188.894592787",
+            "45188.894592788"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              48
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 434969,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 355,
+          "mark": "*",
+          "W1": [
+            "47124.474023148",
+            "47124.474023149"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              21
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 447247,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 356,
+          "mark": "*",
+          "W1": [
+            "47212.448279675",
+            "47212.448279676"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              23
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 448260,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 373,
+          "mark": "",
+          "W1": [
+            "48707.931881477",
+            "48707.931881478"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              45
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 475302,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 813,
+          "mark": "*",
+          "W1": [
+            "87391.896278323",
+            "87391.896278324"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87365,
+            87393
+          ],
+          "energy_candidates": []
+        },
+        {
+          "N": 814,
+          "mark": "*",
+          "W1": [
+            "87479.792566662",
+            "87479.792566663"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87459,
+            87488
+          ],
+          "energy_candidates": [
+            {
+              "m": 1019561,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 838,
+          "mark": "",
+          "W1": [
+            "89589.290238371",
+            "89589.290238372"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1079349,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            },
+            {
+              "m": 1079350,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 845,
+          "mark": "",
+          "W1": [
+            "90204.555782132",
+            "90204.555782133"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1104156,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 880,
+          "mark": "",
+          "W1": [
+            "93280.854605747",
+            "93280.854605748"
+          ],
+          "possible_prefixes": [
+            [
+              45,
+              46
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 1105515,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            },
+            {
+              "m": 1105516,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        }
+      ],
+      "excluded_W1_N": [
+        21,
+        57,
+        62,
+        70,
+        71,
+        108,
+        235,
+        266,
+        285,
+        287,
+        813,
+        814,
+        838,
+        845
+      ],
+      "not_excluded_joint_N": [
+        2,
+        6,
+        9,
+        12,
+        35,
+        36,
+        37,
+        56,
+        84,
+        85,
+        130,
+        244,
+        279,
+        307,
+        317,
+        333,
+        355,
+        356,
+        373,
+        880
+      ]
+    },
+    "printed_direct": {
+      "rows": [
+        {
+          "N": 0,
+          "mark": "",
+          "W1": [
+            "9905.002480643",
+            "9905.002480644"
+          ],
+          "possible_prefixes": [
+            [
+              21,
+              25
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 59093,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 2,
+          "mark": "",
+          "W1": [
+            "12977.653929340",
+            "12977.653929341"
+          ],
+          "possible_prefixes": [
+            [
+              23,
+              28
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 84242,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "",
+          "W1": [
+            "14944.490902902",
+            "14944.490902903"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "*",
+          "W1": [
+            "14944.490902902",
+            "14944.490902903"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 9,
+          "mark": "*",
+          "W1": [
+            "15630.485521986",
+            "15630.485521987"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              2
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 105632,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 12,
+          "mark": "",
+          "W1": [
+            "16135.057382444",
+            "16135.057382445"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              22
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 109779,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 21,
+          "mark": "",
+          "W1": [
+            "17271.287709888",
+            "17271.287709889"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            16900,
+            17576
+          ],
+          "energy_candidates": [
+            {
+              "m": 128849,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 35,
+          "mark": "",
+          "W1": [
+            "18704.677429512",
+            "18704.677429513"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 136511,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 36,
+          "mark": "",
+          "W1": [
+            "18801.333657380",
+            "18801.333657381"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 138111,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 37,
+          "mark": "",
+          "W1": [
+            "18897.539547306",
+            "18897.539547307"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 139733,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 56,
+          "mark": "",
+          "W1": [
+            "20670.875168705",
+            "20670.875168706"
+          ],
+          "possible_prefixes": [
+            [
+              27,
+              31
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 153651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 57,
+          "mark": "",
+          "W1": [
+            "20762.358822813",
+            "20762.358822814"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            20752,
+            20772
+          ],
+          "energy_candidates": [
+            {
+              "m": 155867,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 62,
+          "mark": "",
+          "W1": [
+            "21218.086491009",
+            "21218.086491010"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 163536,
+              "weak": 0,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 71,
+          "mark": "",
+          "W1": [
+            "22032.755038012",
+            "22032.755038013"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            22027,
+            22033
+          ],
+          "energy_candidates": [
+            {
+              "m": 165176,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 70,
+          "mark": "",
+          "W1": [
+            "21942.529803447",
+            "21942.529803448"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 179880,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 84,
+          "mark": "",
+          "W1": [
+            "23200.714436929",
+            "23200.714436930"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 180023,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 85,
+          "mark": "",
+          "W1": [
+            "23290.241170451",
+            "23290.241170452"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 181949,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 108,
+          "mark": "",
+          "W1": [
+            "25341.080206627",
+            "25341.080206628"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            25331,
+            25350
+          ],
+          "energy_candidates": [
+            {
+              "m": 200065,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 130,
+          "mark": "",
+          "W1": [
+            "27293.082669406",
+            "27293.082669407"
+          ],
+          "possible_prefixes": [
+            [
+              30,
+              17
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 218024,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 235,
+          "mark": "",
+          "W1": [
+            "36561.649845535",
+            "36561.649845536"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            36547,
+            36562
+          ],
+          "energy_candidates": [
+            {
+              "m": 320798,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 244,
+          "mark": "",
+          "W1": [
+            "37354.453751014",
+            "37354.453751015"
+          ],
+          "possible_prefixes": [
+            [
+              33,
+              37
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 333474,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 279,
+          "mark": "",
+          "W1": [
+            "40436.420444238",
+            "40436.420444239"
+          ],
+          "possible_prefixes": [
+            [
+              34,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 367502,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 285,
+          "mark": "",
+          "W1": [
+            "40964.604628202",
+            "40964.604628203"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            40961,
+            40985
+          ],
+          "energy_candidates": [
+            {
+              "m": 377996,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 287,
+          "mark": "*",
+          "W1": [
+            "41140.657554349",
+            "41140.657554350"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            41127,
+            41153
+          ],
+          "energy_candidates": [
+            {
+              "m": 382239,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 266,
+          "mark": "*",
+          "W1": [
+            "39291.880402005",
+            "39291.880402006"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            38212,
+            39304
+          ],
+          "energy_candidates": [
+            {
+              "m": 383651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 307,
+          "mark": "",
+          "W1": [
+            "42900.975035388",
+            "42900.975035389"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              5
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 396955,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 317,
+          "mark": "",
+          "W1": [
+            "43781.003865502",
+            "43781.003865503"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              30
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 406382,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 333,
+          "mark": "",
+          "W1": [
+            "45188.894588054",
+            "45188.894588055"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              48
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 434969,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 355,
+          "mark": "*",
+          "W1": [
+            "47124.474017980",
+            "47124.474017981"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              21
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 447247,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 356,
+          "mark": "*",
+          "W1": [
+            "47212.448274487",
+            "47212.448274488"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              23
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 448260,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 373,
+          "mark": "",
+          "W1": [
+            "48707.931875953",
+            "48707.931875954"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              45
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 475302,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 813,
+          "mark": "*",
+          "W1": [
+            "87391.896264094",
+            "87391.896264095"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87365,
+            87393
+          ],
+          "energy_candidates": []
+        },
+        {
+          "N": 814,
+          "mark": "*",
+          "W1": [
+            "87479.792552413",
+            "87479.792552414"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87459,
+            87488
+          ],
+          "energy_candidates": [
+            {
+              "m": 1019561,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 838,
+          "mark": "",
+          "W1": [
+            "89589.290223646",
+            "89589.290223647"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1079349,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            },
+            {
+              "m": 1079350,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 845,
+          "mark": "",
+          "W1": [
+            "90204.555767269",
+            "90204.555767270"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1104156,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 880,
+          "mark": "",
+          "W1": [
+            "93280.854590191",
+            "93280.854590192"
+          ],
+          "possible_prefixes": [
+            [
+              45,
+              46
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 1105515,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            },
+            {
+              "m": 1105516,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        }
+      ],
+      "excluded_W1_N": [
+        21,
+        57,
+        62,
+        70,
+        71,
+        108,
+        235,
+        266,
+        285,
+        287,
+        813,
+        814,
+        838,
+        845
+      ],
+      "not_excluded_joint_N": [
+        2,
+        6,
+        9,
+        12,
+        35,
+        36,
+        37,
+        56,
+        84,
+        85,
+        130,
+        244,
+        279,
+        307,
+        317,
+        333,
+        355,
+        356,
+        373,
+        880
+      ]
+    },
+    "equation_105": {
+      "rows": [
+        {
+          "N": 0,
+          "mark": "",
+          "W1": [
+            "9905.002480596",
+            "9905.002480597"
+          ],
+          "possible_prefixes": [
+            [
+              21,
+              25
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 59093,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 2,
+          "mark": "",
+          "W1": [
+            "12977.718674204",
+            "12977.718674205"
+          ],
+          "possible_prefixes": [
+            [
+              23,
+              28
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 84242,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "",
+          "W1": [
+            "14944.582385567",
+            "14944.582385568"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 6,
+          "mark": "*",
+          "W1": [
+            "14944.582385567",
+            "14944.582385568"
+          ],
+          "possible_prefixes": [
+            [
+              24,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 103027,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 9,
+          "mark": "*",
+          "W1": [
+            "15630.582338974",
+            "15630.582338975"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              2
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 105632,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 12,
+          "mark": "",
+          "W1": [
+            "16135.155774202",
+            "16135.155774203"
+          ],
+          "possible_prefixes": [
+            [
+              25,
+              22
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 109779,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 21,
+          "mark": "",
+          "W1": [
+            "17271.382965070",
+            "17271.382965071"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            16900,
+            17576
+          ],
+          "energy_candidates": [
+            {
+              "m": 128849,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 35,
+          "mark": "",
+          "W1": [
+            "18704.760831007",
+            "18704.760831008"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 136511,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 36,
+          "mark": "",
+          "W1": [
+            "18801.416092418",
+            "18801.416092419"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 138111,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 37,
+          "mark": "",
+          "W1": [
+            "18897.621006468",
+            "18897.621006469"
+          ],
+          "possible_prefixes": [
+            [
+              26,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 139733,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 56,
+          "mark": "",
+          "W1": [
+            "20670.936944471",
+            "20670.936944472"
+          ],
+          "possible_prefixes": [
+            [
+              27,
+              31
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 153651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 57,
+          "mark": "",
+          "W1": [
+            "20762.419523904",
+            "20762.419523905"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            20752,
+            20772
+          ],
+          "energy_candidates": [
+            {
+              "m": 155867,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 62,
+          "mark": "",
+          "W1": [
+            "21218.141783341",
+            "21218.141783342"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 163536,
+              "weak": 0,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 71,
+          "mark": "",
+          "W1": [
+            "22032.800476500",
+            "22032.800476501"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            22027,
+            22033
+          ],
+          "energy_candidates": [
+            {
+              "m": 165176,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 70,
+          "mark": "",
+          "W1": [
+            "21942.576342951",
+            "21942.576342952"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            21181,
+            21952
+          ],
+          "energy_candidates": [
+            {
+              "m": 179880,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 84,
+          "mark": "",
+          "W1": [
+            "23200.745458207",
+            "23200.745458208"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              35
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 180023,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 85,
+          "mark": "",
+          "W1": [
+            "23290.271076091",
+            "23290.271076092"
+          ],
+          "possible_prefixes": [
+            [
+              28,
+              36
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 181949,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 108,
+          "mark": "",
+          "W1": [
+            "25341.084279324",
+            "25341.084279325"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            25331,
+            25350
+          ],
+          "energy_candidates": [
+            {
+              "m": 200065,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 130,
+          "mark": "",
+          "W1": [
+            "27293.061829860",
+            "27293.061829861"
+          ],
+          "possible_prefixes": [
+            [
+              30,
+              17
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 218024,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 235,
+          "mark": "",
+          "W1": [
+            "36561.509105459",
+            "36561.509105460"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            36547,
+            36562
+          ],
+          "energy_candidates": [
+            {
+              "m": 320798,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 244,
+          "mark": "",
+          "W1": [
+            "37354.302699303",
+            "37354.302699304"
+          ],
+          "possible_prefixes": [
+            [
+              33,
+              37
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 333474,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 279,
+          "mark": "",
+          "W1": [
+            "40436.229267438",
+            "40436.229267439"
+          ],
+          "possible_prefixes": [
+            [
+              34,
+              33
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 367502,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 285,
+          "mark": "",
+          "W1": [
+            "40964.406569611",
+            "40964.406569612"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            40961,
+            40985
+          ],
+          "energy_candidates": [
+            {
+              "m": 377996,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 287,
+          "mark": "*",
+          "W1": [
+            "41140.457201651",
+            "41140.457201652"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            41127,
+            41153
+          ],
+          "energy_candidates": [
+            {
+              "m": 382239,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 266,
+          "mark": "*",
+          "W1": [
+            "39291.704132799",
+            "39291.704132800"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            38212,
+            39304
+          ],
+          "energy_candidates": [
+            {
+              "m": 383651,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 307,
+          "mark": "",
+          "W1": [
+            "42900.751737178",
+            "42900.751737179"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              5
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 396955,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 317,
+          "mark": "",
+          "W1": [
+            "43780.769091815",
+            "43780.769091816"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              30
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 406382,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 333,
+          "mark": "",
+          "W1": [
+            "45188.641450348",
+            "45188.641450349"
+          ],
+          "possible_prefixes": [
+            [
+              35,
+              48
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 434969,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 355,
+          "mark": "*",
+          "W1": [
+            "47124.195624087",
+            "47124.195624088"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              21
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 447247,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 356,
+          "mark": "*",
+          "W1": [
+            "47212.168732447",
+            "47212.168732448"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              23
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 448260,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 373,
+          "mark": "",
+          "W1": [
+            "48707.632813759",
+            "48707.632813760"
+          ],
+          "possible_prefixes": [
+            [
+              36,
+              45
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 475302,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 1
+            }
+          ]
+        },
+        {
+          "N": 813,
+          "mark": "*",
+          "W1": [
+            "87391.091499505",
+            "87391.091499506"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87365,
+            87393
+          ],
+          "energy_candidates": []
+        },
+        {
+          "N": 814,
+          "mark": "*",
+          "W1": [
+            "87478.986638044",
+            "87478.986638045"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            87459,
+            87488
+          ],
+          "energy_candidates": [
+            {
+              "m": 1019561,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 838,
+          "mark": "",
+          "W1": [
+            "89588.456714267",
+            "89588.456714268"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1079349,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            },
+            {
+              "m": 1079350,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 845,
+          "mark": "",
+          "W1": [
+            "90203.714209248",
+            "90203.714209249"
+          ],
+          "possible_prefixes": [],
+          "excluded_gap": [
+            89116,
+            91125
+          ],
+          "energy_candidates": [
+            {
+              "m": 1104156,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        },
+        {
+          "N": 880,
+          "mark": "",
+          "W1": [
+            "93279.972788358",
+            "93279.972788359"
+          ],
+          "possible_prefixes": [
+            [
+              45,
+              46
+            ]
+          ],
+          "excluded_gap": null,
+          "energy_candidates": [
+            {
+              "m": 1105515,
+              "weak": 1,
+              "strict": 0,
+              "weak_and_relaxed_W1": 1
+            },
+            {
+              "m": 1105516,
+              "weak": 1,
+              "strict": 1,
+              "weak_and_relaxed_W1": 0
+            }
+          ]
+        }
+      ],
+      "excluded_W1_N": [
+        21,
+        57,
+        62,
+        70,
+        71,
+        108,
+        235,
+        266,
+        285,
+        287,
+        813,
+        814,
+        838,
+        845
+      ],
+      "not_excluded_joint_N": [
+        2,
+        6,
+        9,
+        12,
+        35,
+        36,
+        37,
+        56,
+        84,
+        85,
+        130,
+        244,
+        279,
+        307,
+        333,
+        355,
+        356,
+        373,
+        880
+      ]
+    }
+  },
+  "historical": {
+    "H010": {
+      "W1": [
+        "17271.369909976",
+        "17271.369909977"
+      ],
+      "possible_prefixes": [],
+      "excluded_gap": [
+        16900,
+        17576
+      ],
+      "W4": [
+        "0.369909976",
+        "0.369909977"
+      ],
+      "x": [
+        25,
+        40,
+        46,
+        2
+      ],
+      "beta2": -6515,
+      "W4_above_one": false
+    },
+    "H015": {
+      "W1": [
+        "17271.369624095",
+        "17271.369624096"
+      ],
+      "possible_prefixes": [],
+      "excluded_gap": [
+        16900,
+        17576
+      ],
+      "W4": [
+        "0.369624095",
+        "0.369624096"
+      ],
+      "x": [
+        25,
+        40,
+        46,
+        2
+      ],
+      "beta2": -6515,
+      "W4_above_one": false
+    }
+  },
+  "mass_gap_62": {
+    "N": 62,
+    "printed_MeV": "1518.788",
+    "upper_x": [
+      27,
+      38,
+      53,
+      53
+    ],
+    "excluded_m_gap": [
+      163387,
+      164836
+    ],
+    "post_hoc_print_bounds": {
+      "half": {
+        "possible_m": [
+          163536
+        ],
+        "shortfall_MeV": [
+          "1.383236284",
+          "1.383236285"
+        ],
+        "excess_MeV": [
+          "12.072606686",
+          "12.072606687"
+        ]
+      },
+      "full": {
+        "possible_m": [
+          163536
+        ],
+        "shortfall_MeV": [
+          "1.382598038",
+          "1.382598039"
+        ],
+        "excess_MeV": [
+          "12.071967214",
+          "12.071967215"
+        ]
+      }
+    }
+  }
+}

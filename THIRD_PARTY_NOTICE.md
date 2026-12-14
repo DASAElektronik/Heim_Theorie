@@ -11,6 +11,17 @@ Third-party materials are not licensed by this repository's `LICENSE`, `LICENSE-
 - Keep local copies of third-party source material outside Git or in ignored paths.
 - Treat OCR and source-check images as working artifacts, not as redistributable source material.
 
+## Resonance and lifetime references (S012)
+
+The numerical comparisons in `04_reconstruction/alpha_audit/wessel_inputs.json`
+and the associated reports use reference values from Michael Wessel’s
+[reconstruction](https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md#L2665-L2680)
+of Eli Gildish’s 2006 implementation. Wessel specifies attribution and
+non-commercial use for the upstream materials. See the
+[source register for this comparison](03_notes/WESSEL_SOURCES_2026-12-14.md)
+for individual tables, scripts and outputs. The calculations in this
+repository were implemented independently.
+
 ## Current Excluded Areas
 
 - `01_sources/heim_primary/`

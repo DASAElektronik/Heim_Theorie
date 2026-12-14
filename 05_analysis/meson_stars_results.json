@@ -1,0 +1,748 @@
+{
+  "scope": "H004 printed order. Adjacency hypothesis, fixed PDG 1982 controls. H003 grid change only.",
+  "families": {
+    "eta": {
+      "positions": 35,
+      "stars": 8,
+      "kappa": 0
+    },
+    "mu-": {
+      "positions": 1,
+      "stars": 0,
+      "kappa": 1
+    },
+    "K0": {
+      "positions": 12,
+      "stars": 4,
+      "kappa": 1
+    },
+    "K+": {
+      "positions": 12,
+      "stars": 4,
+      "kappa": 1
+    },
+    "pi0": {
+      "positions": 11,
+      "stars": 2,
+      "kappa": 0
+    },
+    "pi+-": {
+      "positions": 14,
+      "stars": 0,
+      "kappa": 0
+    }
+  },
+  "pairs": [
+    {
+      "family": "eta",
+      "positions": [
+        3,
+        4
+      ],
+      "orders": [
+        6,
+        9
+      ],
+      "terms_MeV": [
+        "956.8302",
+        "981.0233"
+      ],
+      "mean_MeV": "968.92675",
+      "mean_interval_MeV": [
+        "968.926700",
+        "968.926800"
+      ],
+      "grid": {
+        "printed_inverses": {
+          "even_orders": [
+            12,
+            18
+          ],
+          "center": {
+            "order": 15,
+            "W1": [
+              "15320.962407569",
+              "15320.962407570"
+            ],
+            "x": [
+              24,
+              38,
+              52,
+              0
+            ],
+            "m": 110397,
+            "beta": [
+              -5195,
+              66,
+              52
+            ]
+          },
+          "center_energy_MeV": [
+            "1025.276478",
+            "1025.276666"
+          ],
+          "minus_print_mean_MeV": [
+            "56.349678",
+            "56.349966"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 12135
+        },
+        "printed_direct": {
+          "even_orders": [
+            12,
+            18
+          ],
+          "center": {
+            "order": 15,
+            "W1": [
+              "15320.962408903",
+              "15320.962408904"
+            ],
+            "x": [
+              24,
+              38,
+              52,
+              0
+            ],
+            "m": 110397,
+            "beta": [
+              -5195,
+              66,
+              52
+            ]
+          },
+          "center_energy_MeV": [
+            "1025.276478",
+            "1025.276666"
+          ],
+          "minus_print_mean_MeV": [
+            "56.349678",
+            "56.349966"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 12135
+        },
+        "equation_105": {
+          "even_orders": [
+            12,
+            18
+          ],
+          "center": {
+            "order": 15,
+            "W1": [
+              "15321.057250569",
+              "15321.057250570"
+            ],
+            "x": [
+              24,
+              38,
+              53,
+              8
+            ],
+            "m": 110458,
+            "beta": [
+              -5195,
+              13,
+              45
+            ]
+          },
+          "center_energy_MeV": [
+            "1025.842996",
+            "1025.843184"
+          ],
+          "minus_print_mean_MeV": [
+            "56.916196",
+            "56.916484"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 12258
+        }
+      }
+    },
+    {
+      "family": "eta",
+      "positions": [
+        23,
+        24
+      ],
+      "orders": [
+        287,
+        266
+      ],
+      "terms_MeV": [
+        "3549.922",
+        "3563.035"
+      ],
+      "mean_MeV": "3556.4785",
+      "mean_interval_MeV": [
+        "3556.47800",
+        "3556.47900"
+      ],
+      "grid": {
+        "printed_inverses": {
+          "even_orders": [
+            574,
+            532
+          ],
+          "center": {
+            "order": 553,
+            "W1": [
+              "40216.332033240",
+              "40216.332033241"
+            ],
+            "x": [
+              34,
+              30,
+              12,
+              3
+            ],
+            "m": 363561,
+            "beta": [
+              29849,
+              822,
+              9
+            ]
+          },
+          "center_energy_MeV": [
+            "3376.455354",
+            "3376.455970"
+          ],
+          "minus_print_mean_MeV": [
+            "-180.023646",
+            "-180.022030"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -38768
+        },
+        "printed_direct": {
+          "even_orders": [
+            574,
+            532
+          ],
+          "center": {
+            "order": 553,
+            "W1": [
+              "40216.332029623",
+              "40216.332029624"
+            ],
+            "x": [
+              34,
+              30,
+              12,
+              3
+            ],
+            "m": 363561,
+            "beta": [
+              29849,
+              822,
+              9
+            ]
+          },
+          "center_energy_MeV": [
+            "3376.455354",
+            "3376.455970"
+          ],
+          "minus_print_mean_MeV": [
+            "-180.023646",
+            "-180.022030"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -38768
+        },
+        "equation_105": {
+          "even_orders": [
+            574,
+            532
+          ],
+          "center": {
+            "order": 553,
+            "W1": [
+              "40216.143719992",
+              "40216.143719993"
+            ],
+            "x": [
+              34,
+              30,
+              12,
+              5
+            ],
+            "m": 363563,
+            "beta": [
+              29849,
+              822,
+              7
+            ]
+          },
+          "center_energy_MeV": [
+            "3376.473928",
+            "3376.474545"
+          ],
+          "minus_print_mean_MeV": [
+            "-180.005072",
+            "-180.003455"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -38766
+        }
+      }
+    },
+    {
+      "family": "eta",
+      "positions": [
+        28,
+        29
+      ],
+      "orders": [
+        355,
+        356
+      ],
+      "terms_MeV": [
+        "4153.663",
+        "4163.071"
+      ],
+      "mean_MeV": "4158.3670",
+      "mean_interval_MeV": [
+        "4158.36650",
+        "4158.36750"
+      ],
+      "grid": {
+        "printed_inverses": {
+          "even_orders": [
+            710,
+            712
+          ],
+          "center": {
+            "order": 711,
+            "W1": [
+              "47168.461218907",
+              "47168.461218908"
+            ],
+            "x": [
+              36,
+              22,
+              28,
+              2
+            ],
+            "m": 447759,
+            "beta": [
+              42861,
+              78,
+              26
+            ]
+          },
+          "center_energy_MeV": [
+            "4158.417082",
+            "4158.417841"
+          ],
+          "minus_print_mean_MeV": [
+            "0.049582",
+            "0.051341"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 11
+        },
+        "printed_direct": {
+          "even_orders": [
+            710,
+            712
+          ],
+          "center": {
+            "order": 711,
+            "W1": [
+              "47168.461213729",
+              "47168.461213730"
+            ],
+            "x": [
+              36,
+              22,
+              28,
+              2
+            ],
+            "m": 447759,
+            "beta": [
+              42861,
+              78,
+              26
+            ]
+          },
+          "center_energy_MeV": [
+            "4158.417082",
+            "4158.417841"
+          ],
+          "minus_print_mean_MeV": [
+            "0.049582",
+            "0.051341"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 11
+        },
+        "equation_105": {
+          "even_orders": [
+            710,
+            712
+          ],
+          "center": {
+            "order": 711,
+            "W1": [
+              "47168.182245764",
+              "47168.182245765"
+            ],
+            "x": [
+              36,
+              22,
+              28,
+              5
+            ],
+            "m": 447762,
+            "beta": [
+              42861,
+              78,
+              23
+            ]
+          },
+          "center_energy_MeV": [
+            "4158.444944",
+            "4158.445703"
+          ],
+          "minus_print_mean_MeV": [
+            "0.077444",
+            "0.079203"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": 12
+        }
+      }
+    },
+    {
+      "family": "eta",
+      "positions": [
+        31,
+        32
+      ],
+      "orders": [
+        813,
+        814
+      ],
+      "terms_MeV": [
+        "9452.464",
+        "9468.845"
+      ],
+      "mean_MeV": "9460.6545",
+      "mean_interval_MeV": [
+        "9460.65400",
+        "9460.65500"
+      ],
+      "grid": {
+        "printed_inverses": {
+          "even_orders": [
+            1626,
+            1628
+          ],
+          "center": {
+            "order": 1627,
+            "W1": [
+              "87435.844428179",
+              "87435.844428180"
+            ],
+            "x": [
+              44,
+              47,
+              42,
+              0
+            ],
+            "m": 1016723,
+            "beta": [
+              49464,
+              1306,
+              42
+            ]
+          },
+          "center_energy_MeV": [
+            "9442.486453",
+            "9442.488174"
+          ],
+          "minus_print_mean_MeV": [
+            "-18.168547",
+            "-18.165826"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -3912
+        },
+        "printed_direct": {
+          "even_orders": [
+            1626,
+            1628
+          ],
+          "center": {
+            "order": 1627,
+            "W1": [
+              "87435.844413940",
+              "87435.844413941"
+            ],
+            "x": [
+              44,
+              47,
+              42,
+              0
+            ],
+            "m": 1016723,
+            "beta": [
+              49464,
+              1306,
+              42
+            ]
+          },
+          "center_energy_MeV": [
+            "9442.486453",
+            "9442.488174"
+          ],
+          "minus_print_mean_MeV": [
+            "-18.168547",
+            "-18.165826"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -3912
+        },
+        "equation_105": {
+          "even_orders": [
+            1626,
+            1628
+          ],
+          "center": {
+            "order": 1627,
+            "W1": [
+              "87435.039074461",
+              "87435.039074462"
+            ],
+            "x": [
+              44,
+              47,
+              42,
+              9
+            ],
+            "m": 1016732,
+            "beta": [
+              49464,
+              1306,
+              33
+            ]
+          },
+          "center_energy_MeV": [
+            "9442.570037",
+            "9442.571759"
+          ],
+          "minus_print_mean_MeV": [
+            "-18.084963",
+            "-18.082241"
+          ],
+          "overlaps_print_mean": false,
+          "twice_m_minus_endpoints": -3815
+        }
+      }
+    },
+    {
+      "family": "K0",
+      "positions": [
+        2,
+        3
+      ],
+      "orders": [
+        22,
+        23
+      ],
+      "terms_MeV": [
+        "1347.255",
+        "1354.072"
+      ],
+      "mean_MeV": "1350.6635",
+      "mean_interval_MeV": [
+        "1350.66300",
+        "1350.66400"
+      ]
+    },
+    {
+      "family": "K0",
+      "positions": [
+        5,
+        6
+      ],
+      "orders": [
+        29,
+        30
+      ],
+      "terms_MeV": [
+        "1417.076",
+        "1431.685"
+      ],
+      "mean_MeV": "1424.3805",
+      "mean_interval_MeV": [
+        "1424.38000",
+        "1424.38100"
+      ]
+    },
+    {
+      "family": "K+",
+      "positions": [
+        4,
+        5
+      ],
+      "orders": [
+        23,
+        24
+      ],
+      "terms_MeV": [
+        "1419.573",
+        "1430.986"
+      ],
+      "mean_MeV": "1425.2795",
+      "mean_interval_MeV": [
+        "1425.27900",
+        "1425.28000"
+      ]
+    },
+    {
+      "family": "K+",
+      "positions": [
+        10,
+        11
+      ],
+      "orders": [
+        116,
+        117
+      ],
+      "terms_MeV": [
+        "2008.041",
+        "2012.455"
+      ],
+      "mean_MeV": "2010.2480",
+      "mean_interval_MeV": [
+        "2010.24750",
+        "2010.24850"
+      ]
+    },
+    {
+      "family": "pi0",
+      "positions": [
+        9,
+        10
+      ],
+      "orders": [
+        598,
+        599
+      ],
+      "terms_MeV": [
+        "4157.434",
+        "4161.781"
+      ],
+      "mean_MeV": "4159.6075",
+      "mean_interval_MeV": [
+        "4159.60700",
+        "4159.60800"
+      ]
+    }
+  ],
+  "other_runs": [],
+  "historical": [
+    {
+      "positions": [
+        2
+      ],
+      "label": "η′(958)",
+      "mass_MeV": "957.57",
+      "error_MeV": "0.25",
+      "table_page": 9,
+      "pdf_page": 30,
+      "terms_MeV": [
+        "956.8302"
+      ],
+      "terms": [
+        "below"
+      ]
+    },
+    {
+      "positions": [
+        3,
+        4
+      ],
+      "label": "S*(975)",
+      "mass_MeV": "975",
+      "error_MeV": "4",
+      "table_page": 9,
+      "pdf_page": 30,
+      "terms_MeV": [
+        "956.8302",
+        "981.0233"
+      ],
+      "terms": [
+        "below",
+        "above"
+      ],
+      "mean": "below",
+      "mean_minus_center_MeV": "-6.07325"
+    },
+    {
+      "positions": [
+        23,
+        24
+      ],
+      "label": "χ(3555)",
+      "mass_MeV": "3555.8",
+      "error_MeV": "0.6",
+      "table_page": 12,
+      "pdf_page": 33,
+      "terms_MeV": [
+        "3549.922",
+        "3563.035"
+      ],
+      "terms": [
+        "below",
+        "above"
+      ],
+      "mean": "above",
+      "mean_minus_center_MeV": "0.67850"
+    },
+    {
+      "positions": [
+        28,
+        29
+      ],
+      "label": "ψ(4160)",
+      "mass_MeV": "4159",
+      "error_MeV": "20",
+      "table_page": 12,
+      "pdf_page": 33,
+      "terms_MeV": [
+        "4153.663",
+        "4163.071"
+      ],
+      "terms": [
+        "inside",
+        "inside"
+      ],
+      "mean": "inside",
+      "mean_minus_center_MeV": "-0.63300"
+    },
+    {
+      "positions": [
+        31,
+        32
+      ],
+      "label": "Υ(9460)",
+      "mass_MeV": "9456",
+      "error_MeV": "10",
+      "table_page": 12,
+      "pdf_page": 33,
+      "terms_MeV": [
+        "9452.464",
+        "9468.845"
+      ],
+      "terms": [
+        "inside",
+        "above"
+      ],
+      "mean": "inside",
+      "mean_minus_center_MeV": "4.65450"
+    }
+  ]
+}

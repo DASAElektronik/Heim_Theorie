@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welche Zustände lässt die Formel zu? · Heims Theorie</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0c2237;--mint:#66dbcc;--gold:#ffce72;--paper:#f6fafb}
+body{margin:0;background:var(--paper);font:17px/1.55 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+h1,h2,p{margin:0}h1,h2{font:normal clamp(40px,4vw,62px)/1.07 Georgia,serif;letter-spacing:-.03em}
+header,.study{background:var(--ink);color:#edf7fb}
+.frame{max-width:1280px;width:89%;margin:auto}
+header .frame,.brand,.controls,nav{display:flex;align-items:center}
+header .frame{min-height:77px;justify-content:space-between;border-bottom:1px solid #315065;gap:14px}
+.brand{font-weight:600;gap:13px;font-size:20px;white-space:nowrap}
+a{color:inherit;text-underline-offset:.25em}nav{gap:26px;font-size:15px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #27a99e;outline-offset:5px}
+.study .frame{display:grid;grid-template-columns:42% 55%;gap:3%;align-items:center;padding:53px 0 46px}
+.intro{color:#c6dbe7;max-width:41ch;margin:21px 0 28px}
+.controls{gap:10px;font-size:18px}.controls label{font-weight:600;margin-right:auto}
+button{color:white;background:none;border:1px solid #7794a7;width:42px;height:42px;cursor:pointer;font-size:22px;border-radius:50%}
+button:disabled{opacity:.35;cursor:default}button:hover:enabled{color:var(--ink);background:var(--mint)}
+input{width:100%;margin:15px 0 19px;accent-color:var(--mint);cursor:pointer}
+.reading{display:grid;grid-template-columns:18px 1fr auto;align-items:center;gap:8px;padding:12px 0;border-top:1px solid #315065}
+.reading i{background:var(--mint);width:10px;height:10px;border-radius:100%}
+.reading:first-child i{border-radius:0;background:var(--gold);transform:rotate(45deg)}
+.reading b{font-size:21px;font-weight:600;font-variant-numeric:tabular-nums}
+.reading small{display:block;color:#aac6d5;font-variant-numeric:tabular-nums;font-size:14px}
+figure{margin:0}figure svg{width:100%;display:block}
+.column{cursor:pointer}.column:hover .band{opacity:.55}
+figcaption{font-size:15px;color:#c5dbe6;text-align:center;margin-top:8px}
+figcaption strong{font-weight:500;color:#fff}
+.note{padding:27px 0;display:grid;grid-template-columns:1fr 1.65fr;gap:5%;border-bottom:1px solid #bfd2dc}
+.note h2{font-size:32px}.note p,.text p{max-width:67ch}
+.text{display:grid;grid-template-columns:1fr 1.65fr;gap:5%;padding:45px 0 20px}
+.text h2{font-size:36px}.text a{color:#006780}
+details{border-top:1px solid #bdd0d9}summary{cursor:pointer;list-style:none;padding:17px 0;display:flex;align-items:baseline;font-size:19px;font-weight:500;gap:18px}
+summary::-webkit-details-marker{display:none}summary span{color:#067970;font:15px Consolas,monospace}
+summary:after{content:"+";font:22px Georgia;margin-left:auto}details[open] summary:after{content:"−"}
+details p{padding:0 10px 24px 37px}
+select{display:block;color:var(--ink);background:white;font:inherit;width:100%;padding:10px 8px;border:1px solid #6c8492;margin:8px 0 16px}
+#rounding{font-variant-numeric:tabular-nums;font-size:clamp(13px,3.8vw,17px)}
+#rounding th:first-child{text-align:left}
+#rounding td:last-child{font-weight:600}
+#rounding .diff{background:#ffedc9;color:#663a00;text-decoration:underline;text-underline-offset:.2em}
+.more{display:flex;align-items:center;gap:9px;cursor:pointer;margin:8px 0 14px}
+#allRows{width:18px;height:18px;flex-shrink:0;margin:0;accent-color:#067970}
+#count{margin:14px 0;font-weight:600}
+table{width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #d5e0e5;padding:6px 12px}
+.text p+details{margin-top:22px}footer{margin-top:45px;padding:26px 0;border-top:1px solid #bfd2dc;font-size:15px}
+@media(max-width:900px){.study .frame,.text,.note{grid-template-columns:1fr;gap:24px}.frame{max-width:680px}.study .frame{padding:32px 0}.intro{max-width:60ch}.text{padding:32px 0 5px}h1{max-width:19ch}figcaption{text-align:left}}
+@media(max-width:560px){body{font-size:16px}header .frame{min-height:64px}.brand{font-size:17px;gap:7px}.brand svg{width:25px}nav{font-size:14px}nav a:first-child{display:none}.reading{font-size:15px}.reading b{font-size:17px}h1{font-size:38px}.text h2,.note h2{font-size:29px}figure svg text{font-size:21px}figure svg{width:106%;margin-left:-3%}summary{font-size:17px;gap:11px}details p{padding-left:29px}th,td{padding:6px 3px}}
+@media print{.controls,nav,input{display:none}header,.study{print-color-adjust:exact}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="frame"><div class="brand"><svg width="32" height="36" viewBox="0 0 40 44" aria-hidden="true"><path d="$logo" fill="none" stroke="#66dbcc" stroke-width="1.8" stroke-linejoin="round"/></svg>Heims Theorie</div>
+<nav><a href="#einordnung">Zur Rechnung</a><a href="#etappen">15 Etappen ↓</a></nav></div></header>
+<main>
+<section class="study"><div class="frame">
+<div><h1>Welche Zustände lässt die Formel zu?</h1>
+<p class="intro">In Band II auf Seite 269 führen zwei Rechenwege zu verschiedenen Grenzen. Wähle die Ladungszahl q und vergleiche, welche ganzen Konfigurationszahlen k jeweils übrig bleiben.</p>
+<div class="controls"><label for="q">Ladungszahl q = <output id="qout" for="q">2</output></label>
+<button id="prev" aria-label="Kleinere Ladungszahl">−</button><button id="next" aria-label="Größere Ladungszahl">+</button></div>
+<input type="range" min="1" max="12" value="2" id="q" step="1">
+<div aria-live="polite" aria-atomic="true">
+<div class="reading"><i></i><div>Gedruckte Schranke<small id="limitB"></small></div><b id="answerB">k = 1</b></div>
+<div class="reading"><i></i><div>Erste Bedingung<small id="limitD"></small></div><b id="answerD">k = 1 bis 8</b></div>
+</div></div>
+<figure><svg id="chart" role="img" aria-labelledby="graphTitle graphDesc" viewBox="0 0 640 426">
+<title id="graphTitle">Konfiguration k über der Ladungszahl q</title>
+<desc id="graphDesc">Gelbe Rauten erfüllen beide Bedingungen, türkisfarbene Punkte allein die erste. Die Tabelle nach der Grafik zeigt die Zahlenwerte.</desc>$plot</svg>
+<figcaption><strong>Rauten</strong> erfüllen beide Bedingungen, <strong>türkisfarbene Kreise</strong> nur die erste.<br>Der weiße Ring markiert Δ⁺⁺ bei q = 2 und k = 2.</figcaption></figure>
+</div></section>
+<div class="frame">
+<aside class="note"><h2>Was bedeutet das für Δ⁺⁺?</h2>
+<p>Das Buch nennt den Zustand (2, 2). Bei q = 2 liegt die gedruckte Grenze für k knapp unter 2. Sie schließt Δ⁺⁺ damit aus. Aus der ersten Bedingung folgen die Werte k = 1 bis 8.</p></aside>
+<section class="text" id="einordnung"><h2>Wo trennen sich die Wege?</h2><div>
+<p>Nach Einsetzen der Potenziale ergibt die erste Bedingung eine obere Grenze für k. Die nächste Zeile kehrt die Ungleichung um. Die anschließend gedruckte Schranke wechselt die Richtung erneut und enthält einen anderen Term. Die Grafik vergleicht den ersten und den letzten Schritt. Keiner für sich entscheidet, welche Teilchen existieren.</p>
+<details><summary>Alle Ladungszahlen vergleichen</summary><table><caption>Anzahl der zulässigen positiven ganzen k</caption><thead><tr><th>q</th><th>Druck</th><th>Erste Bedingung</th></tr></thead><tbody>$table</tbody></table></details>
+<details><summary>Wie weit reicht die Grafik?</summary><p>Gezeigt sind q von 1 bis 12. Für alle ganzen q ab 5 lässt die erste Bedingung mindestens k von 1 bis 5 zu. Die gedruckte Schranke lässt dort kein positives k zu. Der Nachweis verwendet Schranken für alle q ab 5.</p></details>
+<p><a href="$link">Herleitung und Quellen auf GitHub ↗</a></p></div></section>
+<section class="text"><div><h2>Wann wurde gerundet?</h2>
+<p style="margin-top:16px">In J0033 hängt die letzte Stelle vom Rechenweg ab. Vergleiche die vier ϑ-Werte mit der Näherung 1/α′ und den beiden Massenfaktoren aus (4a).</p></div>
+<div><label for="round">Rundung auf acht Nachkommastellen</label>
+<select id="round"><option value="final_only">Nur das Endergebnis</option><option value="eta_only">Zuerst η</option><option value="eta_and_root" selected>Erst η, dann seine Quadratwurzel</option></select>
+<label class="more"><input type="checkbox" id="allRows">Auch η, N₁ und N₂ anzeigen</label>
+<table id="rounding" aria-label="Gedruckte und berechnete Werte aus J0033"><thead><tr><th>Größe</th><th>Druck</th><th>Rechnung</th></tr></thead><tbody id="compare"></tbody></table>
+<p id="count" aria-live="polite"></p>
+<p>Die unterstrichenen Werte weichen ab. Mehrere Größen hängen vom selben η ab. Die Rundungsfolge ist eine nachträgliche Rekonstruktion. Aus den gedruckten Zahlen allein lässt sich der historische Ablauf nicht eindeutig bestimmen.</p></div></section>
+<section class="text" id="etappen"><div><h2>Die ersten 15 Etappen</h2><p>Die Kurzfassungen sind offline lesbar. Die ausführlichen Berichte öffnen auf GitHub.</p></div><div>$chapters</div></section>
+<footer>Heims Theorie · Grundlagenprüfung vom 14. Dezember 2026 · <a href="#q">Zur Auswahl ↑</a></footer>
+</div></main>
+<script>
+const rows=$data;
+const el=id=>document.getElementById(id);
+function choose(value){
+ const q=Math.max(1,Math.min(rows.length,Number(value)));
+ const row=rows[q-1];
+ el('q').value=q;
+ el('qout').value=q;
+ el('prev').disabled=q===1;
+ el('next').disabled=q===rows.length;
+ for(const tag of ['B','D']){
+   const count=row['max_'+tag];
+   el('limit'+tag).textContent='k < '+Number(row[tag][0]).toLocaleString('de-DE',{minimumFractionDigits:6,maximumFractionDigits:6})+' (gerundet)';
+   el('answer'+tag).textContent=count===0?'kein k':count===1?'k = 1':'k = 1 bis '+count;
+ }
+ document.querySelectorAll('.column').forEach(col=>col.querySelector('.band').setAttribute('opacity',Number(col.dataset.q)===q?1:0));
+}
+el('q').addEventListener('input',e=>choose(e.target.value));
+el('prev').onclick=()=>choose(Number(el('q').value)-1);
+el('next').onclick=()=>choose(Number(el('q').value)+1);
+document.querySelectorAll('.column').forEach(col=>col.addEventListener('click',()=>choose(col.dataset.q)));
+choose(2);
+const rounding=$rounding;
+function renderRounding(){
+ const panel=el('compare'), mode=el('round').value;
+ const label={inverse_alpha_prime:'1/α′',mass_alpha_plus:'α₊',mass_alpha_minus:'α₋'};
+ const sub=['₀','₁','₂'], all=el('allRows').checked;
+ const hits=rounding.filter(r=>r[mode]===r.printed).length;
+ panel.replaceChildren();
+ for(const r of rounding.filter(r=>all||r.quantity==='theta'||label[r.quantity])){
+  const tr=panel.insertRow(), th=document.createElement('th');
+  th.scope='row';
+  const symbol={eta:'η',theta:'ϑ',N1:'N₁',N2:'N₂'}[r.quantity];
+  const index=r.quantity.startsWith('N')?'('+r.q+','+r.k+')':r.k?sub[r.q]+sub[r.k]:'';
+  th.textContent=label[r.quantity]||symbol+index;
+  tr.append(th);
+  tr.insertCell().textContent=r.printed.replace('.',',');
+  const cell=tr.insertCell();
+  cell.textContent=r[mode].replace('.',',');
+  if(r[mode]!==r.printed)cell.className='diff';
+ }
+ el('count').textContent='Insgesamt stimmen '+hits+' von '+rounding.length+' Werten überein.'+
+   (all?' Die Indizes stehen in der Reihenfolge (q, k).':' Angezeigt werden sieben der 17 Vergleichswerte.');
+}
+el('allRows').onchange=renderRounding;
+el('round').onchange=renderRounding;
+renderRounding();
+</script>
+</body>
+</html>

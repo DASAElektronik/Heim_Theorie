@@ -1,0 +1,26 @@
+source_id,locator,symbol,mass_mev,h013_symbol,claim_status
+H005,p. 107 e,e,0.51100343,e_-,ambiguous
+H005,p. 107 mu,mu,105.65948493,miu_-,ambiguous
+H005,p. 107 pi+-,pi+-,139.56837088,pi_+-,source_comparison_only
+H005,p. 107 pi0,pi0,134.96004114,pi_0,source_comparison_only
+H005,p. 107 K+-,K+-,493.71425074,KAPPA_+,source_comparison_only
+H005,p. 107 K0,K0,497.72299959,KAPPA_0,source_comparison_only
+H005,p. 107 eta,eta,548.80002432,eta,source_comparison_only
+H005,p. 107 p,p,938.27959246,p,ambiguous
+H005,p. 107 n,n,939.57336128,n,ambiguous
+H005,p. 107 Lambda,Lambda,1115.59979064,LAMBDA,source_comparison_only
+H005,p. 107 Sigma+,Sigma+,1189.37409717,SIGMA_+,source_comparison_only
+H005,p. 107 Sigma0,Sigma0,1192.47794854,SIGMA_0,source_comparison_only
+H005,p. 107 Sigma-,Sigma-,1197.30443002,SIGMA_-,source_comparison_only
+H005,p. 107 Xi0,Xi0,1314.90206200,XI_0,source_comparison_only
+H005,p. 107 Xi-,Xi-,1321.29326013,XI_-,source_comparison_only
+H005,p. 107 Omega-,Omega-,1672.17518902,OMEGA_-,source_comparison_only
+H008,Vergleich!B9,e,0.5109858460605422,,tabellenreproduktion
+H008,Vergleich!B10,mu,105.65584979541082,,tabellenreproduktion
+H008,Vergleich!B15,p,938.24730886972884,,tabellenreproduktion
+H008,Vergleich!B16,n,939.54074048485995,,tabellenreproduktion
+H004,p. 374 N=2,tau,1783.430,,ambiguous
+H004,p. 376 alpha N=6815,W,80810.27,,ambiguous
+H004,p. 376 beta N=6823,W,80815.37,,ambiguous
+H004,p. 376 alpha N=8091,Z,92901.85,,ambiguous
+H004,p. 376 beta N=11366,Z,92901.28,,ambiguous

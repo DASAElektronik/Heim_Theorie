@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heims Theorie · Raum, Grundmuster und Resonanzen</title>
+<style>
+:root{--ink:#122a42;--paper:#f5f8fa;--muted:#4e6478;--rule:#d3dfe6;--sea:#00698b;--sky:#7ee1ff;--night:#0b233d;--serif:Cambria,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;accent-color:var(--sea)}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select,input[type=number]{background:white;border:1px solid #b9cbd6;border-radius:6px;min-height:38px;padding:6px 12px}
+button{font-weight:600}
+button:hover,select:hover{border-color:var(--sea);color:var(--sea);background:#eff9ff}
+button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true],.primary{background:var(--sea);border-color:var(--sea);color:white}
+.primary:hover{background:#00536b;color:white}
+:focus-visible{outline:3px solid #e08c23;outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2{font-family:var(--serif);font-weight:normal;line-height:1.13}
+h1{font-size:clamp(34px,3.55vw,56px);letter-spacing:-.035em}
+h2{font-size:clamp(25px,2.1vw,33px);letter-spacing:-.02em}
+h3{font-size:18px}
+p+p{margin-top:12px}
+small,.small{font-size:14px;color:var(--muted)}
+main,.shell{width:min(1220px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--rule)}
+header .shell,.brand,nav,.line,.seg,.controls,footer .shell{display:flex;align-items:center;gap:12px}
+header .shell{justify-content:space-between;min-height:73px}
+.brand{font:600 24px var(--serif);letter-spacing:-.04em}
+.brand svg{color:var(--sea)}
+nav{gap:26px}
+nav button,.textbtn{min-height:44px;background:transparent;border:0;border-radius:0;color:var(--muted);padding:6px 2px;font-size:15px}
+nav button{min-height:73px;border-bottom:3px solid transparent;padding-top:10px}
+nav button[aria-current=page]{color:var(--sea);border-bottom-color:currentColor}
+nav button:hover,.textbtn:hover{background:transparent}
+.textbtn{display:flex;align-items:center;gap:7px;color:var(--sea)}
+.lead{padding:32px 0 24px}
+.lead p{margin-top:9px;color:var(--muted);font-size:17px}
+.panel{display:grid;grid-template-columns:minmax(0,1.98fr) minmax(332px,1fr);background:white;box-shadow:0 6px 23px #182f4210,0 0 0 1px var(--rule);border-radius:14px;overflow:hidden}
+.plate{color:white;background:radial-gradient(ellipse at 38% 42%,#183f63,transparent 71%),linear-gradient(122deg,#0e2e4d,#071a30);position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.plate:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(#93d9ff30 .8px,transparent 1px) 0 0/19px 19px;mask-image:linear-gradient(transparent,#000 40%,transparent 84%)}
+.plate .small,.plate small{color:#bed3e4}
+.line{justify-content:space-between;flex-wrap:wrap}
+.platehead{padding:21px 26px 0;gap:4px 14px}
+.platehead h2{font-size:24px}
+.zones{display:grid;grid-template-columns:repeat(4,1fr);padding:8px 2%;align-items:stretch}
+.zone,.zone[aria-pressed=true]{color:var(--tint);display:flex;flex-direction:column;align-items:center;font-size:14px;border:0;border-radius:6px;padding:0 0 12px;background:none;font-weight:400}
+.zone:hover,.zone[aria-pressed=true]{color:var(--tint);background:linear-gradient(transparent,#d7f0ff0c 54%,#b1daff14);box-shadow:inset 0 -2px var(--tint)}
+.zone svg{display:block;width:100%;height:auto;max-height:202px;overflow:visible}
+.zone b{font-weight:600;font-size:16px}
+.zone strong{font:26px var(--serif);line-height:1.3;color:white}
+.zone span{color:#bfd1e2}
+.note{padding:15px 25px 19px;min-height:83px;background:#02132540;border-top:1px solid #93bcda44;color:#dfedf7;font-size:15px}
+.note strong{font-weight:600}
+.side{padding:23px 26px 24px;min-width:0}
+.controls{gap:4px}
+.controls input{text-align:center;width:78px;font-size:18px;font-weight:600;padding:3px 4px;appearance:textfield;-moz-appearance:textfield}
+.controls input::-webkit-inner-spin-button{appearance:none}
+.controls button{width:37px;padding:2px;font-size:19px}
+input[type=range]{width:100%;margin:12px 0;height:20px;display:block}
+.seg{gap:6px;flex-wrap:wrap}
+.seg button{font-size:14px;min-height:34px;padding:5px 11px}
+#presets button{flex-grow:1;padding-inline:6px}
+hr{margin:18px 0;border:none;border-top:1px solid var(--rule)}
+.large{font:clamp(29px,2.7vw,41px)/1.22 var(--serif);letter-spacing:-.03em;color:#083b59;margin-bottom:12px}
+.large span{font-size:.57em;letter-spacing:0}
+.result{font-size:15px}
+.result div{display:flex;justify-content:space-between;gap:4px}
+.result dt{color:var(--muted)}
+.result dd{text-align:right;font-weight:600}
+#verdict{font-size:14px;color:#865014;margin-top:3px;min-height:21px}
+select{max-width:100%;min-width:0;padding:6px 8px;font-size:14px}
+.scale{margin-top:15px;gap:6px}
+.block{padding-top:32px}
+.caption{margin-top:7px;color:var(--muted)}
+.legend{display:flex;gap:18px;align-items:center;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.legend i{display:inline-block;width:20px;vertical-align:middle;border-top:3px solid #13799d;margin-right:6px}
+.legend i.dot{border:2px solid #924413;background:#ffbc69;border-radius:50%;width:11px;height:11px}
+#plot{width:100%;position:relative;cursor:crosshair;touch-action:pan-y;user-select:none;display:block}
+#plot svg,#intervals svg{display:block;width:100%;overflow:visible}
+#tip{position:absolute;background:var(--night);color:white;border-radius:6px;padding:6px 12px;pointer-events:none;font-size:14px;box-shadow:0 2px 6px #0001}
+.chart{margin-top:16px;padding:16px 21px;background:white;border-radius:10px;border:1px solid var(--rule)}
+#structure,#eta107a{scroll-margin:12px}
+#boundaryPanel{margin-top:16px;grid-template-columns:1.12fr 1fr}
+#boundaryFigure{padding:21px 16px;justify-content:center}
+#boundaryDots{display:grid;grid-template-columns:1fr 24px 1fr;align-items:center;text-align:center}
+#boundaryDots svg{width:100%;max-width:225px;display:block;margin:auto}
+#boundaryDots strong{font:23px var(--serif)}
+#boundaryDots .arrow{font-size:26px;color:var(--sky)}
+#boundaryFigure figcaption{margin-top:18px;text-align:center}
+#boundaryResults{padding:21px 24px;min-width:0}
+#boundaryResults h3{font:23px var(--serif);margin-bottom:10px}
+#boundaryResults table{border-collapse:collapse;width:100%;font-size:15px}
+#boundaryResults th,#boundaryResults td{text-align:right;border-bottom:1px solid var(--rule);padding:6px 0}
+#boundaryResults th:first-child{text-align:left;font-weight:400}
+#boundaryResults p{margin-top:12px}
+#boundaryResults .line{margin-top:14px}
+@media(max-width:940px){#boundaryPanel{grid-template-columns:1fr}}
+@media(max-width:510px){
+ #boundaryFigure{padding:15px 6px}
+ #boundaryResults{padding:16px 12px}
+ #boundaryResults table{font-size:13px}
+ #boundaryDots strong{font-size:18px}
+ #boundaryDots .arrow{font-size:20px}
+ #boundaryTabs{gap:4px}
+ #boundaryTabs button{font-size:14px;padding-inline:7px}
+}
+#gapTitle{font:23px var(--serif)}
+#gapBody{padding:10px 0 0}
+#gapBody p{max-width:890px}
+.ruler{position:relative;margin:52px 7% 47px;height:21px;border-inline:2px solid #264d66;background:repeating-linear-gradient(120deg,#edf4f8 0 5px,#dce8f0 5px 7px)}
+.ruler span{position:absolute;top:24px;color:var(--muted);font-size:14px}
+.ruler .low{left:0;transform:translateX(-25%)}
+.ruler .high{right:0;transform:translateX(25%)}
+.ruler strong{position:absolute;top:-35px;transform:translateX(-50%);white-space:nowrap;color:#85390b}
+.ruler i{position:absolute;top:-9px;width:3px;height:33px;background:#ae4b0d;transform:translateX(-50%)}
+#gapFoot{padding-top:12px;border-top:1px solid var(--rule);margin-top:16px}
+#gapFoot button{font-size:15px}
+#chartfoot{border-top:1px solid var(--rule);padding-top:10px}
+details{border-block-end:1px solid var(--rule);padding:15px 0}
+details:first-of-type{margin-top:12px;border-top:1px solid var(--rule)}
+summary{font-size:18px;font-weight:600;color:var(--sea)}
+details .inside{padding:15px 0 7px;max-width:900px}
+.math{font:20px/1.48 var(--serif);overflow-wrap:anywhere}
+.steps{padding-left:22px}
+.steps li{margin:11px 0;padding-left:4px}
+#eta114,#stars,#raster,#etaPrime{scroll-margin:12px}
+#primeChart .seg{margin:8px 0}
+#primeChart .plate{margin:16px 0;border-radius:8px}
+#primeValues{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px;padding:18px 8px;text-align:center}
+#primeValues strong{display:block;font:clamp(23px,3vw,32px) var(--serif)}
+#primeValues .exact{color:#7ee1ff}
+#primeValues .miss{color:#ffbc69}
+#primeZones{min-height:0;text-align:center}
+#primePlot{margin:16px 0;border-top:1px solid var(--rule);padding-top:12px}
+#primePlot svg{display:block;width:100%;height:auto}
+#primePoints{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+#primePoints span,#primePoints strong{display:block}
+#primePoints strong{font:clamp(17px,2.4vw,25px) var(--serif)}
+#primePoints .invalid{color:#923b0d}
+#primeStatus{margin-top:12px}
+#primeChart{margin-bottom:12px}
+@media(max-width:510px){
+ #primeChart{padding:10px 6px}
+ #primeChart button{font-size:14px;padding-inline:7px}
+ #primePoints{font-size:14px}
+ #primePoints .small{font-size:12px}
+}
+#fineChart{padding:18px 22px;margin-bottom:12px}
+#fineChart .seg{margin:12px 0}
+#fineTrack{background:var(--night);color:white;margin-block:16px;border-radius:8px;overflow:hidden;padding:15px 0 18px}
+#fineLine{display:block;width:100%;height:auto}
+#finePoints,#fineLabels{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+#finePoints span,#finePoints strong,#fineLabels span{display:block}
+#finePoints strong{font:clamp(17px,2.4vw,27px) var(--serif)}
+#finePoints span,#fineLabels span{font-size:14px;color:#c5dbea}
+#fineLabels b,#finePoints b{font-size:15px}
+#fineLabels div:nth-child(2) b,#finePoints div:nth-child(2) strong{color:#ffbc69}
+#finePoints span{margin-top:5px}
+#finePoints .bad{color:#ffbcab}
+#fineChart figcaption{font-size:15px}
+#fineTally{margin-top:14px}
+@media(max-width:510px){
+ #fineChart{padding:12px 7px}
+ #fineTrack{padding:12px 0}
+ #finePoints span,#fineLabels span{font-size:12px}
+ #finePoints b,#fineLabels b{font-size:13px}
+ #finePoints strong{font-size:15px}
+ #finePoints strong small{display:block;color:white}
+}
+#stars .inside{max-width:950px}
+#starPanel{margin:18px 0 12px}
+#starPanel .line{padding-bottom:10px;border-bottom:1px solid var(--rule)}
+#starPair{max-width:100%}
+#starRail{position:relative;margin:61px 0 25px;height:53px;border-top:2px solid #2c5e70}
+#starRail span{position:absolute;top:-50px;transform:translateX(-50%);white-space:nowrap;font-size:15px;text-align:center;line-height:20px}
+#starRail b{position:absolute;top:-6px;transform:translateX(-50%);width:10px;height:10px;background:#1f5468;border-radius:50%}
+#starRail.spread{margin-top:85px}
+#starRail.spread span{top:-74px}
+#starRail svg{position:absolute;width:100%;height:26px;top:-30px}
+#starRail .mid{color:#8e3f0b;font-weight:bold}
+#starRail b.mid{background:#e87825;border-radius:0;transform:translateX(-50%) rotate(45deg)}
+#starRail i{position:absolute;top:22px;height:16px;background:#b9e8ef;border-inline:2px solid #00698b}
+#starRail i:before{content:"";position:absolute;height:24px;top:-4px;left:50%;border-left:2px solid #00698b}
+#starRail em{position:absolute;transform:translateX(-50%);top:6px;border-left:2px dashed #aa4b0d;height:38px}
+#starRail.compact{height:5px;margin-bottom:12px}
+#starComparison{font-size:16px}
+#starGrid{margin-top:6px}
+#starComparison b{color:#005d78}
+@media(max-width:510px){#starRail span{font-size:13px}#starPanel{padding-inline:7px}}
+#eta114 .line{margin:18px 0 12px}
+#eta114 table{border-collapse:collapse;width:100%;margin-bottom:14px;background:white}
+#eta114 th,#eta114 td{padding:10px 4px;border-block-end:1px solid var(--rule);text-align:center}
+#eta114 th:first-child{text-align:left;padding-left:9px}
+#eta114 thead{background:#e5eff5;color:#244a62}
+#eta114 td{color:var(--muted)}
+#eta114 td.hit{color:#005a71;background:#d6f4f4;font-weight:700}
+#eta114 td:last-child{font-weight:bold;background:#fff2e4;color:#873900}
+#eta114 .small{margin-top:12px}
+@media(max-width:510px){#eta114 table{font-size:14px}#eta114 th:first-child{padding-left:4px}}
+#intervals{max-width:790px;margin:12px 0}
+#spacePic{display:block;width:100%;max-height:485px;flex:1}
+#dimensions{margin:18px 0}
+#dimensions button{flex:1;font-size:16px}
+#axisText{min-height:96px}
+.axiskey{display:flex;gap:17px;flex-wrap:wrap;padding:16px 26px 20px;font-size:14px}
+.axiskey b:before{content:"";display:inline-block;border:2px solid currentColor;width:18px;margin-right:6px;vertical-align:middle}
+#atlas{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(330px,1fr);gap:30px;align-items:start}
+#bars{padding:18px 20px 21px;border-radius:12px;background:white;border:1px solid var(--rule)}
+#bars button{font-size:15px;width:100%;display:grid;grid-template-columns:52px 1fr 96px;align-items:center;gap:6px;border:1px solid transparent;min-height:34px;padding:2px 6px;color:var(--ink);text-align:left;background:none}
+#bars button:hover,#bars button[aria-pressed=true]{background:#e8f4fa;border-color:#94bacc}
+#bars button b{font:20px var(--serif)}
+#bars em{font-style:normal;text-align:right;font-weight:400}
+#bars i{height:10px;background:var(--bar);min-width:2px}
+#bars h3{margin:12px 6px}
+#bars h3:first-child{margin-top:0}
+#identity{position:sticky;top:15px;border-radius:12px;background:white;overflow:hidden;border:1px solid var(--rule)}
+#identity .plate{padding:24px}
+#groundName{font:46px var(--serif)}
+#groundN{display:flex;justify-content:space-around;gap:6px;margin-top:24px}
+#groundN span{display:grid;gap:5px;text-align:center;font-size:17px}
+#groundN b{font:30px var(--serif);color:white}
+#identity .result div{padding:6px 0}
+#identity .primary{margin-top:17px}
+dialog{border:none;border-radius:15px;box-shadow:0 22px 80px #06182833;color:var(--ink);width:min(580px,94%);padding:26px}
+dialog::backdrop{background:#04162999}
+dialog p{margin:16px 0}
+footer{margin-top:40px;border-top:1px solid var(--rule)}
+footer .shell{padding:22px 0 30px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:1030px){
+  .panel{grid-template-columns:minmax(0,1fr) 328px}
+  .side{padding:20px}
+  .zone b{font-size:14px}.zone span{font-size:13px}.zone strong{font-size:23px}
+  .platehead,.note{padding-inline:19px}.platehead{padding-top:18px}.note{font-size:14px}
+  nav{gap:18px}
+}
+@media(max-width:865px){
+  .panel{grid-template-columns:1fr}
+  .platehead{padding:18px 21px 4px}.zone svg{max-height:175px}
+  .side:not(#identity .side){display:grid;grid-template-columns:1fr 1fr;gap:19px}
+  .side>hr{display:none}
+  #atlas{grid-template-columns:minmax(0,1fr) 310px;gap:14px}
+  nav{gap:12px}nav button{font-size:14px}.brand{font-size:21px}
+  .brand svg{width:29px}.brand{gap:7px}
+}
+@media(max-width:730px){
+  header .shell{flex-wrap:wrap;padding-top:10px;gap:0}
+  nav{order:3;justify-content:space-between;width:100%}nav button{min-height:47px}
+  .lead{padding:22px 0 18px}.lead p{font-size:15px}
+  #atlas{display:flex;flex-direction:column-reverse}#identity,#bars{width:100%}
+  #identity{position:static}#bars h3{font-size:16px}
+  .chart{padding:14px 10px}.note{min-height:88px}
+  .block{padding-top:24px}.axiskey{gap:10px}
+}
+@media(max-width:650px){
+  .side:not(#identity .side){display:block}.side>hr{display:block}
+  #axisText{min-height:0}#spacePic{min-height:260px}
+  .zone span{font-size:12px}.zone strong{font-size:20px}
+  #zoneHelp{min-height:82px}
+  .side{padding:17px}
+  .large{font-size:32px}
+  .seg button{padding-inline:9px}
+}
+@media(max-width:510px){
+  nav{gap:6px}nav button{font-size:13px}
+  .zones{grid-template-columns:1fr 1fr;gap:5px;padding:8px 3%}
+  .zone,.zone[aria-pressed=true]{display:grid;grid-template-columns:46% 54%;grid-template-rows:auto auto auto;text-align:left;padding:6px 0;align-content:center}
+  .zone svg{grid-row:1/4;max-height:100px}
+  .zone b{font-size:13px}.zone strong{font-size:19px}
+  .platehead h2{font-size:21px}
+  .platehead,.note{padding-inline:14px}.note{padding-block:11px}
+  .platehead .small{font-size:13px}
+  .caption,body{font-size:15px}
+  .axiskey{font-size:12px;padding:10px 14px}
+  #identity .plate{padding:15px}
+  #presets button{font-size:13px}
+  .legend{gap:9px}.legend,.small{font-size:13px}
+  header button.textbtn{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){.zone svg{transition:transform .18s ease}.zone:hover svg{transform:translateY(-3px)}}
+@media print{body{background:white}header,footer,.controls,#presets,input[type=range],#windows,.textbtn{display:none}.plate{print-color-adjust:exact}.panel,.chart,details{break-inside:avoid}main{width:98%}}
+</style>
+</head>
+<body>
+<header><div class="shell">
+<div class="brand"><svg viewBox="0 0 40 44" width="34" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 2 38 12v20L20 42 2 32V12Z M2 12l18 10 18-10M20 22v20 M2 32l18-10V2M20 22l18 10M11 7l18 10v20M11 37V17L29 7"/></svg>Heims Theorie</div>
+<nav aria-label="Ansichten"><button data-page="raum">Raumidee</button><button data-page="muster">Grundmuster</button><button data-page="eta" aria-current="page">η-Resonanzen</button></nav>
+<button id="source" class="textbtn"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 5Q6 2 1.5 4v12Q6 14 10 17q4-3 8.5-1V4Q14 2 10 5v12"/></svg>Quellen</button>
+</div></header>
+<main>
+<section id="eta">
+<div class="lead">
+<h1>Vier Zonen, eine Masse</h1>
+<p>Wie berechnet Heim die Ruheenergie des η-Mesons? Ändere die Resonanzordnung <i>N</i> und wähle eine Zone.</p>
+</div>
+<div class="panel">
+<figure class="plate">
+<div class="line platehead"><h2 id="plateTitle"></h2><span class="small" id="total"></span></div>
+<div class="zones" id="zones" role="group" aria-label="Vier Zonen, Größen schematisch, Beiträge in Zähleinheiten"></div>
+<figcaption class="note" id="zoneHelp"></figcaption>
+</figure>
+<div class="side">
+<div>
+<div class="line"><label for="order"><b>Ordnung N</b></label><div class="controls"><button id="prev" aria-label="Vorige Ordnung">−</button><input id="order" type="number" min="0" max="2488" step="1" value="6"><button id="next" aria-label="Nächste Ordnung">+</button></div></div>
+<input id="slider" type="range" min="0" max="2488" value="6" aria-label="Resonanzordnung N">
+<div class="seg" id="presets"><button data-n="0">Grundzustand</button><button data-n="6">6</button><button data-n="373">373</button><button data-n="2488">2488</button></div>
+</div>
+<hr>
+<div>
+<div class="small">Berechnete Ruheenergie</div>
+<div id="energy" class="large" aria-live="polite"></div>
+<dl class="result"><div><dt id="printLabel">Buchwert</dt><dd id="print"></dd></div><div><dt>Differenz</dt><dd id="diff"></dd></div></dl>
+<p id="verdict"></p>
+<div class="line scale"><label class="small" for="scale">Skala S</label><select id="scale"><option value="eta_ground">An η(0) kalibriert</option><option value="book">Aus Buchkonstanten</option></select></div>
+</div></div>
+</div>
+<section class="block">
+<div class="line"><h2>Das η-Spektrum</h2><div class="seg" id="windows" aria-label="Bereich im Diagramm"><button data-end="100">N ≤ 100</button><button data-end="880">N ≤ 880</button><button data-end="2488">Alle Ordnungen</button></div></div>
+<p class="caption">Jeder Rechenschritt kann die Zonen neu verteilen. So kann die Energie sogar sinken, wenn N steigt.</p>
+<figure class="chart">
+<div class="line"><span class="small">Energie in MeV</span><div class="legend"><span><i></i>Rechnung</span><span><i class="dot"></i>Buchwerte</span></div></div>
+<div id="plot" role="slider" tabindex="0" aria-label="Ordnung im Spektrum wählen" aria-valuemin="0"><div id="canvas"></div><div hidden id="tip"></div></div>
+<figcaption class="line" id="chartfoot"><label class="small" for="printedOrders">Buchwerte auf S. 372–373</label><select id="printedOrders"></select></figcaption>
+</figure>
+</section>
+<section class="block" id="structure" aria-labelledby="structureTitle">
+<div class="line"><h2 id="structureTitle">Wo die Zonen an Grenzen stoßen</h2>
+<div class="seg"><button data-gap="21">η(21)</button><button data-gap="62">η(62)</button>
+<select id="chooseGap" aria-label="Alle auffälligen Ordnungen"></select></div></div>
+<p class="caption">Bei 14 von 34 verschiedenen η-Ordnungen liegt die benötigte Zahl in einer Lücke. Die Schraffur zeigt den Bereich, den keine ganzzahlige Besetzung unter den geprüften Strukturregeln erreichen kann.</p>
+<figure class="chart">
+<h3 id="gapTitle"></h3><div id="gapBody" aria-live="polite"></div>
+<figcaption class="line" id="gapFoot"><span class="small">Fester Spin und feste Ladung · Bandbreiten ab null zugelassen</span><button id="gapJump">Im Rechner ansehen ↑</button></figcaption>
+</figure>
+</section>
+<section class="block" id="eta107a" aria-labelledby="boundaryTitle">
+<div class="line"><h2 id="boundaryTitle">Was ändert der Umbau der vierten Zone?</h2>
+<div class="seg" id="boundaryTabs" role="group" aria-label="Ordnung für den Umbau wählen"></div></div>
+<p class="caption">Bei fünf Ordnungen erreicht die Bandbreite β₄ den Wert null. Wir prüfen, was ein einmaliger Umbau nach (107a) bei gleicher Ordnung ändern würde. Die ersten beiden Zonen bleiben gleich.</p>
+<div class="panel" id="boundaryPanel">
+<figure class="plate" id="boundaryFigure">
+<div id="boundaryDots"></div>
+<figcaption class="small"><b style="color:#6ae8bf">Zone 3</b> bildet ein Dreieck. <b style="color:#ffbc6b">Zone 4</b> liefert die einzelne Reihe.<br>Jeder Punkt zählt eine Einheit der Summe m.</figcaption>
+</figure>
+<div id="boundaryResults">
+<div aria-live="polite"><h3 id="boundaryName"></h3>
+<table><thead><tr><th scope="col">Größe</th><th scope="col">Vorher</th><th scope="col">Nachher</th></tr></thead>
+<tbody id="boundaryTable"></tbody></table>
+<p id="boundaryMeaning"></p><p id="boundaryDetail" class="small"></p></div>
+<div class="line"><span class="small">Skala aus η(0) · Buch S. 328 und 341</span><button id="boundaryJump">Im Rechner ansehen ↑</button></div>
+</div></div>
+</section>
+<section class="block">
+<h2>Die Rechnung prüfen</h2>
+<p class="caption">Die Bilder veranschaulichen Rechenschritte. Die Vergleichswerte sind Heims Tabellenwerte von 1996. Ein experimenteller Test steht hier aus.</p>
+<details id="work"><summary id="workTitle">Der Rechenweg</summary><div class="inside" id="trace"></div></details>
+<details id="stars"><summary>Warum steht η(6) zweimal im Buch?</summary>
+<div class="inside">
+<p>Heim druckt 956,8302 MeV zuerst ohne Stern und gleich danach mit Stern. Auch der nächste Eintrag η(9) ist markiert. Auf S. 374 verweist Heim auf Mittelwerte. In sechs Listen stehen alle 18 Sternchen paarweise nebeneinander.</p>
+<figure class="chart" id="starPanel">
+<div class="line"><label for="starPair"><b>Zwei markierte Terme und ihr Mittel in MeV</b></label><select id="starPair"></select></div>
+<div aria-live="polite">
+<div id="starRail"></div>
+<figcaption id="starComparison"></figcaption>
+<p id="starGrid" class="small"></p>
+</div></figure>
+<p class="small">Wir mitteln benachbarte Sternwerte in der Reihenfolge des Buches. Die Paarung und die Auswahl der Vergleichswerte aus der Mesonentabelle der Particle Data Group von 1982 sind unsere Lesart. Heim nennt an dieser Stelle keine einzelnen Messwerte. Für K und π ist hier nur das Zahlenmittel dargestellt.</p>
+</div></details>
+<details id="raster"><summary>Was ändert Heims feineres Raster?</summary>
+<div class="inside">
+<p>Band I, Seite 297, schlägt für η einen zusätzlichen Rechenpunkt zwischen je zwei ganzen Ordnungen vor. Wir verdoppeln die Nummern der alten Punkte. So bleibt dazwischen jeweils eine ungerade Nummer r frei.</p>
+<figure id="fineChart" class="chart">
+<div class="line"><label for="fineOrder"><b>Neue Ordnung r zwischen zwei alten Werten</b></label>
+<div class="controls"><button id="fineBack" aria-label="Voriger Zwischenpunkt">−</button>
+<input id="fineOrder" type="number" step="2" min="5" max="4975" value="9">
+<button id="fineNext" aria-label="Nächster Zwischenpunkt">+</button></div></div>
+<input type="range" min="5" max="4975" step="2" value="9" id="fineRange" aria-label="Zwischenpunkt im η-Raster">
+<div class="seg" role="group" aria-label="Beispiele für das feinere Raster">
+<button data-fine="9">Anstieg</button><button data-fine="7">Rückgang</button><button data-fine="15">Mitte von 6 und 9</button><button data-fine="4975">Nullrand</button></div>
+<div class="line small"><span>Berechnete Energie in MeV</span><span>Höhe je Ausschnitt skaliert</span></div>
+<div id="fineTrack"><div id="fineLabels"></div>
+<svg id="fineLine" viewBox="0 0 600 96" aria-hidden="true"></svg>
+<div id="finePoints"></div></div>
+<figcaption id="fineStatus" aria-live="polite"></figcaption>
+</figure>
+<p id="fineTally"></p>
+<p class="small">Eigene Gegenrechnung mit den übrigen Eingaben aus Band II, den gedruckten Kehrwerten und fester η(0)-Skala, vor einem möglichen Umbau. Die kleinste Bandbreite ist das Minimum von β₂, β₃ und β₄. Positive Werte allein belegen keine messbare Resonanz. Die erweiterte Formel (B32) folgt einer anderen Vorschrift.</p>
+</div></details>
+<details id="etaPrime"><summary>Wie kommt Heim bei η′(958) auf die Bandbreite 28?</summary>
+<div class="inside">
+<p>Die erweiterte Rechnung hat eine eigene Nummerierung. Beide Manuskripte geben in Tabelle IV für <strong>N = 144</strong> die theoretische Masse <strong>956,8400 MeV</strong> an. Die Bandbreite K<sub>B</sub> zählt hier mögliche Schritte in der vierten Zone.</p>
+<figure id="primeChart" class="chart">
+<div class="line"><b>Manuskript</b><div class="seg" role="group" aria-label="Manuskript">
+<button data-edition="H013">H013 · J0033</button><button data-edition="H014">H014 · J0032</button></div></div>
+<div class="line"><b>Eingaben</b><div class="seg" role="group" aria-label="Rechenweg">
+<button data-prime="formula">Formel (8c)</button><button data-prime="table_N3">N₃ = 2 aus Tabelle</button><button data-prime="printed">Druckwerte</button></div></div>
+<div class="plate" aria-live="polite">
+<div id="primeValues"><div><small>Bandbreite K<sub>B</sub></small><strong id="primeKB"></strong></div>
+<div><small>Berechnet in MeV</small><strong id="primeMass"></strong></div>
+<div><small>Abweichung in eV</small><strong id="primeDiff"></strong></div></div>
+<div class="note"><span id="primeZones"></span> · K<sub>B</sub> = <span id="primeRule"></span></div></div>
+<p id="primePath"></p>
+<div id="primePlot"><div class="line"><b>Warum ist 144 unterstrichen?</b><span class="small">Massen in MeV · Ausschnitt</span></div>
+<svg id="primeLine" viewBox="0 0 600 87" aria-hidden="true"></svg>
+<div id="primePoints"></div></div>
+<figcaption id="primeStatus"></figcaption>
+</figure>
+<p class="small">Wir vergleichen mit der theoretischen Zahl in Tabelle IV. Eine halbe letzte Stelle entspricht ±50 eV. Die Eingaben selbst sind nur mit begrenzter Genauigkeit überliefert. Die Unterstreichung prüfen wir an der vollständigen Folge und getrennt an den nach (9) zulässigen Vorgängern.</p>
+</div></details>
+<details id="eta114"><summary>Kann ein anderer Spin oder eine andere Ladung die Lücke schließen?</summary>
+<div class="inside">
+<p>Heim lässt in (114) offen, wie sich Spin und Ladung mit der Anregung ändern. Bei η(62) gibt er dafür keine Werte an. Wir probieren zwei Änderungen getrennt aus. Der Rechner oben behält die Grundquantenzahlen.</p>
+<p><strong>Spin.</strong> Setzt man den verdoppelten Spin Q direkt in (110) ein, enthält die Anregung den Faktor 1 − Q. Schon bei Q = 1 verschwindet sie. Bei höheren ganzzahligen Werten wird sie negativ.</p>
+<p><strong>Ladung.</strong> Wir halten den Spin bei null und ändern den Ladungsbetrag q im angeregten Zustand. Wie viele Möglichkeiten bleiben für die Anregung W₁, für die Energie und für beides zugleich?</p>
+<div class="line"><div class="seg" role="group" aria-label="Ordnung für die Ladungsprobe"><button data-probe="62">η(62)</button><button data-probe="21">η(21)</button></div>
+<label class="small">Toleranz <select id="probeWidth"><option value="half">Halbe letzte Stelle</option><option value="full">Ganze letzte Stelle</option></select></label></div>
+<div aria-live="polite">
+<table aria-label="Zahl verbleibender Möglichkeiten je Ladungsbetrag">
+<thead><tr><th scope="col">Ladung</th><th scope="col">W₁</th><th scope="col">Energie</th><th scope="col">Beides</th></tr></thead>
+<tbody id="probeRows"></tbody></table>
+<p id="probeResult"></p>
+</div>
+<p class="small">W₁ zählt Belegungen der ersten drei Zonen mit frei gewähltem Rest von 0 bis 1. Energie und „Beides“ zählen alle vier Zonen. Die Skala folgt aus η(0). Wir erlauben Bandbreiten ab null. Der Randfall q = 3 ist ein zusätzlicher Rechentest. Keine geänderte Ladung ist für diese Zeilen belegt.</p>
+</div></details>
+<details id="rounding"><summary>Können η(6) und η(373) dieselbe Skala haben?</summary>
+<div class="inside">
+<p>Jeder gedruckte Wert lässt ein kleines Intervall für die Skala S zu. Beide Werte sind gemeinsam möglich, wenn sich die beiden Balken überschneiden. Wähle die erlaubte Abweichung vom Druckwert.</p>
+<div class="seg" id="widths" style="margin-top:15px"><button data-band="half" aria-pressed="true">Halbe letzte Stelle</button><button data-band="full" aria-pressed="false">Ganze letzte Stelle</button></div>
+<div id="intervals"></div><p id="overlap"></p>
+<p id="counts"></p></div></details>
+<details><summary>Was passiert an der Obergrenze?</summary><div class="inside"><p id="limitInfo"></p><p>Die Grenze ist eine eigene Rechnung aus (113–113c). Wir runden die maximalen Besetzungen nacheinander ab. Diese Annahme liefert dieselbe Grenzordnung wie auf S. 372.</p><p><button class="primary" data-n="2488">Letzte Ordnung anzeigen</button></p></div></details>
+<details><summary>Was lässt sich daraus schließen?</summary><div class="inside">
+<p>Heim ordnet Teilchen geometrischen Strukturen zu. Hier prüfen wir einen Ausschnitt seines Modells anhand der Druckwerte. Die Anregungsfunktion entstand unter Einbezug bekannter Resonanzen. Die Skala „An η(0) kalibriert“ übernimmt zusätzlich eine Masse aus der Tabelle.</p>
+<p>Wir halten Spin und Ladung im η-Zweig fest. Ihre mögliche Änderung mit N bleibt in (114) offen. <span id="warningCounts"></span> Die Grafik behält alle Ordnungen bei. Ob jede Ordnung einem existierenden Teilchen entspricht, bleibt offen.</p>
+<p id="rootCheck"></p></div></details>
+</section></section>
+<section hidden id="raum">
+<div class="lead"><h1>Sechs Koordinaten für Heims Raum</h1>
+<p>Heim bettet die vierdimensionale Raumzeit in einen sechsdimensionalen Raum ein. Was ändert sich mit jeder weiteren Richtung?</p></div>
+<div class="panel">
+<figure class="plate">
+<div class="line platehead"><h2 id="dimName"></h2><span class="small" id="vertices"></span></div>
+<svg id="spacePic" viewBox="0 0 680 440" role="img" aria-label="Projektion eines mehrdimensionalen Würfels als Denkmodell"></svg>
+<figcaption class="axiskey" id="key"></figcaption>
+</figure>
+<div class="side">
+<div><h2>Dimensionen</h2>
+<div class="seg" id="dimensions"><button data-dim="3">3</button><button data-dim="4">4</button><button data-dim="5">5</button><button data-dim="6">6</button></div>
+<p id="axisText"></p>
+<label for="angle" class="small">Projektion drehen</label><input id="angle" type="range" min="0" max="360" step="0.5" value="97"><button id="rotate" aria-pressed="false">Drehung starten</button></div>
+<hr><div><h3>Wie liest man das Bild?</h3>
+<p>Jede zusätzliche Achse verdoppelt die Ecken. Die neuen Kanten verbinden entsprechende Punkte der beiden Kopien.</p>
+<p class="small">Der Würfel ist eine eigene Zeichenhilfe. Farben kodieren die Richtungen. Die Projektion bildet Heims Metrik und den imaginären Charakter der Zusatzkoordinaten nicht ab.</p></div>
+</div></div>
+<div class="block"><h2>Vom Raum zum Teilchen</h2><div style="max-width:850px"><p class="caption">Heim nimmt eine kleinste Fläche τ an und versucht, Teilchen als geordnete geometrische Strukturen zu beschreiben. Für die Massenrechnung verwendet er ein weiteres, abstraktes Gitter V₆ von Quantenzahlen. Seine Koordinaten bezeichnen Zustände. Sie sind von den Raumkoordinaten x₁ bis x₆ zu unterscheiden.</p>
+<p>Wie aus der Raumidee genau die beobachteten Teilchen folgen sollen, bleibt eine offene Herleitungsfrage. Den gedruckten Zuständen und ihrer Rechnung kann man bereits einzeln nachgehen.</p><p><button class="primary" data-page="muster">Die 25 Grundmuster ansehen →</button></p></div></div>
+</section>
+<section id="muster" hidden>
+<div class="lead"><h1>25 Grundmuster im Vergleich</h1><p>Wähle eine Zeile aus Heims Tabelle auf Seite 372. Die Balken zeigen die gedruckte Ruheenergie bei N = 0 in MeV.</p></div>
+<div id="atlas"><div id="bars"></div>
+<div id="identity"><div class="plate"><div class="line"><h2 id="groundName"></h2><span id="groundE" class="math"></span></div><div class="small">Zonenparameter im Grundzustand</div><div id="groundN"></div></div>
+<div class="side"><dl class="result"><div><dt>B · P · Q · κ</dt><dd id="groundID"></dd></div><div><dt>Ladungszahl</dt><dd id="charge"></dd></div></dl><hr>
+<p>Die vier Zahlen nⱼ geben die gedruckten Zonenparameter an. Heim verschiebt sie um feste Werte Qⱼ. Dadurch können auch negative nⱼ vorkommen.</p>
+<p class="math" id="shift"></p>
+<p class="small">Für das η-Meson kannst du die Resonanzen selbst erkunden. Bei anderen Grundmustern ändern sich die Koeffizienten oder Feldterme.</p>
+<button data-page="eta" data-start="0" class="primary">η im Grundzustand erkunden →</button>
+</div></div></div>
+</section>
+<noscript>Für die interaktiven Grafiken muss JavaScript im Browser aktiviert sein.</noscript>
+</main>
+<footer><div class="shell small"><span>Burkhard Heim · Elementarstrukturen der Materie II · 1996</span><span>Eigene Rekonstruktion vom 14. Dezember 2026</span></div></footer>
+<dialog id="citations" aria-labelledby="dialogTitle">
+<div class="line"><h2 id="dialogTitle">Quellen und Lesart</h2><form method="dialog"><button aria-label="Schließen">×</button></form></div>
+<p>Burkhard Heim, <i>Elementarstrukturen der Materie</i>, Band II, 1996. Alle Seitenzahlen beziehen sich auf die gedruckte Ausgabe.</p>
+<p><b>Raumidee</b> · Vorwort der Herausgeber, S. viii–ix. Die Würfelprojektion ist eine eigene Illustration. Das abstrakte Gitter V₆ wird im Umfeld von (101a) und (102) erläutert.</p>
+<p><b>Grundmuster</b> · S. 277–278 und 372. Die 25 Einträge einschließlich des zusammengefassten π±-Paars sind aus der Tabelle übernommen. Die Balken verwenden eine lineare Skala mit zwei Pixeln Mindestbreite.</p>
+<p><b>η-Rechnung</b> · S. 302, 328–348, 371–374. Gleichungen (98), (105), (107a), (108–114). Die Druckwerte mit Sternchen und das doppelte η(6) bleiben erhalten. S. 374 erwähnt eine Mittelwertbildung. Band I, S. 297, nennt arithmetische Mittel und ein feineres Raster. Die Paarbildung ist eine eigene Prüfung.</p>
+<p class="small">Die offline gespeicherten Werte sind eine eigene Nachrechnung mit festen Annahmen. Die Darstellung enthält keine aktuellen Messdaten. Die Berichte zu den Etappen 59 und 60 dokumentieren die Massenrechnung und die Grenzen der Zonen.</p>
+</dialog>
+<script>
+"use strict";
+const data=/*HEIM_DATA*/null;
+const $=id=>document.getElementById(id);
+const all=s=>Array.from(document.querySelectorAll(s));
+const de=(value,places=0)=>Number(value).toLocaleString("de-DE",{minimumFractionDigits:places,maximumFractionDigits:places});
+const printed=t=>de(t,t.split(".")[1].length);
+const colors=["#7ce4ff","#bcaaff","#6ae8bf","#ffbc6b"];
+const subs=["₁","₂","₃","₄"];
+const clamp=(x,low,high)=>Math.max(low,Math.min(x,high));
+function press(selector,key,value){
+  all(selector).forEach(b=>b.setAttribute("aria-pressed",String(b.dataset[key]===String(value))));
+}
+const line=(x,y,a,b,attrs="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" '+attrs+'/>';
+const circle=(x,y,r,attrs="")=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" '+attrs+'/>';
+const label=(x,y,t,align="middle",color="#50677a")=>'<text x="'+x+'" y="'+y+'" fill="'+color+'" text-anchor="'+align+'" font-size="13">'+t+'</text>';
+const svg=(w,h,body)=>'<svg viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+body+'</svg>';
+let N=6, zone=0, end=100, band="half", dim=6;
+const unit=()=>4*data.scales[$("scale").value];
+const energy=n=>unit()*data.series[n][4];
+const check=n=>data.checks.find(c=>c.N===n);
+const styles=["Kubikzahlen","Quadratzahlen","Ganze Zahlen","Einheiten"];
+const forms=["j³","j²","j","1"];
+const G=([a,b,c,d])=>[(a*(a+1)/2)**2,b*(b+1)*(2*b+1)/6,c*(c+1)/2,d];
+const choices=[$("eta"),$("muster"),$("raum")];
+function page(id){
+  if(id!=="raum")spin(false);
+  choices.forEach(s=>s.hidden=s.id!==id);
+  all("nav button").forEach(b=>{
+    if(b.dataset.page===id)b.setAttribute("aria-current","page");
+    else b.removeAttribute("aria-current");
+  });
+  if(id==="eta"){plot();intervals()}
+  if(id==="raum")project();
+  window.scrollTo(0,0);
+}
+all("[data-page]").forEach(b=>b.onclick=()=>{
+  page(b.dataset.page);
+  if(location.hash!=="#"+b.dataset.page)location.hash=b.dataset.page;
+  if(b.dataset.start!==undefined){end=100;setOrder(+b.dataset.start)}
+});
+$("source").onclick=()=>$("citations").showModal();
+
+// A face is a parallelogram spanned by two projected unit directions.
+function face(start,U,V,k,opacity){
+  const pt=(s,t)=>start.map((p,i)=>+(p+s*U[i]+t*V[i]).toFixed(2));
+  let out='<polygon points="'+[pt(0,0),pt(1,0),pt(1,1),pt(0,1)].join(" ")+'" fill="currentColor" fill-opacity="'+opacity+'" stroke="currentColor" stroke-width="1.5"/>';
+  let d="";
+  for(let i=1;i<k;i++)d+="M"+pt(i/k,0)+"L"+pt(i/k,1)+"M"+pt(0,i/k)+"L"+pt(1,i/k);
+  out+='<path d="'+d+'" stroke="currentColor" fill="none" stroke-opacity=".53" stroke-width="'+(k>16?.55:.85)+'"/>';
+  return out;
+}
+function glyph(i,n){
+  const c=colors[i],id="light"+i;
+  const defs='<defs><radialGradient id="'+id+'"><stop stop-color="'+c+'" stop-opacity=".24"/><stop offset="1" stop-color="'+c+'" stop-opacity="0"/></radialGradient></defs>';
+  let s=defs+'<ellipse cx="92" cy="104" rx="100" ry="92" fill="url(#'+id+')"/>';
+  s+='<g stroke="currentColor" stroke-width=".75" opacity=".3" stroke-dasharray="3 4">'+
+      line(9,148,175,60)+line(9,60,175,148)+line(92,11,92,190)+'</g>';
+  if(n===0){
+    s+=circle(92,104,19,'fill="none" stroke="currentColor" stroke-dasharray="4 4"')+label(92,109,"0","middle",c);
+  }else if(i<2){
+    // Visible subdivisions are illustrative to keep dense grids readable.
+    const k=Math.min(n,Math.max(3,Math.round(1.7*Math.sqrt(n))));
+    const r=(i?49:46)+(i?29:27)*Math.sqrt(n/(i?104:61));
+    const a=.52*r,h=i?0:1.13*r,b=104-h/2,top=[92,b-a],u=[r,a],v=[-r,a];
+    if(!i){
+      s+='<g stroke="currentColor" opacity=".35" stroke-dasharray="3 4">'+line(92,b-a,92,b-a+h)+line(92,b-a+h,92-r,b+h)+line(92,b-a+h,92+r,b+h)+'</g>';
+      s+=face([92-r,b],u,[0,h],k,.20)+face([92+r,b],v,[0,h],k,.075);
+    }
+    s+=face(top,u,v,k,i?.25:.35);
+    for(const [x,y] of [top,[92+r,b],[92-r,b],[92,b+a],...(!i?[[92,b+a+h],[92-r,b+h],[92+r,b+h]]:[])]){
+      s+=circle(x,y,2,'fill="white"');
+    }
+    if(i)s+=line(92-r,b,92+r,b,'stroke="currentColor" opacity=".5" stroke-dasharray="3 3"');
+  }else if(i===2){
+    const r=48+29*Math.sqrt(n/196);
+    s+=line(92-r,104+r*.53,92+r,104-r*.53,'stroke="currentColor" stroke-width="3"');
+    const k=Math.min(n,16);
+    for(let j=0;j<k;j++){
+      const dx=k===1?0:r*(2*j/(k-1)-1), x=92+dx,y=104-dx*.53;
+      s+=circle(x,y,3.8,'fill="currentColor" stroke="#154457" stroke-width="1"')+circle(x-1,y-1,1.4,'fill="white"');
+    }
+  }else{
+    const cols=Math.ceil(Math.sqrt(n)),rows=Math.ceil(n/cols),gap=n>16?19:26;
+    for(let j=0;j<n;j++){
+      const u=j%cols-(cols-1)/2,v=Math.floor(j/cols)-(rows-1)/2;
+      const x=92+(u-v)*gap*.79,y=104+(u+v)*gap*.49;
+      s+=circle(x,y,16,'fill="url(#'+id+')"')+circle(x,y,n>16?5:7,'fill="currentColor"')+circle(x-1.6,y-2,2,'fill="white" opacity=".8"');
+    }
+  }
+  return svg(184,202,s);
+}
+for(let i=0;i<4;i++){
+  const b=document.createElement("button");
+  b.className="zone";b.style.setProperty("--tint",colors[i]);
+  b.onclick=()=>{zone=i;drawZones()};
+  $("zones").append(b);
+}
+function drawZones(){
+  const row=data.series[N], g=G(row), x=row[zone], value=g[zone];
+  $("plateTitle").textContent=N?"η-Meson · N = "+N:"η-Meson · Grundzustand";
+  $("total").textContent="Summe m = "+de(row[4]);
+  all(".zone").forEach((b,i)=>{
+    b.setAttribute("aria-pressed",String(i===zone));
+    b.innerHTML=glyph(i,row[i])+"<b>Zone "+(i+1)+"</b><span>x"+subs[i]+" = "+row[i]+"</span><strong>"+de(g[i])+"</strong>";
+  });
+  const result=x===0?"Kein Beitrag":("Summe von "+forms[zone]+" für j = 1 bis "+x);
+  $("zoneHelp").innerHTML='<strong style="color:'+colors[zone]+'">'+styles[zone]+'</strong> · '+result+
+    " &nbsp;·&nbsp; "+de(value*unit(),5)+" MeV.<br>Die Formen zeigen die Rechenregel. Gitter und Längen sind schematisch.";
+}
+function trace(){
+  const [a,b,c,d,m,w,log]=data.series[N];
+  const r=w-Math.floor(w), g=G(data.series[N]), widths=[a**3-g[1],b*b-g[2],c-d];
+  const cond=Math.min(...widths);
+  const assessment=data.eta107a.some(row=>row.N===N)?"Die vierte Bandbreite ist null. Der Vergleich beim Umbau zeigt, was eine Erhöhung von x₃ um eins bewirken würde.":cond<0?"Mindestens eine Bandbreite ist negativ. Der Rechenwert bleibt für die Prüfung sichtbar.":cond===0?"Eine Bandbreite ist null. Der Sonderfall eines Zonenzusammenbruchs bleibt offen.":"Alle drei Bandbreiten sind positiv.";
+  $("workTitle").textContent="Rechenweg für N = "+N+" · "+(cond<0?"negative Bandbreite":cond===0?"Bandbreite null":"positive Bandbreiten");
+  $("trace").innerHTML="<p>Wir setzen B = P = Q = κ = q = 0, k = 1 und alle Y-Faktoren auf eins. Für diese feste Wahl ist der Feldterm Φ gleich null. Die Größen xⱼ entsprechen hier Heims verschobenen Besetzungen N₍ⱼ₎.</p>"+
+    '<ol class="steps"><li>Die Anregung nach (108–110) ergibt <b>W₁ ≈ '+de(w,8)+"</b>. Für N ≥ 2 gilt f(N) = aN/(N+2) + b√(N(N−2)). Für N = 0 gilt f = 0, für N = 1 gilt f = a/3. Dabei sind a ≈ "+de(data.params.a,8)+" und b ≈ "+de(data.params.b,8)+".</li>"+
+    '<li>Vom Wert W₁ ziehen wir nacheinander die größte passende Kubikzahl, Quadratzahl und ganze Zahl ab.<div class="math">'+de(w,8)+" − "+a+"³ − "+b+"² − "+c+" ≈ "+de(r,8)+"</div></li>"+
+    "<li>Aus dem Rest R wird −3 ln R ≈ "+(log===null?"∞":de(log,6))+". Nach Begrenzung auf "+c+" und Abschneiden der Nachkommastellen bleibt x₄ = "+d+". Die linke Seite von (108) weicht nach diesem Schritt um "+de(Math.exp(-d/3)-r,8)+" von W₁ ab.</li>"+
+    "<li>Nach Abzug der festen Werte (3, 3, 2, 1) lauten die Zonenparameter <b>n = ("+[a-3,b-3,c-2,d-1].join(", ")+")</b>. Die Bandbreiten aus (107a) sind ("+widths.join(", ")+"). "+assessment+"</li>"+
+    "<li>In jede Summe gehen alle Zahlen von 1 bis xⱼ mit der jeweiligen Potenz ein. Die vier Beiträge ergeben nach (98e) und (112)"+
+    '<div class="math">m = '+g.map(v=>de(v)).join(" + ")+" = "+de(m)+"</div>"+
+    '<div class="math">E = 4 S m ≈ '+de(energy(N),7)+" MeV</div></li></ol>"+
+    "<p>Die gewählte Skala S beträgt "+de(unit()*250000,9)+" eV. "+($("scale").value==="eta_ground"?"Sie folgt aus 548,8072 MeV / 236372. Der Vergleich im Grundzustand ist dadurch vorgegeben.":"Sie folgt aus den Buchkonstanten und der in Etappe 57 geprüften Umrechnung.")+"</p>";
+}
+function refresh(){
+  $("order").value=$("slider").value=N;
+  $("prev").disabled=N===0;$("next").disabled=N===data.series.length-1;
+  press("[data-n]","n",N);press("[data-end]","end",end);
+  drawZones();
+  const c=check(N),key=$("scale").value;
+  $("energy").innerHTML=de(energy(N),6)+" <span>MeV</span>";
+  $("printedOrders").value=c?N:"";
+  $("printLabel").textContent="Buchwert"+(c?.mark||"");
+  $("print").textContent=c?printed(c.printed_MeV)+" MeV":"–";
+  const delta=c?Number(c[key].difference_eV):0;
+  $("diff").textContent=c?(delta>0?"+":"")+de(delta,2)+" eV":"–";
+  const ok=c&&c[key].in_half_unit;
+  $("verdict").style.color=c&&!ok?"#905012":"#256475";
+  $("verdict").textContent=!c?(N===2488?"Die Grenzmasse wird separat berechnet.":"Für dieses N fehlt ein Tabellenwert."):(N===0&&key==="eta_ground"?"Kalibrierwert der Skala":(ok?"Innerhalb":"Außerhalb")+" der Druckrundung.");
+  const L=data.limit;
+  $("limitInfo").textContent="Bei N = "+L.N_floor+" beträgt die Energie mit der gewählten Skala "+de(energy(L.N_floor),5)+" MeV. Die maximalen Besetzungen ("+L.top.x.join(", ")+") ergeben dagegen "+de(unit()*L.top.m,5)+" MeV. Heim druckt als Maximum "+printed(L.maximum_check.printed_MeV)+" MeV. Der letzte ganzzahlige Schritt liegt unter dieser Grenze.";
+  if(data.gaps[N])gapView(N);
+  if(data.eta107a.some(row=>row.N===N))showBoundary(N);
+  trace();plot();
+}
+function setOrder(n){
+  if(!Number.isFinite(n))return;
+  N=clamp(Math.round(n),0,data.series.length-1);
+  if(N>end)end=N<=880?880:2488;
+  refresh();
+}
+$("slider").oninput=e=>setOrder(+e.target.value);
+$("order").onchange=e=>setOrder(e.target.value===""?N:+e.target.value);
+$("order").onkeydown=e=>{if(e.key==="Enter")e.target.blur()};
+$("prev").onclick=()=>setOrder(N-1);$("next").onclick=()=>setOrder(N+1);
+all("[data-n]").forEach(b=>b.onclick=()=>{
+  const n=+b.dataset.n;
+  end=n<=100?100:n<=880?880:2488;
+  setOrder(n);if(!b.closest("#presets"))window.scrollTo(0,0);
+});
+$("scale").onchange=refresh;
+all("[data-end]").forEach(b=>b.onclick=()=>{end=+b.dataset.end;setOrder(Math.min(N,end))});
+$("printedOrders").add(new Option("Kein Buchwert für dieses N","",false,false));
+$("printedOrders").options[0].disabled=true;
+for(const [n,t,mark] of data.printed){
+  if(n===6&&mark)continue;
+  $("printedOrders").add(new Option("N = "+n+" · "+printed(t)+" MeV"+(n===6?" (auch *)":mark),n));
+}
+$("printedOrders").onchange=e=>setOrder(+e.target.value);
+
+// Compute the axes in screen units so that labels stay legible on a phone.
+const pad=57,last=16;
+function plot(){
+  const el=$("plot"),w=el.clientWidth;
+  if(!w)return;
+  const h=w<550?210:236,y0=h-31;
+  const bounds=end===100?[400,2000,400]:end===880?[0,12000,3000]:[0,40000,10000];
+  const [lo,hi,step]=bounds;
+  const X=n=>pad+(w-pad-last)*n/end,Y=v=>y0-(v-lo)/(hi-lo)*(y0-23);
+  let grid="",marks="",path="";
+  for(let y=lo;y<=hi;y+=step)grid+=line(pad,Y(y),w-last,Y(y),'stroke="#dce6ec"')+label(pad-9,Y(y)+4,de(y),"end");
+  const divisions=w<550?4:(end===100?10:8);
+  for(let i=0;i<=divisions;i++){
+    const n=Math.round(end*i/divisions);
+    grid+=label(X(n),h-8,n,i===divisions?"end":"middle");
+  }
+  grid+=label(8,h-8,"N","start");
+  for(let n=0;n<=end;n++)path+=(n?"L":"M")+X(n).toFixed(2)+","+Y(energy(n)).toFixed(2);
+  for(const [n,t] of data.printed)if(n<=end)marks+=circle(X(n),Y(+t),w<550?3.6:4.6,'fill="#ffbe67" stroke="#843e16" stroke-width="1.3"');
+  const x=X(N),y=Y(energy(N));
+  const tagX=clamp(x,pad+31,w-46);
+  $("canvas").innerHTML=svg(w,h,grid+'<path d="'+path+'" stroke="#13799d" fill="none" stroke-width="'+(end===100?2:1.3)+'" stroke-linejoin="round"/>'+marks+
+    line(x,21,x,y0,'stroke="#254966" stroke-dasharray="5 4"')+circle(x,y,7.5,'fill="none" stroke="#102c49" stroke-width="2.5"')+
+    '<rect x="'+(tagX-36)+'" width="72" height="21" rx="4" fill="#113958"/>'+label(tagX,15,"N = "+N,"middle","white"));
+  el.setAttribute("aria-valuemax",end);el.setAttribute("aria-valuenow",N);
+  el.setAttribute("aria-valuetext",N+" · "+de(energy(N),5)+" MeV");
+}
+function fromPointer(e){
+  const rect=$("plot").getBoundingClientRect();
+  const n=clamp(Math.round(end*(e.clientX-rect.left-pad)/(rect.width-pad-last)),0,end);
+  const tip=$("tip"),entry=check(n);
+  tip.hidden=false;
+  tip.innerHTML="N = "+n+" · "+de(energy(n),4)+" MeV"+(entry?"<br>Buch "+printed(entry.printed_MeV)+" MeV":"");
+  tip.style.top="28px";
+  tip.style.left=clamp(e.clientX-rect.left+9,0,rect.width-tip.offsetWidth)+"px";
+  return n;
+}
+$("plot").onpointerdown=e=>{if(e.isPrimary)setOrder(fromPointer(e))};
+$("plot").onpointermove=e=>{const n=fromPointer(e);if(e.buttons===1&&e.isPrimary&&n!==N)setOrder(n)};
+$("plot").onpointerleave=$("plot").onpointercancel=()=>$("tip").hidden=true;
+$("plot").onpointerup=e=>{if(e.pointerType!=="mouse")$("tip").hidden=true};
+$("plot").onkeydown=e=>{
+  const target={Home:0,End:end,ArrowLeft:N-1,ArrowRight:N+1,ArrowDown:N-1,ArrowUp:N+1,PageUp:N+10,PageDown:N-10}[e.key];
+  if(target!==undefined){e.preventDefault();setOrder(clamp(target,0,end))}
+};
+// Every point in an open hatched interval is excluded, even after relaxing (107a).
+function ruler([lo,hi],x,places){
+  const pos=100*(x-lo)/(hi-lo);
+  const title=de(x,places);
+  return '<div class="ruler" role="img" aria-label="Ziel '+title+' liegt zwischen '+de(lo)+' und '+de(hi)+'">'+
+    '<span class="low">'+de(lo)+'</span><span class="high">'+de(hi)+'</span>'+
+    '<strong style="left:clamp(34px,'+pos+'%,calc(100% - 34px))">'+title+'</strong>'+
+    '<i style="left:'+pos+'%"></i></div>';
+}
+function gapView(n){
+  $("chooseGap").value=n;
+  press("[data-gap]","gap",n);
+  const bounds=data.gaps[n],w=data.series[n][5];
+  $("gapTitle").textContent="η("+n+") · Der Zielwert W₁ aus Gleichung (108)";
+  let body=ruler(bounds,w,3);
+  if(n===21){
+    body+="<p>Bei höchstens 25 Einheiten in der ersten Zone erreichen die vier Zonen zusammen höchstens "+de(bounds[0])+". Schon 26³ ergibt "+de(bounds[1])+". Der orange Strich liegt dazwischen. Die gedruckte Energie lässt sich an η(0) kalibriert treffen, während die Besetzung die Strukturregel verletzt.</p>";
+  }else{
+    body+="<p>Die vorgegebene Anregung verlangt W₁ ≈ "+de(w,3)+". Selbst wenn der letzte Term jeden Wert zwischen 0 und 1 annehmen dürfte, bliebe dieser Zwischenraum unerreichbar.</p>";
+  }
+  if(n===62){
+    const row=data.massGap,check=row.post_hoc_print_bounds.half;
+    body+='<hr><h3 class="math">Zweite Prüfung · Die Summe m aus der gedruckten Energie</h3>'+
+      ruler(row.excluded_m_gap,check.possible_m[0],0)+
+      '<p>Auch ohne (108) bleibt eine Lücke. Aus den gedruckten Energien für η(0) und η(62) folgt bei üblicher Rundung nur m = '+de(check.possible_m[0])+
+      '. Bei höchstens 27 Einheiten in Zone 1 ist m höchstens '+de(row.excluded_m_gap[0])+'. Ab 28 ist m mindestens '+de(row.excluded_m_gap[1])+'. Der Energieabstand beträgt selbst bei günstiger Rundung mehr als 1,38 MeV.</p>';
+  }
+  $("gapBody").innerHTML=body;
+  $("gapJump").textContent="N = "+n+" im Rechner ansehen ↑";
+}
+for(const n of Object.keys(data.gaps))$("chooseGap").add(new Option("N = "+n,n));
+all("[data-gap]").forEach(b=>b.onclick=()=>setOrder(+b.dataset.gap));
+$("chooseGap").onchange=e=>setOrder(+e.target.value);
+$("gapJump").onclick=()=>{setOrder(+$("chooseGap").value);$("eta").scrollIntoView()};
+gapView(21);
+
+function triangle(state,after){
+  const [, ,w,d]=state.x;
+  const [,,g3]=G(state.x);
+  const t=Math.max(2,w+(after?0:1)),pitch=Math.min(34,171/t);
+  const r=pitch*.31;
+  let dots="";
+  for(let row=1;row<=w;row++){
+    for(let i=0;i<row;i++){
+      const extra=after&&row===w&&i===w-1;
+      const x=110+pitch*(i-(row-1)/2),y=100+pitch*(row-(t+1)/2)*.86;
+      dots+=circle(x,y,r,'fill="'+(extra?"white":colors[2])+'"');
+      if(extra){
+        dots+=circle(x,y,r+3,'fill="none" stroke="'+colors[2]+'" stroke-width="1.5"')+
+          line(x-r*.55,y,x+r*.55,y,'stroke="#0b233d" stroke-width="2.4"')+
+          line(x,y-r*.55,x,y+r*.55,'stroke="#0b233d" stroke-width="2.4"');
+      }
+    }
+  }
+  if(!w)dots+='<text x="110" y="106" text-anchor="middle" fill="#bed3e4" font-size="21">Leer</text>';
+  if(!after&&w){
+    dots+=line(22,100+pitch*(w-t/2)*.86,198,100+pitch*(w-t/2)*.86,'stroke="#5c7890" stroke-dasharray="3 4"');
+    for(let i=0;i<d;i++)dots+=circle(110+pitch*(i-(d-1)/2),100+pitch*(w+1-(t+1)/2)*.86,r,'fill="'+colors[3]+'"');
+  }
+  return '<div><b>'+(after?"Nachher":"Vorher")+'</b>'+svg(220,200,dots)+
+    '<strong><span style="color:'+colors[2]+'">'+g3+'</span> + <span style="color:'+colors[3]+'">'+d+'</span> = '+(g3+d)+'</strong></div>';
+}
+function showBoundary(n){
+  const row=data.eta107a.find(c=>c.N===n),before=row.selected,after=row.reset.after;
+  const w=before.x[2];
+  press("[data-boundary]","boundary",n);
+  $("boundaryDots").innerHTML=triangle(before,false)+'<span class="arrow" aria-hidden="true">→</span>'+triangle(after,true);
+  $("boundaryName").textContent="Buchwert η("+n+")"+row.mark+" · "+printed(row.printed_MeV)+"\u00a0MeV";
+  const values=[
+    ["Zonen (x₃, x₄)",v=>"("+v.x.slice(2).join(", ")+")"],
+    ["Bandbreite β₄",v=>v.beta[2]],
+    ["Summe m",v=>de(v.m)],
+    ["Rest in (108)",v=>"+"+de(v.residual_108[0],5)]
+  ];
+  $("boundaryTable").innerHTML=values.map(([name,fmt])=>'<tr><th scope="row">'+name+'</th><td>'+fmt(before)+'</td><td>'+fmt(after)+'</td></tr>').join("");
+  const message=w?"Die neue Reihe braucht "+(w+1)+" Einheiten. Zone 4 liefert "+(w===1?"nur eine":"nur "+w)+".":
+    "Beide Zonen sind leer. Es fehlt ein Vorgänger mit β₄ = 1 bei gleichem x₃. Das Bild zeigt nur die formale Ersetzung.";
+  $("boundaryMeaning").textContent=message+" Die Summe wächst um eins, die Energie um "+de(data.stepKeV,4)+" keV.";
+  $("boundaryDetail").textContent="Der Rest ist die linke Seite von (108) minus W₁. Er wächst beim Umbau. Auch die Energie liegt danach außerhalb der Drucktoleranz."+(row.mark?" Das Sternchen verweist auf Heims Mittelwerthinweis.":"");
+  $("boundaryJump").onclick=()=>{setOrder(n);$("eta").scrollIntoView()};
+}
+for(const row of data.eta107a){
+  const button=document.createElement("button");
+  button.dataset.boundary=row.N;
+  button.textContent="η("+row.N+")"+row.mark;
+  button.onclick=()=>setOrder(row.N);
+  $("boundaryTabs").append(button);
+}
+showBoundary(130);
+
+const familyName={eta:"η",K0:"K⁰","K+":"K⁺",pi0:"π⁰"};
+for(const [i,pair] of data.stars.pairs.entries()){
+  const names=pair.orders.map(n=>familyName[pair.family]+"("+n+")*");
+  $("starPair").add(new Option(names.join(" und "),i));
+}
+function starView(){
+  const pair=data.stars.pairs[+$("starPair").value];
+  const [a,b]=pair.terms_MeV.map(Number),mean=Number(pair.mean_MeV);
+  const ref=pair.family==="eta"?data.stars.historical.find(r=>r.positions[0]===pair.positions[0]):null;
+  const mass=Number(ref?.mass_MeV),error=Number(ref?.error_MeV);
+  const lo=ref?Math.min(a,mass-error):a,hi=ref?Math.max(b,mass+error):b;
+  const pos=x=>10+80*(x-lo)/(hi-lo);
+  const rail=$("starRail");
+  rail.classList.toggle("compact",!ref);
+  const spread=pos(mean)-pos(a)<28;
+  rail.classList.toggle("spread",spread);
+  const tag=(x,title,t,side)=>{
+    const anchor=spread?({left:14,right:86,mid:pos(mean)})[side]:x;
+    return '<span class="'+side+'" style="left:'+anchor+'%">'+title+"<br>"+printed(t)+'</span>'+
+      '<b aria-hidden="true" class="'+side+'" style="left:'+x+'%"></b>';
+  };
+  let body=tag(pos(a),"N = "+pair.orders[0]+" *",pair.terms_MeV[0],"left")+
+           tag(pos(mean),"Mittel",pair.mean_MeV,"mid")+
+           tag(pos(b),"N = "+pair.orders[1]+" *",pair.terms_MeV[1],"right");
+  if(spread){
+    body+='<svg aria-hidden="true" viewBox="0 0 100 26" preserveAspectRatio="none">'+
+      [a,mean,b].map((x,i)=>line([14,pos(mean),86][i],0,pos(x),26,'stroke="#718695" vector-effect="non-scaling-stroke"')).join("")+'</svg>';
+  }
+  if(ref){
+    body+='<i style="left:'+pos(mass-error)+'%;width:'+(pos(mass+error)-pos(mass-error))+'%"></i>'+
+          '<em style="left:'+pos(mean)+'%"></em>';
+    const status={inside:"innerhalb",below:"unterhalb",above:"oberhalb"}[ref.mean];
+    $("starComparison").innerHTML="<b>PDG 1982 · "+ref.label+" · "+de(mass,ref.mass_MeV.split(".")[1]?.length||0)+" ± "+de(error,ref.error_MeV.split(".")[1]?.length||0)+" MeV</b><br>Das arithmetische Mittel liegt "+status+" des blau markierten Bereichs.";
+    const grid=pair.grid.printed_inverses.center;
+    const warning=Math.min(...grid.beta)<0?" Die Belegung verletzt eine Bandbreitenbedingung.":"";
+    $("starGrid").textContent="Im feineren Raster aus Band I liegt die Mitte der Ordnungen bei N′ = "+grid.order+". Mit den übrigen Eingaben aus Band II folgen dort rechnerisch "+de(grid.m*data.scales.eta_ground*4,4)+" MeV bei Kalibrierung an η(0)."+warning;
+  }else{
+    $("starComparison").textContent="Die beiden Sternwerte stehen in der Liste für "+familyName[pair.family]+" an Position "+pair.positions.join(" und ")+".";
+    $("starGrid").textContent=pair.family==="pi0"?"Für π⁰ gilt wie für η die Doublettziffer κ = 0.":"Bei K ist die Doublettziffer κ = 1. Heims Rastervorschlag für κ = 0 erklärt diese Sterne allein nicht.";
+  }
+  rail.innerHTML=body;
+}
+$("starPair").onchange=starView;
+starView();
+const fineLast=2*data.refined.odd.length+3;
+function fineView(value){
+  const r=clamp(2*Math.round((Number(value)-1)/2)+1,5,fineLast);
+  $("fineOrder").value=$("fineRange").value=r;
+  $("fineBack").disabled=r===5;
+  $("fineNext").disabled=r===fineLast;
+  press("[data-fine]","fine",r);
+  const rows=[data.series[(r-1)/2],data.refined.odd[(r-5)/2],data.series[(r+1)/2]];
+  const sums=rows.map(G);
+  const masses=sums.map(parts=>parts.reduce((s,n)=>s+n,0));
+  const widths=rows.map(([u,v,w,d],i)=>Math.min(u**3-sums[i][1],v**2-sums[i][2],w-d));
+  const base=Math.min(...masses),delta=Math.max(...masses)-base;
+  const y=masses.map(m=>delta?79-62*(m-base)/delta:48);
+  $("fineLabels").innerHTML=rows.map((_,i)=>'<div><b>r = '+(r+i-1)+'</b><span>'+
+    (i===1?"neu":"alt · N = "+(r+i-1)/2)+'</span></div>').join("");
+  $("fineLine").innerHTML=[0,1,2].map(i=>line(100+200*i,5,100+200*i,91,'stroke="#456580" stroke-dasharray="3 5"')).join("")+
+    line(100,y[0],300,y[1],'stroke="#83d7ed" stroke-width="2.5"')+
+    line(300,y[1],500,y[2],'stroke="#83d7ed" stroke-width="2.5"')+
+    y.map((v,i)=>circle(100+200*i,v,i===1?9:6,'fill="'+(i===1?"#ffbc69":"#aff2ff")+'"')).join("");
+  $("finePoints").innerHTML=masses.map((m,i)=>'<div><strong>'+de(m*data.scales.eta_ground*4,2)+'</strong><span>Min. β</span><b class="'+
+    (widths[i]<=0?"bad":"")+'">'+de(widths[i])+'</b></div>').join("");
+  const ok=widths.every(w=>w>0),rising=masses[0]<masses[1]&&masses[1]<masses[2];
+  const msg=widths.map((w,i)=>w<=0?"r = "+(r+i-1)+(w<0?" (negativ)":" (null)"):"").filter(Boolean);
+  $("fineStatus").textContent=(rising?"Die drei Energien steigen. ":"Die drei Energien steigen nicht durchgehend. ")+
+    (ok?"Alle Bandbreiten sind positiv. Hier folgt der Anstieg bereits aus der Zonenrechnung.":
+    "Die Bedingung durchweg positiver Bandbreiten scheitert bei "+msg.join(", ")+".");
+}
+const counts=data.refined.counts,triples=data.refined.triples;
+$("fineTally").textContent="Von "+de(counts.total)+" neuen Punkten haben "+de(counts.positive)+" durchweg positive Bandbreiten. Bei "+
+  de(counts.zero)+" liegt das Minimum bei null, bei "+de(counts.negative)+" darunter. In "+de(triples.all_positive)+
+  " Fällen sind auch beide Nachbarn durchweg positiv. In allen "+de(triples.strictly_rising)+" steigt die Energie.";
+$("fineRange").oninput=e=>fineView(e.target.value);
+$("fineOrder").onchange=e=>fineView(e.target.value||$("fineRange").value);
+$("fineBack").onclick=()=>fineView(+$("fineRange").value-2);
+$("fineNext").onclick=()=>fineView(+$("fineRange").value+2);
+all("[data-fine]").forEach(b=>b.onclick=()=>fineView(b.dataset.fine));
+fineView(9);
+let probeOrder=62;
+function showProbe(){
+  const width=$("probeWidth").value;
+  press("[data-probe]","probe",probeOrder);
+  const rows=data.eta114.charge.map(row=>{
+    const counts=row.orders.find(o=>o.N===probeOrder)[width];
+    const cells=[counts.W1_triples,counts.energy_tuples,counts.joint_tuples];
+    return '<tr><th scope="row">q = '+row.q+(row.q===3?" · Rand":"")+'</th>'+
+      cells.map(t=>'<td class="'+(t?"hit":"")+'">'+t+'</td>').join("")+'</tr>';
+  });
+  $("probeRows").innerHTML=rows.join("");
+  const message=probeOrder===21
+    ?"Bei q = 0 passt die Energie allein. Bei q = 2 oder 3 bleibt nur die Bedingung für W₁ erfüllbar, wenn wir den Rest frei wählen."
+    :width==="full"
+      ?"Bei q = 2 passt jetzt eine Belegung zur Energie. Der Zielwert W₁ liegt aber weiter in einer Lücke."
+      :"Nur im Randfall q = 3 bleiben zwei Möglichkeiten für W₁. Die Energie scheitert bei allen vier Ladungsbeträgen.";
+  let explanation=message;
+  if(probeOrder===62 && width==="full"){
+    const q2=data.eta114.charge.find(row=>row.q===2).orders.find(o=>o.N===62);
+    const [lo,hi]=q2.full.open_W1_gap;
+    explanation+=" Er beträgt "+de(q2.W1[0],3)+" und liegt zwischen "+de(lo,3)+" und "+de(hi,3)+".";
+  }
+  $("probeResult").textContent="η("+probeOrder+") · "+explanation+" Keine Belegung erfüllt beide Bedingungen.";
+}
+all("[data-probe]").forEach(b=>b.onclick=()=>{probeOrder=Number(b.dataset.probe);showProbe()});
+$("probeWidth").onchange=showProbe;
+showProbe();
+function intervals(){
+  const el=$("intervals"),w=el.clientWidth;
+  if(!w)return;
+  const ranges=[6,373].map(n=>check(n)[band].S_eV.map(x=>(Number(x)-2321.794)*1e6));
+  const X=r=>66+(w-87)*(r+250)/1500;
+  const a=Math.max(...ranges.map(r=>r[0])),b=Math.min(...ranges.map(r=>r[1]));
+  let s="";
+  for(const tick of [-250,0,500,1000,1250]){
+    s+=line(X(tick),8,X(tick),95,'stroke="#d0dce5"')+label(X(tick),116,tick);
+  }
+  ranges.forEach(([l,r],i)=>{
+    const y=30+46*i;
+    s+=label(1,y+4,i?"η(373)":"η(6)","start")+line(X(l),y,X(r),y,'stroke="'+(i?"#5c4db3":"#007694")+'" stroke-width="19"');
+  });
+  if(a<=b)s+='<rect x="'+X(a)+'" width="'+(X(b)-X(a))+'" y="12" height="82" fill="#68d9a3" fill-opacity=".52" stroke="#18654b"/>';
+  el.innerHTML=svg(w,128,s)+'<small>Skala S als Abstand von 2.321,794 eV in Mikroelektronenvolt (µeV)</small>';
+  $("overlap").textContent=a<=b?"Die Bereiche überlappen sich um "+de(b-a,4)+" µeV. Die breitere Toleranz ist eine Zusatzannahme.":"Zwischen den Bereichen fehlen "+de(a-b,4)+" µeV. Bei üblicher Rundung kann dieselbe Skala beide gedruckten Werte nicht erzeugen.";
+  $("counts").textContent="Einzeln sind "+data.summary[band]+" von "+data.summary.positions+" Tabelleneinträgen mit dem Bereich der η-Grundmasse vereinbar. Für jeden Eintrag darf sich S dabei innerhalb dieses Bereichs ändern. N = 6 kommt zweimal vor, einmal mit Sternchen.";
+}
+$("rounding").ontoggle=intervals;
+all("[data-band]").forEach(b=>b.onclick=()=>{band=b.dataset.band;press("[data-band]","band",band);intervals()});
+$("warningCounts").textContent="Bei "+data.summary.negative_bandwidth_N.length+" der "+data.summary.unique_N+" verschiedenen gedruckten Resonanzordnungen fällt mindestens eine Bandbreite negativ aus. Bei "+data.summary.zero_minimum_N.length+" weiteren beträgt das Minimum null.";
+$("rootCheck").textContent="Die Rechnung verwendet die Kehrwerte des auf S. 302 gedruckten inversen Kopplungspaares. Wenn man stattdessen (105) löst, sind bei halber Stelle nur "+data.roots.half+" von 35 Einträgen einzeln mit der η-Grundmasse vereinbar. Das direkte Druckpaar liefert dieselben Zonen wie das inverse Druckpaar.";
+
+// Orthogonal projection of an abstract d-cube, with planar rotations before projection.
+function project(){
+  const phi=Number($("angle").value)*Math.PI/180;
+  const pts=[],n=2**dim, axes=[colors[0],colors[0],colors[0],colors[1],colors[2],colors[3]];
+  for(let i=0;i<n;++i){
+    const v=Array.from({length:dim},(_,j)=>i&(1<<j)?1:-1);
+    function rotate(j,k,t){
+      const a=v[j],b=v[k];
+      v[j]=a*Math.cos(t)-b*Math.sin(t);
+      v[k]=a*Math.sin(t)+b*Math.cos(t);
+    }
+    for(let j=dim-1;j>=3;--j)rotate(j,(j+1)%3,.19*j+phi*(j%2?1:-1));
+    rotate(0,2,.25+phi);rotate(1,2,-.55);rotate(0,1,-.14);
+    pts.push(v);
+  }
+  const scale=Math.min(300/Math.max(...pts.map(v=>Math.abs(v[0]))),196/Math.max(...pts.map(v=>Math.abs(v[1]))));
+  const xy=pts.map(([x,y])=>[340+scale*x,220+scale*y]);
+  let s="";
+  for(let j=0;j<dim;j++){
+    for(let i=0;i<n;i++)if(!(i&(1<<j))){
+      const m=i|(1<<j);
+      const opacity=clamp(.65+(pts[i][2]+pts[m][2])*.1,.28,1);
+      s+=line(...xy[i],...xy[m],'stroke="'+axes[j]+'" stroke-width="'+(dim<5?2.7:1.9)+'" opacity="'+opacity+'"');
+    }
+  }
+  for(const p of xy)s+=circle(...p,dim<5?4.7:3.3,'fill="#f3faff" stroke="#264867" stroke-width="1"');
+  $("spacePic").innerHTML=s;
+  $("dimName").textContent=dim+"-dimensionaler Würfel";
+  $("vertices").textContent=n+" Ecken · "+n*dim/2+" Kanten";
+  $("axisText").textContent=[
+    "Die drei Raumachsen x₁, x₂ und x₃ bilden einen Würfel. Schon hier reduziert der Bildschirm die Zahl der sichtbaren Dimensionen auf zwei.",
+    "Mit x₄ kommt die Zeit zur Beschreibung hinzu. Die violetten Kanten zeigen die zusätzliche Richtung in unserem Schema.",
+    "Die fünfte Koordinate x₅ ist die erste der beiden imaginären Zusatzkoordinaten, die Heim für sein Modell annimmt.",
+    "Heim ergänzt die Raumzeit um die beiden imaginären Koordinaten x₅ und x₆. Probiere den Wechsel von vier auf sechs Dimensionen."
+  ][dim-3];
+  $("key").innerHTML=["Raum x₁–x₃","Zeit x₄","x₅","x₆"].slice(0,dim-2).map((t,i)=>'<b style="color:'+colors[i]+'">'+t+'</b>').join("");
+  press("[data-dim]","dim",dim);
+}
+all("[data-dim]").forEach(b=>b.onclick=()=>{dim=+b.dataset.dim;project()});
+let frame=0;
+function spin(start){
+  cancelAnimationFrame(frame);frame=0;
+  $("rotate").textContent=start?"Drehung anhalten":"Drehung starten";
+  $("rotate").setAttribute("aria-pressed",String(start));
+  if(!start)return;
+  const base=Number($("angle").value),begin=performance.now();
+  function turn(now){
+    const angle=Math.round((base+(now-begin)*.012)*2)/2%360;
+    if(angle!==Number($("angle").value)){$("angle").value=angle;project()}
+    frame=requestAnimationFrame(turn);
+  }
+  frame=requestAnimationFrame(turn);
+}
+$("rotate").onclick=()=>spin(!frame);
+$("angle").oninput=()=>{spin(false);project()};
+document.addEventListener("visibilitychange",()=>{if(document.hidden)spin(false)});
+function symbol(s){
+  const names={eta:"η",e0:"e₀",mu:"μ",pi:"π",Lambda:"Λ",Omega:"Ω",Xi:"Ξ",Sigma:"Σ",Delta:"Δ"};
+  return s.replace(/eta|e0|mu|pi|Lambda|Omega|Xi|Sigma|Delta/g,k=>names[k])
+          .replace("+-","±").replaceAll("+","⁺").replaceAll("-","⁻").replaceAll("0","⁰");
+}
+function ground(i){
+  const [name,id,charges,n,t]=data.ground[i];
+  const q=id[0]==="0"?[3,3,2,1]:[24,31,34,15];
+  $("groundName").textContent=symbol(name);
+  $("groundE").textContent=printed(t)+" MeV";
+  $("groundID").textContent=id.split("").join(" · ");
+  $("charge").textContent=charges.map(x=>(x>0?"+":"")+x).join(" / ");
+  $("groundN").innerHTML=n.map((x,j)=>'<span style="color:'+colors[j]+'">n'+subs[j]+'<b>'+x+'</b></span>').join("");
+  $("shift").textContent="x = n + Q = ("+n.map((x,j)=>x+q[j]).join(", ")+")";
+  press("[data-row]","row",i);
+}
+const maxMeV=Math.max(...data.ground.map(row=>Number(row[4])));
+data.ground.forEach(([name,id,charges,n,t],i)=>{
+  if(i===0||data.ground[i-1][1][0]!==id[0]){
+    const h=document.createElement("h3");h.textContent="B = "+id[0];$("bars").append(h);
+  }
+  const b=document.createElement("button");
+  b.dataset.row=i;b.style.setProperty("--bar",id[0]==="0"?"#0680a4":"#7165ba");
+  b.innerHTML="<b>"+symbol(name)+'</b><i style="width:'+(100*Number(t)/maxMeV)+'%"></i><em>'+printed(t)+'</em>';
+  b.onclick=()=>{ground(i);if(matchMedia("(max-width:730px)").matches)$("identity").scrollIntoView()};
+  $("bars").append(b);
+});
+window.addEventListener("resize",()=>{plot();intervals()});
+let primeEdition="H013",primeMode="table_N3";
+function primeView(){
+  press("[data-edition]","edition",primeEdition);
+  press("[data-prime]","prime",primeMode);
+  const p=data.etaPrime[primeEdition][primeMode],r=p.target;
+  const kb=Number(r.K_B),diff=Number(r.difference_eV);
+  $("primeKB").textContent=de(kb,Number.isInteger(kb)?0:5);
+  $("primeKB").className=r.KB_match?"exact":"miss";
+  $("primeMass").textContent=de(r.MeV,6);
+  $("primeDiff").textContent=(diff>0?"+":"")+de(diff,1);
+  $("primeDiff").className=r.mass_match?"exact":"miss";
+  const [,,w,d]=p.x;
+  $("primeZones").textContent="Zonen ("+p.x.join(", ")+")";
+  $("primeRule").textContent=(primeMode==="formula"?"("+p.N3.slice(0,8).replace(".",",")+"… / 2) × ":"")+w+" − "+d;
+  $("primePath").textContent={
+    formula:"In der gedruckten Formel (8c) bleibt bei q = 0 ein Exponentialterm erhalten. Dadurch ändern sich die dritte und die vierte Zone.",
+    table_N3:"Wir setzen nur N₃ auf den Tabellenwert 2. Die dritte Zone setzt die Obergrenze für die vierte. Nach Abzug der belegten Schritte bleiben 28.",
+    printed:"Wir verwenden N₃ = 2 und übernehmen zusätzlich W₀, μ, α⁻¹ und α₊ als gedruckte Dezimalzahlen. "+
+      (primeEdition==="H014"?"Hier könnte allein die Rundung des gedruckten α₊ die Differenz erklären.":"Die Rundung von α₊ allein reicht hier nicht aus.")
+  }[primeMode];
+  const masses=p.points.map(point=>Number(point.MeV));
+  const min=Math.min(...masses),max=Math.max(...masses);
+  const xy=masses.map((m,i)=>[100+200*i,74-59*(m-min)/(max-min)]);
+  $("primeLine").innerHTML='<polyline fill="none" stroke="#246580" stroke-width="2.5" points="'+
+    xy.map(a=>a.join(",")).join(" ")+'"/>'+xy.map(([x,y],i)=>
+    '<circle cx="'+x+'" cy="'+y+'" r="6" stroke-width="3" stroke="'+(i===1?"#a34812":"#00698b")+
+    '" fill="'+(i===1?"white":"#00698b")+'"/>').join("");
+  $("primePoints").innerHTML=p.points.map(a=>'<div class="'+(a.passes_9?"":"invalid")+'">N = '+
+    a.N+'<strong>'+de(a.MeV,3)+'</strong><span class="small">'+(a.passes_9?"(9) erfüllt":"(9c) verletzt")+'</span></div>').join("");
+  $("primeStatus").textContent="Bei N = 144 fällt die Masse unter den bisherigen Höchstwert bei N = "+
+    r.peak_N+". Dieser Vorgänger verletzt die Grenze für Zone 3. Unter den zulässigen Vorgängern liegt das Maximum bei N = "+
+    r.peak_9_N+" und damit unter dem Wert bei 144.";
+}
+all("[data-edition]").forEach(b=>b.onclick=()=>{primeEdition=b.dataset.edition;primeView()});
+all("[data-prime]").forEach(b=>b.onclick=()=>{primeMode=b.dataset.prime;primeView()});
+primeView();
+function route(){
+  const target=location.hash.slice(1);
+  page(choices.some(s=>s.id===target)?target:"eta");
+  if(target==="structure"||target==="eta107a")$(target).scrollIntoView();
+  if(target==="eta114"||target==="stars"||target==="raster"||target==="etaPrime"){$(target).open=true;$(target).scrollIntoView()}
+}
+window.addEventListener("hashchange",route);
+ground(0);refresh();route();
+</script>
+</body>
+</html>

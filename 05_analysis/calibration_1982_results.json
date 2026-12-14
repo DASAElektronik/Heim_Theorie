@@ -1,0 +1,227 @@
+{
+  "scope": "Conditional H004 printed-profile test only. No fit or historical input recovery.",
+  "intervals": "Nearest last digit. Numerical outer estimates, 16 significant digits. Separate exact certificate in fractions.",
+  "jobs": [
+    {
+      "name": "F15HDS99",
+      "job": 1286,
+      "h017_page": 55,
+      "start_time": "15:00:40",
+      "date_field": "82.205",
+      "date": "1982-07-24",
+      "days_from_july26": -2
+    },
+    {
+      "name": "F15HDS06",
+      "job": 173,
+      "h017_page": 83,
+      "start_time": "09:21:56",
+      "date_field": "82.223",
+      "date": "1982-08-11",
+      "days_from_july26": 16
+    }
+  ],
+  "sheets": {
+    "H018": {
+      "printed_inverses": [
+        "137.03602725",
+        "1.00001411"
+      ],
+      "A": [
+        "3.167882169673776E-3",
+        "3.792060853357389E-3"
+      ],
+      "calculated_inverses": [
+        "1.370360274220375E+2",
+        "1.000026626729685E+0"
+      ],
+      "within_print": [
+        false,
+        false
+      ],
+      "squared_sum_range": [
+        "1.000025021930315E+0",
+        "1.000025041929476E+0"
+      ],
+      "complementary": false
+    },
+    "H019": {
+      "printed_inverses": [
+        "137.03596147",
+        "1.00001363"
+      ],
+      "A": [
+        "3.108972544329961E-3",
+        "3.708007354631796E-3"
+      ],
+      "calculated_inverses": [
+        "1.370359609951516E+2",
+        "1.000026626755500E+0"
+      ],
+      "within_print": [
+        false,
+        false
+      ],
+      "squared_sum_range": [
+        "1.000025981941479E+0",
+        "1.000026001940669E+0"
+      ],
+      "complementary": false
+    }
+  },
+  "desy_control": {
+    "h017_page": 47,
+    "printed_charged_MeV": "0.51100326",
+    "printed_neutral_MeV": "0.50688314",
+    "h015_charged_MeV": "5.110032557257554E-1",
+    "charged_matches": true,
+    "h018_pair_matches_ginit": true
+  },
+  "book": {
+    "inverse_couplings_from": "H004 p302, printed pair also on H019 p2",
+    "inputs_SI": {
+      "h": "6.626173e-34",
+      "gamma": "6.672131e-11",
+      "epsilon0": "8.854323e-12",
+      "mu0": "1.256618e-6",
+      "e": "1.602188e-19"
+    },
+    "table_MeV": {
+      "charged": "0.5110034",
+      "neutral": "0.5068833"
+    },
+    "table_ranges_MeV": {
+      "charged": [
+        "5.110033500000000E-1",
+        "5.110034500000000E-1"
+      ],
+      "neutral": [
+        "5.068832500000000E-1",
+        "5.068833500000000E-1"
+      ]
+    },
+    "terms": {
+      "plus": "1.832211507816474E-2",
+      "minus": "8.128344944625339E-3",
+      "r": "4.436357325531834E-1",
+      "K": "2.159999948109895E+2",
+      "Av": "1.944779617738649E-1",
+      "Bv": "8.627970022199143E-4",
+      "spin": "2.315263265383139E+0",
+      "phi_e": "4.089806195595873E+0",
+      "charged": "4.032510661573034E+0",
+      "neutral": "3.999997376868180E+0"
+    },
+    "D_ranges": {
+      "charged": [
+        "4.032510661360914E+0",
+        "4.032510661785154E+0"
+      ],
+      "neutral": [
+        "3.999997376656232E+0",
+        "3.999997377080129E+0"
+      ]
+    },
+    "ratio_range": [
+      "9.919372103744100E-1",
+      "9.919372105838865E-1"
+    ],
+    "table_ratio_range": [
+      "9.919370407381790E-1",
+      "9.919374305471774E-1"
+    ],
+    "ratio_overlap": true,
+    "neutral_from_central_charged_MeV": "5.068832871413604E-1",
+    "neutral_from_charged_MeV": [
+      "5.068832374909783E-1",
+      "5.068833367917425E-1"
+    ],
+    "central_charged_MeV": "5.110169572043648E-1",
+    "central_minus_table_eV": "1.355720436484995E+1",
+    "printed_gamma_range_SI": [
+      "6.672130500000000E-11",
+      "6.672131500000000E-11"
+    ],
+    "historical_c": {
+      "c_m_s": [
+        "2.997924580000000E+8",
+        "2.997924580000000E+8"
+      ],
+      "forward_MeV": [
+        "5.110167591866066E-1",
+        "5.110171552222476E-1"
+      ],
+      "overlaps_printed_MeV": false,
+      "required_gamma_SI": [
+        "6.673174229854065E-11",
+        "6.673212095246855E-11"
+      ],
+      "overlaps_printed_gamma": false
+    },
+    "c_from_printed_eps_mu": {
+      "c_m_s": [
+        "2.997923750859487E+8",
+        "2.997925113005379E+8"
+      ],
+      "forward_MeV": [
+        "5.110165471876100E-1",
+        "5.110172915039805E-1"
+      ],
+      "overlaps_printed_MeV": false,
+      "required_gamma_SI": [
+        "6.673157619383878E-11",
+        "6.673222773215354E-11"
+      ],
+      "overlaps_printed_gamma": false
+    },
+    "post_hoc": {
+      "desy_gamma_SI": "6.673200000000000E-11",
+      "in_charged_required_range": true,
+      "neutral_minus_field": {
+        "field_keV": "5.375675",
+        "table_difference_MeV": [
+          "5.015075745000000E-1",
+          "5.015076755000000E-1"
+        ],
+        "D_difference": "3.957576856883583E+0",
+        "exact_separation": {
+          "energy_strictly_above_MeV": "6269/12500",
+          "table_max_MeV": "1003015351/2000000000",
+          "gap_strictly_above_eV": "24649/2000"
+        },
+        "historical_c": {
+          "c_m_s": [
+            "2.997924580000000E+8",
+            "2.997924580000000E+8"
+          ],
+          "forward_MeV": [
+            "5.015208314301241E-1",
+            "5.015212200537023E-1"
+          ],
+          "overlaps_printed_MeV": false,
+          "required_gamma_SI": [
+            "6.673181739391380E-11",
+            "6.673219828811994E-11"
+          ],
+          "overlaps_printed_gamma": false
+        },
+        "c_from_printed_eps_mu": {
+          "c_m_s": [
+            "2.997923750859487E+8",
+            "2.997925113005379E+8"
+          ],
+          "forward_MeV": [
+            "5.015206233705817E-1",
+            "5.015213538029908E-1"
+          ],
+          "overlaps_printed_MeV": false,
+          "required_gamma_SI": [
+            "6.673165128902501E-11",
+            "6.673230506792867E-11"
+          ],
+          "overlaps_printed_gamma": false
+        }
+      }
+    }
+  }
+}

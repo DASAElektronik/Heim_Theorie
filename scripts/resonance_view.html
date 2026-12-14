@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heims Theorie · Resonanzvergleich</title>
+<style>
+:root{--ink:#0b233d;--sea:#00698b;--cyan:#7ee1ff;--gold:#ffbc69;--paper:#f5f8fa;--rule:#ccdce5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+main,header>div,footer{margin:auto;width:min(94%,1060px)}
+header{background:white;border-bottom:1px solid var(--rule)}
+header>div,nav,.line,.brand,.pick,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header>div,.line{justify-content:space-between}.brand{font:600 23px Cambria,Georgia,serif;padding-block:14px}
+.brand svg{height:39px;width:36px}button,select{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #adc1ce;border-radius:6px;min-height:40px;padding:6px 12px}
+button:hover,select:hover{color:var(--sea);border-color:var(--sea)}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;color:#485d70;padding:19px 6px}
+nav button[aria-pressed=true]{color:var(--sea);border-color:currentColor;font-weight:600}
+:focus-visible{outline:3px solid #c05000;outline-offset:3px}
+#view{margin-bottom:14px;max-width:100%;font-size:15px}h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(30px,4vw,47px)/1.12 Cambria,Georgia,serif;letter-spacing:-.02em}
+h2{font-size:25px}h1{margin-top:30px}
+#lede{color:#405974;max-width:76ch;margin:10px 0 23px}
+.pick{gap:7px}select{max-width:100%;font-weight:600}.pick button{padding-inline:14px}
+#detail{background:white;border:1px solid var(--rule);border-radius:11px;overflow:hidden;margin-top:12px}
+.band{padding:18px 24px;color:white;background:var(--ink)}
+#reference{color:#c3dfec}.legend{gap:20px;font-size:14px;justify-content:center}
+.legend i{display:inline-block;width:10px;height:10px;background:var(--tint);margin-right:7px}
+#plot{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 12px;column-gap:5%}
+.zone{text-align:center}.bars{height:150px;display:flex;gap:6%;justify-content:center;align-items:end;border-bottom:1px solid #53718b;
+background:repeating-linear-gradient(to top,transparent 0 29px,#ffffff15 29px 30px)}
+.bars span{width:24%;background:repeating-linear-gradient(to top,var(--tint) 0 4px,transparent 4px 5px);position:relative}
+.bars b{position:absolute;left:50%;bottom:100%;color:var(--tint);transform:translateX(-50%);font-size:15px}
+.zone small{display:block;color:#c3dfec;margin-top:5px}
+table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:12px 14px;border-bottom:1px solid var(--rule)}th{font-weight:600}th:first-child{text-align:left}
+thead{color:#4a6078;font-size:14px;background:#edf4f8}.ok{color:#006353}.bad{color:#993d0a}
+#note{padding:16px 21px;max-width:92ch}.small,footer{color:#49627a;font-size:14px}.small{margin-top:12px;max-width:93ch}
+footer{padding-block:24px}a{color:var(--sea)}[hidden]{display:none!important}
+#lifetimes{background:white;border:1px solid var(--rule);border-radius:10px;padding:18px 22px}
+#lifetimes .line{margin-bottom:16px}.clock{display:grid;grid-template-columns:100px 1fr 106px;gap:12px;align-items:center;min-height:29px}
+.clock strong{text-align:right;font-size:14px}.clock div{height:29px;position:relative;border-bottom:1px solid #eef2f6;
+background:linear-gradient(to right,transparent 8.71%,#ddf2f3 8.71% 24.62%,transparent 24.62%)}
+.clock div:before{content:"";position:absolute;left:16.667%;height:100%;border-left:1px solid #43858d}
+.clock i{position:absolute;width:10px;height:10px;border-radius:50%;background:currentColor;top:50%;transform:translate(-50%,-50%)}
+.clock .ticks{background:none;color:#49627a;font-size:12px}.ticks span{position:absolute;transform:translateX(-50%)}
+.ticks span:last-child{transform:translateX(-100%)}.ticks:before{display:none}
+@media(max-width:770px){
+ header>div{gap:0}.brand{padding-bottom:2px}nav button{padding:10px 2px;font-size:15px}
+ td,th{padding:10px 6px}table{font-size:14px}.band{padding:14px 10px}#plot{column-gap:2%}
+}
+@media(max-width:620px){
+ nav{gap:10px}nav button{font-size:14px}h1{margin-top:20px}.legend{gap:9px;font-size:12px}
+ #plot{grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:9px}
+ .bars{height:114px}.bars b{font-size:13px}.bars span{max-height:90px}
+ thead{display:none}tbody{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ tr,td,th{display:block;text-align:left}th,td{font-size:14px;padding:7px 4px;text-align:center!important}
+ td:before{content:attr(data-label);display:block;font-size:12px;color:#49627a}td{min-height:56px}
+ #note{padding:12px}#lifetimes{padding:12px 8px}.clock{grid-template-columns:57px 1fr 70px;gap:4px;font-size:13px}
+ .clock strong{font-size:12px}.ticks span:nth-child(odd){display:none}
+}
+#slopeBox{padding:18px 22px 8px;border-radius:10px;background:white;border:1px solid var(--rule)}
+#slopeBox h2{font-size:23px}#slopeBox button{font-size:14px}
+.slopeRow{display:grid;grid-template-columns:110px 1fr 115px 108px;align-items:center;gap:12px;min-height:33px;border-bottom:1px solid #e8eef2}
+.slopeRow>span:nth-last-child(-n+2){text-align:right}
+.track{height:32px;position:relative;background:linear-gradient(to right,#f5f8fa var(--low),#dcf3f5 var(--low) var(--high),#f5f8fa var(--high))}
+.track b{position:absolute;height:8px;top:12px;background:var(--sea)}
+.track:after{content:"";position:absolute;background:#be5504;width:2px;top:0;bottom:0;left:var(--marker)}
+.miss .track b{background:#a9bfcd}.miss{color:#516779}
+.slopeRow input{width:100%;margin:0;accent-color:#b04a00;cursor:pointer}
+#slopeLine{margin-top:10px;padding-block:6px;border:0}
+#slopeLine span{color:#49627a;font-size:14px}#swapLine{display:block;margin:14px 0 8px}
+#caption{max-width:96ch}#slopeCount{color:var(--sea);font-weight:600}
+@media(max-width:720px){
+ #slopeBox{padding:12px 9px}.slopeRow{grid-template-columns:75px 1fr 74px 65px;gap:4px;font-size:13px}
+ #slopeLine span{font-size:12px}#slopeBox h2{font-size:20px}
+}
+@media(max-width:430px){
+ nav{width:100%;justify-content:space-between;gap:2px}
+ nav button{font-size:clamp(11px,3.55vw,14px);padding-inline:0}
+ .slopeRow{grid-template-columns:57px 1fr 56px 49px;gap:3px;font-size:12px}
+ #slopeLine span{font-size:11px}#swapLine{font-size:14px}
+}
+</style></head>
+<body><header><div><div class="brand"><!--LOGO-->Heims Theorie</div>
+<nav aria-label="Ansicht"><button data-mode="mesons">Mesonen</button><button data-mode="baryons">Baryonen</button><button data-mode="delta">Δ-Reihe</button><button data-mode="life">Lebensdauern</button></nav>
+</div></header>
+<main><h1 id="heading"></h1><p id="lede"></p>
+<section id="search">
+<select id="view" aria-label="Vergleichsverfahren"><option value="source">Formel (14) bei festem N</option><option value="port">Suchgrenzen im Port</option></select>
+<div class="line"><div class="pick"><button id="back" aria-label="Voriger Zustand">‹</button><select aria-label="Zustand" id="state"></select><button id="next" aria-label="Nächster Zustand">›</button></div>
+<label id="openLimit"><input type="checkbox" id="free"> Auch die vierte Grenze öffnen</label><label id="scaleLabel"><input type="checkbox" id="scale"> Druckwerte in der dritten Rechnung</label></div>
+<div id="detail" aria-live="polite">
+<figure class="band"><div class="line"><h2 id="particle"></h2><span id="reference"></span></div>
+<div id="plot" aria-hidden="true"></div><figcaption class="legend"></figcaption></figure>
+<table><thead><tr><th>Rechenweg</th><th>Q / κ</th><th>Zonen</th><th>K<sub>B</sub></th><th>ΔM in MeV</th><th id="measure">|Δf| &lt; 0,05</th><th>Grenzen</th></tr></thead><tbody id="results"></tbody></table>
+<p id="note"></p></div>
+<div id="forwardNotes"><p class="small">Alle drei Rechnungen verwenden dieselben Ladungsspalten und die feste Grundfamilie. „Nur (14a)“ ändert den Faktor vor P² von (1−(k−1)/4)/k auf 1/k−1/4. Die dritte Rechnung berücksichtigt auch die neu gelesenen Zeichen und Klammern in (14a₁) und (14b₁). Die Druckwerte ändern zusätzlich α, μ, α₊ und die Umrechnung aus J0033.</p>
+<p class="small">Für „Treffer“ müssen Masse und Bandbreite höchstens 0,1 MeV und 0,5 vom Tabellenwert abweichen. „Grenzen“ prüft (9b–d) separat. Eine Lücke bedeutet, dass es keine nichtnegative vierte Zone gibt. Die theoretischen Vergleichsmassen folgen der Ausgabe von 2003 im Port. Für N = 134 und 137 zeigt die Δ-Reihe auch die abweichenden Werte der Typoskripte.</p></div>
+<div id="portNotes"><p class="small">Die beiden Suchen verwenden Heims Tabellenmasse und Bandbreite als Zielwerte. Die Rechnung mit festem N wählt die Zonen aus der Anregung der Grundfamilie. Die Spalte „Grenzen“ prüft (9b–d) und das Restintervall von (16). ΔM ist die berechnete Masse abzüglich des Tabellenwerts.</p>
+<p class="small">Nachbildung des Vergleichsprojekts mit seinen Standardkonstanten. Die Klasse z = 0 bezeichnet hier einen kleinen Abstand zwischen rückgerechneter und erwarteter Anregung. Sie bleibt eine rechnerische Zuordnung. Der Port liest die Σ-Spalten in umgekehrter Reihenfolge und setzt bei Δ die Ladung null. Im Menü „Formel (14)“ gelten für Σ und Δ die Ladungen der Typoskripte.</p></div>
+</section>
+<section id="delta" hidden>
+<div id="slopeBox">
+<div class="line"><h2><label for="slope">Steigung b</label> <output id="slopeValue" for="slope"></output></h2>
+<span id="slopeCount" aria-live="polite"></span><button id="resetSlope">Zur Mitte</button></div>
+<div class="slopeRow" id="slopeLine"><span>Ordnung N</span><input id="slope" type="range" min="-2000" max="2000" step="1" value="0"><span>ΔM in keV</span><span>Grenzen</span></div>
+<div id="strips"></div>
+<label id="swapLine"><input type="checkbox" id="swap"> Bei N = 134 und 137 die beiden Heim-Typoskripte zum Vergleich verwenden</label>
+<p id="caption" class="small"></p>
+</div>
+<p class="small">Jeder Balken zeigt einen Ausschnitt der Steigungen, die bei festem a die jeweilige Tabellenzeile innerhalb von 0,1 MeV und 0,5 bei K<sub>B</sub> treffen. Die helle Fläche ist allen zwölf gemeinsam. Orange markiert den gewählten Wert. Ein Strich in den Zahlenfeldern bedeutet, dass die gezeigte Besetzung bei diesem b nicht entsteht.</p>
+<p class="small">Das Produkt η₁₁η₁₂ in (14a) ist eine aus den Daten entwickelte Hypothese. Auf dem Blatt steht η₁₁. Die Steigung b ist aus den Tabellen zurückgerechnet. Die separat geprüften Schranken (9a–d) sind nur bei fünf der zwölf Besetzungen erfüllt. Auch die gedruckte Grenzordnung 35.510 liegt außerhalb des gemeinsamen Bereichs.</p>
+</section>
+<section id="life" hidden>
+<div id="lifetimes"><div class="line"><h2>Berechnung geteilt durch Referenzwert</h2>
+<label>c/ω in b₂ <select id="ratio"><option value="0.75">¾</option><option value="1.0">1</option></select></label></div>
+<div id="dots"></div></div>
+<p class="small">Die senkrechte Linie steht für exakte Übereinstimmung. Der helle Streifen reicht von einem Drittel bis zum Dreifachen des Referenzwerts. Gleiche Abstände bedeuten gleiche Faktoren. Die 18 Referenzwerte stammen aus der Vergleichsrechnung von Michael Wessel.</p>
+</section></main>
+<footer>14. Dezember 2026 · <a href="https://github.com/lambdamikel/heim-mass-formula-reconsidered/tree/887848bf39902f4c40bf82693da422f9faa2e479">Vergleichsprojekt auf GitHub</a></footer>
+<script>
+const data=/*DATA*/null, $=id=>document.getElementById(id);
+const fmt=(x,n=0)=>x.toLocaleString("de-DE",{minimumFractionDigits:n,maximumFractionDigits:n});
+const colors=["#7ee1ff","#ffbc69","#f3f6ff"];
+let group,rows,forward;
+function show(){
+ const entry=rows[$("state").selectedIndex],m=$("free").checked?"free_last":"expanded";
+ const names=forward?["Portformel","Nur (14a)",$("scale").checked?"Druckwerte":"Neulesung"]:["Portsuche","Erweitert","Festes N"];
+document.querySelector(".legend").innerHTML=names.map((s,i)=>'<span><i style="--tint:'+colors[i]+'"></i>'+s+'</span>').join("");
+ const which=group==="mesons"?"Mesonen":"Baryonen";
+ const profile=$("scale").checked?"printed_scale":"together";
+ const info=(forward?data.forward:data.states).summary[group];
+ let set;
+ if(forward){
+   const last=info[profile];
+   $("heading").textContent=which+" bei festem N";
+   $("lede").textContent="Die Portformel trifft Masse und Bandbreite bei "+info.control.joint+" von "+last.n+" Zuständen. Mit der neuen Lesart sind es "+last.joint+". Davon erfüllen "+last.valid_joint+" zusätzlich die Grenzen (9b–d).";
+   set=["control","omega",profile].map(p=>({...entry.profiles[p],Q:entry.Q,kappa:entry.h,reachable:true}));
+ }else{
+   $("heading").textContent=which+" im Vergleich";
+   $("lede").textContent="Die ursprüngliche Suche ordnet "+info.default.z0+" von "+info.total+" Zuständen der Klasse z = 0 zu. Mit erweitertem Suchbereich sind es "+info[m].z0+". Davon erfüllen "+info[m].z0_and_9bcd+" die geprüften Zonengrenzen.";
+   set=[entry.default,entry[m],entry.family];
+ }
+ const mass=forward?entry.target_MeV:entry.target_mass,kb=forward?entry.target_KB:entry.target_kb;
+ $("particle").textContent=entry.name+"   ·   N = "+entry.N;
+ $("reference").textContent="Tabelle   "+fmt(mass,4)+" MeV   ·   K_B = "+fmt(kb);
+ const high=Math.max(1,...set.flatMap(s=>s.x||[]));
+ $("plot").innerHTML=["u","v","w","d"].map((n,j)=>'<div class="zone"><div class="bars">'+set.map((s,i)=>'<span style="--tint:'+colors[i]+';height:'+(s.x?83*s.x[j]/high:0)+'%"><b>'+(s.x?s.x[j]:"–")+'</b></span>').join("")+'</div><small>Zone '+(j+1)+' · '+n+'</small></div>').join("");
+ $("measure").textContent=forward?"Treffer":"|Δf| < 0,05";
+ const labels=["Q / κ","Zonen","K_B","ΔM · MeV",$("measure").textContent,"Grenzen"];
+ $("results").innerHTML=set.map((s,i)=>{
+  const cells=[s.Q+" / "+s.kappa,s.x?s.x.join(" "):"–",s.x?fmt(s.kb,Number.isInteger(s.kb)?0:3):"–",s.x?fmt(forward?s.dM:s.mass-mass,4):"–",forward?(s.hit?"ja":s.x?"nein":"–"):i===2?"–":s.z0?"ja":"nein",!s.x?"Lücke":!s.reachable?"Rest":s.failed.join(", ")||"erfüllt"];
+  return "<tr><th>"+names[i]+"</th>"+cells.map((v,j)=>'<td data-label="'+labels[j]+'" class="'+(j===5?(v==="erfüllt"?"ok":"bad"):"")+'">'+v+'</td>').join("")+'</tr>';
+ }).join("");
+ const [a,b,c]=set;
+ if(forward){
+   let msg="Der Koeffizient a ändert sich von "+fmt(a.a,6)+" auf "+fmt(c.a,6)+". ";
+   if(a.a===c.a)msg="Der Koeffizient a bleibt bei "+fmt(c.a,6)+". ";
+   msg+="Für b ergibt sich "+fmt(c.b,8)+". ";
+   if(!c.x)msg+="Der Rest "+fmt(c.residual,5)+" liegt außerhalb des Intervalls (0, 1].";
+   else if(c.hit)msg+="Bei festem N liegen beide Größen im Vergleichsfenster.";
+   else msg+="Die Bandbreite weicht um "+fmt(Math.abs(c.dKB),3)+" ab, die Masse um "+fmt(Math.abs(c.dM),4)+" MeV.";
+   if(entry.name.startsWith("Σ"))msg+=" Die Spaltenfolge im Original lautet +, 0, −.";
+   if(entry.name.startsWith("Δ"))msg+=" Heim gibt für die Δ-Zeilen q = 2 an.";
+   if(entry.name.endsWith("⁻")&&entry.name.startsWith("Ξ"))msg+=" Das Vorzeichen ergibt sich aus der Teilchenkonvention in Tabelle I.";
+   $("note").textContent=msg;return;
+ }
+ let msg=a.z0!==b.z0?"Die Zuordnung wechselt von "+(a.z0?"z = 0 zu z ≠ 0.":"z ≠ 0 zu z = 0."):"Die Zuordnung bleibt bei "+(b.z0?"z = 0.":"z ≠ 0.");
+ if(entry.k===1&&entry.N===144)msg+=" Die zweite Zone braucht den Suchindex 34. Die ursprüngliche Grenze liegt bei 32.";
+ if(entry.name==="Σ(3000)⁻")msg+=" Bei höchstens 49 Schritten in der vierten Zone ist die Bandbreite −85 unerreichbar. Sie gehört im Typoskript zu Σ(3000)⁺.";
+ msg+=!c.x?" Bei festem N bleibt ein Rest von "+fmt(c.delta,4)+". Für einen Rest über eins gibt es keine nichtnegative vierte Zone.":c.x.join()===b.x.join()?" Bei festem N ergibt sich dieselbe Besetzung wie in der erweiterten Suche.":" Bei festem N ergibt sich eine andere Besetzung als in der erweiterten Suche.";
+ $("note").textContent=msg;
+}
+function times(){
+ const current=data.times[$("ratio").value];
+ $("heading").textContent="Lebensdauern im Vergleich";
+ $("lede").textContent=current.counts.within_3+" von 18 berechneten Lebensdauern liegen innerhalb eines Faktors drei. Bei "+current.counts.within_12_percent+" beträgt der Abstand höchstens zwölf Prozent.";
+ const symbols=["μ⁻","η","K⁺","K⁰","π±","π⁰","Λ","Ω⁻","n","Ξ⁰","Ξ⁻","Σ⁺","Σ⁰","Σ⁻","Δ⁺⁺","Δ⁺","Δ⁰","Δ⁻"];
+ $("dots").innerHTML='<div class="clock"><span></span><div class="ticks">'+["0,1","1","10","100","1.000","10.000","100.000"].map((v,i)=>'<span style="left:'+100*i/6+'%">'+v+'</span>').join("")+'</div></div>'+current.rows.map((r,i)=>'<div class="clock"><span>'+symbols[i]+'</span><div><i class="'+(r.within_3?"ok":"bad")+'" style="left:'+(1+Math.log10(r.ratio))*100/6+'%"></i></div><strong>'+fmt(r.ratio,r.ratio>100?0:4)+' ×</strong></div>').join("");
+}
+function populate(index){
+ forward=$("view").value==="source";
+ $("scaleLabel").hidden=$("forwardNotes").hidden=!forward;
+ $("openLimit").hidden=$("portNotes").hidden=forward;
+ rows=(forward?data.forward:data.states).rows.filter(r=>r.k===(group==="mesons"?1:2));
+ $("state").replaceChildren(...rows.map(r=>new Option(r.name+" · N = "+r.N)));
+ const focus=group==="mesons"?(forward?"ρ(770)⁰":"η'(958)"):(forward?"N(1520)⁰":"Σ(3000)⁻");
+ $("state").selectedIndex=index??rows.findIndex(r=>r.name===focus);
+ show();
+}
+function deltaView(){
+ const d=data.delta,mid=d.b_midpoint,x=Number($("slope").value),b=mid+x*1e-12;
+ const at=value=>Math.min(100,Math.max(0,50+25e9*(value-mid)));
+ const limits=d.intersection[0],swapped=$("swap").checked;
+ $("heading").textContent="Eine Steigung für zwölf Δ-Zustände";
+ $("lede").textContent="Verschiebe die orange Linie. Bei a = "+fmt(d.a,10)+" liegen alle zwölf Balken in einem schmalen Bereich übereinander. Bei zwei Zeilen sind die Nachkommastellen in der Ausgabe von 2003 gegenüber den Typoskripten vertauscht.";
+ $("slopeValue").textContent=fmt(b,12);
+ $("slope").setAttribute("aria-valuetext",fmt(b,12));
+ const root=$("strips");
+ for(const [key,val] of [["low",limits[0]],["high",limits[1]],["marker",b]])root.style.setProperty("--"+key,at(val)+"%");
+ let hits=0;
+ root.innerHTML=d.rows.map(r=>{
+   const [lo,hi,closed]=r.interval,ok=b>lo&&(b<hi||(closed&&b===hi));
+   const alt=(r.N===134||r.N===137)&&d.manuscripts.find(s=>s.N===r.N);
+   const v=1000*(swapped&&alt?alt.dM:r.dM);
+   if(ok)hits++;
+   return '<div class="slopeRow '+(ok?"":"miss")+'"><span>'+r.N+'</span><div class="track"><b style="left:'+at(lo)+'%;width:'+(at(hi)-at(lo))+'%"></b></div><span class="'+(alt&&ok&&!swapped?'bad':'')+'">'+(ok?fmt(v,2):'–')+'</span><span class="'+(ok&&r.failed.length?'bad':'')+'">'+(ok?r.failed.join(", ")||"erfüllt":"–")+'</span></div>';
+ }).join("");
+ $("slopeCount").textContent=hits+" von 12 im Fenster";
+ $("caption").textContent=swapped?"J0033 und J0032 geben 1.949,3571 und 1.965,2695 MeV an. Mit diesen Werten betragen die Abweichungen −2,60 und −2,68 keV. Beide Besetzungen verletzen weiter (9b).":"In der Ausgabe von 2003 und im Port stehen 1.949,2695 und 1.965,3571 MeV. Beide Fassungen ergeben dasselbe gemeinsame Intervall. Es bleibt auch ohne diese zwei Zeilen erhalten.";
+}
+$("slope").oninput=$("swap").onchange=deltaView;
+$("resetSlope").onclick=()=>{$("slope").value=0;deltaView()};
+function route(){
+ const tag=location.hash.slice(1);
+ group=["life","delta"].includes(tag)?tag:tag.endsWith("baryons")?"baryons":"mesons";
+ if(!["life","delta"].includes(group))$("view").value=tag.startsWith("formula")||!tag?"source":"port";
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===group));
+ $("search").hidden=["life","delta"].includes(group);$("life").hidden=group!=="life";$("delta").hidden=group!=="delta";
+ if(group==="delta")return deltaView();
+ if(group==="life")return times();
+ populate();
+}
+function target(mode){return (!["life","delta"].includes(mode)&&$("view").value==="source"?"formula-":"")+mode}
+$("view").onchange=()=>{
+ history.replaceState(null,"","#"+target(group));
+ populate($("state").selectedIndex);
+};
+$("scale").onchange=show;
+function move(step){$("state").selectedIndex=($("state").selectedIndex+step+rows.length)%rows.length;show()}
+$("back").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("state").onchange=show;$("free").onchange=show;$("ratio").onchange=times;
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>location.hash=target(b.dataset.mode));
+window.addEventListener("hashchange",route);route();
+</script></body></html>

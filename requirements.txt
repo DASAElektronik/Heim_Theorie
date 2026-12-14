@@ -1,0 +1,2 @@
+# Tested on CPython 3.13 for the resonance searches and full test suite.
+numpy==2.5.3

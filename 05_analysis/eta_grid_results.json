@@ -1,0 +1,179 @@
+{
+  "scope": "H003 grid only. H004 eta inputs, before any reset. No identified particles.",
+  "old_window": [
+    2,
+    2488
+  ],
+  "refined_window": [
+    4,
+    4976
+  ],
+  "profiles": {
+    "printed_inverses": {
+      "even": {
+        "total": 2487,
+        "negative": 1281,
+        "zero": 105,
+        "positive": 1101
+      },
+      "odd": {
+        "total": 2486,
+        "negative": 1286,
+        "zero": 87,
+        "positive": 1113
+      },
+      "f4": [
+        "0.310212082",
+        "0.310212083"
+      ],
+      "f8": [
+        "0.438710075",
+        "0.438710076"
+      ],
+      "f8_minus_twice_f4": [
+        "-0.181714091",
+        "-0.181714090"
+      ],
+      "order_check": {
+        "step_lower_term": [
+          "43.938870389",
+          "43.938870390"
+        ],
+        "nonnegative_predecessors": 2405
+      },
+      "zones_sha256": "e7d567e811d1b6ecd5492569fa0d90983b0caa0bb95dfc1fe1cb1a309f0b0ae1",
+      "local_triples": {
+        "all_positive": 284,
+        "strictly_rising": 284,
+        "other": 0
+      },
+      "first_three": [
+        {
+          "order": 4,
+          "W1": [
+            "12977.653928414",
+            "12977.653928415"
+          ],
+          "x": [
+            23,
+            28,
+            26,
+            1
+          ],
+          "m": 84242,
+          "beta": [
+            4453,
+            433,
+            25
+          ]
+        },
+        {
+          "order": 5,
+          "W1": [
+            "13417.309945878",
+            "13417.309945879"
+          ],
+          "x": [
+            23,
+            35,
+            25,
+            3
+          ],
+          "m": 91414,
+          "beta": [
+            -2743,
+            900,
+            22
+          ]
+        },
+        {
+          "order": 6,
+          "W1": [
+            "13744.392929851",
+            "13744.392929852"
+          ],
+          "x": [
+            23,
+            39,
+            56,
+            2
+          ],
+          "m": 98314,
+          "beta": [
+            -8373,
+            -75,
+            54
+          ]
+        }
+      ]
+    },
+    "printed_direct": {
+      "even": {
+        "total": 2487,
+        "negative": 1281,
+        "zero": 105,
+        "positive": 1101
+      },
+      "odd": {
+        "total": 2486,
+        "negative": 1286,
+        "zero": 87,
+        "positive": 1113
+      },
+      "f4": [
+        "0.310212082",
+        "0.310212083"
+      ],
+      "f8": [
+        "0.438710075",
+        "0.438710076"
+      ],
+      "f8_minus_twice_f4": [
+        "-0.181714091",
+        "-0.181714090"
+      ],
+      "order_check": {
+        "step_lower_term": [
+          "43.938870379",
+          "43.938870380"
+        ],
+        "nonnegative_predecessors": 2405
+      },
+      "zones_sha256": "cb4487ceb5d9b287d86600206c93de475bd373337c316ea8e7ac16bc61e34e3d"
+    },
+    "equation_105": {
+      "even": {
+        "total": 2487,
+        "negative": 1281,
+        "zero": 88,
+        "positive": 1118
+      },
+      "odd": {
+        "total": 2486,
+        "negative": 1290,
+        "zero": 85,
+        "positive": 1111
+      },
+      "f4": [
+        "0.310218619",
+        "0.310218620"
+      ],
+      "f8": [
+        "0.438718462",
+        "0.438718463"
+      ],
+      "f8_minus_twice_f4": [
+        "-0.181718777",
+        "-0.181718776"
+      ],
+      "order_check": {
+        "step_lower_term": [
+          "43.938295294",
+          "43.938295295"
+        ],
+        "nonnegative_predecessors": 2401
+      },
+      "zones_sha256": "cd9f4aaf886b091c6a4be1f749d678ba05fc2be71cbae57b95f714327b4bfb0d"
+    }
+  }
+}
