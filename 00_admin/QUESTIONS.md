@@ -1,5 +1,36 @@
 # Offene Fragen
 
+## Aktuelle Anschlussfragen nach Etappe 57
+
+Stand vom 14.12.2026 nach der [Prüfung der Massentabelle](../06_docs/BOOK_MASS_SCALE_2026-12-14.md).
+
+- Welche Fassung von (111b) liegt den Feldwerten zugrunde? Lassen sich
+  Aᵥ, α₋/α₊ und die beiden Kopplungen aus datierten Unterlagen belegen?
+- Welche Rundungs- und Ausgaberegeln galten für die Seiten 372 und 376?
+
+- Wo liegen die ursprüngliche F_S-Arbeitstabelle und die tatsächlich
+  verwendeten Messwerte, Konstanten und Koeffizientenfassungen?
+- Welche Konstanten und welchen Umrechnungsfaktor verwendete der SE-90D?
+  Weichen die Korrekturfahnen des Anhangs vom Druck auf S. 371–372 ab?
+- Was verbindet Job 1286 vom 24.7. mit der Angabe vom 26.7.1982 auf
+  Deckblatt und Buchseite 371? Welche Fassung von Blatt 2 lag dabei vor?
+- Welche Heim-seitige Messgleichung verbindet die Neutrino-Feldgrößen mit
+  einer experimentellen Messgröße? Was lässt sich aus dem bislang fehlenden
+  M007-Volltext zusätzlich belegen?
+- Gibt es für beide Xi-Komponenten einen historischen Zustands-/Ausdruckbeleg,
+  der Programmfassung, W4-Zweig und IK4-Behandlung eindeutig festlegt?
+
+Die skalenfreie Neutrinotabellenrelation ist geprüft. Die Korrekturhypothese
+für (118b) ersetzt weder eine absolute Rechnung noch einen experimentellen
+Test. Details und Bedingungen für die Wiederaufnahme:
+[Forschungszweige](RESEARCH_BRANCHES.md), [Aufgaben](TODO.md).
+
+## Ursprüngliche Leitfragen
+
+Die folgenden Fragen stammen aus dem Projektbeginn. Sie wurden in
+Einzelbereichen bearbeitet und bleiben als übergreifender Prüfrahmen erhalten;
+sie sind keine Liste vollständig unberührter Aufgaben.
+
 - Welche Ausgabe von `Elementarstrukturen der Materie` ist fuer die Massenformel massgeblich?
 - Sind die online verfuegbaren PDFs scans der gedruckten Ausgaben oder bearbeitete Fassungen?
 - Welche Werte in Heims Tabellen waren zum Zeitpunkt der jeweiligen Veroeffentlichung bereits experimentell bekannt?

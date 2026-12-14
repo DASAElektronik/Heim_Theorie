@@ -5,10 +5,68 @@ frühere Aufgaben und offene Quellenfragen fest.
 [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) ·
 [Wiedereinstieg](RESUME.md)
 
+## Aktueller Einstieg vom 14.12.2026
+
+Maßgeblich ist [Etappe 57](../06_docs/BOOK_MASS_SCALE_2026-12-14.md)
+mit 63 Befundgruppen und 410 bestandenen Tests.
+
+### Offene nächste Aufgaben
+
+- [ ] Originale Rechenblätter für Aᵥ, α₋/α₊ und die Kopplungen zu (111b)
+  gegen Druck 342–343 und 376 prüfen. Die Feldverhältnisse passen zu
+  (111), der gemeinsame Beitrag weicht auch bei breiter Toleranz ab.
+- [ ] H004 Druck 371–372 mit den Korrekturfahnen in Karton 14/15 abgleichen.
+  Eingaben und kg-MeV-Umrechnung für den SE-90D suchen. D_e ist für den
+  Druck rekonstruiert, die tatsächlich verwendete Fassung bleibt offen.
+- [ ] In den DESY-Unterlagen nach Begleitblättern zu F15HDS99 / 1286
+  und Belegen zur Prüfung vom 26.7.1982 suchen. S007 nennt Karton 18.
+- [ ] Ursprüngliche F_S-Arbeitstabelle und tatsächliche Messwerte, Konstanten
+  und Koeffizientenfassung belegen. Das 38-seitige Massenmanuskript in
+  S007 S. 137 ist ein eigener Suchhinweis. J0031 ist ein anderer Titel.
+- [ ] Heim-seitige Zuordnung der Neutrino-Feldgrößen zu einer experimentellen
+  Messgröße klären. M007-Volltext beschaffen, falls zugänglich; Abstract und
+  historischer Obergrenzenverweis reichen für eine Messgleichung nicht aus.
+- [ ] Xi-Massenfolgen nur bei neuem Beleg für Zustand, Programmfassung,
+  W4-Zweig, IK4-Behandlung und historischen Ausdruck weiterrechnen.
+
+Wiederaufnahmebedingungen: [RESEARCH_BRANCHES.md](RESEARCH_BRANCHES.md).
+Der Feldvergleich mit η als Eingabe liegt vor. Für eine historische
+Reproduktion bleiben die tatsächlichen Konstanteneingaben erforderlich.
+
+### Abgeschlossen seit Etappe 45
+
+- [x] Etappe 57 vergleicht alle 25 Massen bei vorgegebenen Zonen und
+  die sechs Feldwerte, einschließlich separater Rundungsprüfung.
+- [x] Etappe 56 prüft die DESY-Zeitangaben, die beiden Februar-Fassungen,
+  den Elektronenfaktor und die Buchskala einschließlich neutraler Gegenprobe.
+
+- [x] Etappe 46: 127 DESY-Fotos gruppiert und gehasht; fünf Formelblätter
+  H015 zugeordnet. Keine originale F_S-Arbeitstabelle im Detailumfang gefunden.
+- [x] Etappen 47/48: Xi-Integerdivision und KQ-Umordnung eingegrenzt;
+  Vorbestandsvorbehalt und spätere Pascal-/C-Übertragungen getrennt dokumentiert.
+- [x] Etappen 49/50: Neutrino-Quellenbegriffe, Portnamen und Filter getrennt;
+  direkte B65-/C-Feldextraktionsidentität am begrenzten Zustandspaar widerlegt.
+- [x] Etappe 51: Buchzustände und Filtermotiv geprüft; historischer
+  Messverweis als bedingte Obergrenze eingeordnet.
+- [x] Etappe 52: (111) und (118b) algebraisch verglichen; lokaler Faktor 2
+  im nichtkonstanten pi-Term, e-/mu-Zustände als passende Kontrollen.
+- [x] Etappe 53: Skalenfreie Tabellenrelation mit exakten Rundungsschranken
+  reproduziert. Zwei Tabellenwerte sind Eingaben, keine unabhängige Vorhersage.
+- [x] Projektpflege 2026-10-20: Einstiegsseiten und Aufgabenlisten abgeglichen;
+  389 Tests, Neutrinotabellen-Snapshot und Registervalidierung erfolgreich.
+
+- [x] Etappen 54 und 55 vom 30.11.2026 umfassen den
+  [Messvergleich](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und die
+  [W-/Z-Rechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md).
+
 ## Historischer Arbeitsstand zu Etappe 45 (2026-10-18)
 
+Historische Abschlussliste; offene Punkte gelten mit den oben genannten
+Wiederaufnahmebedingungen. Damalige Folgeaufträge sind keine neue Arbeitsreihenfolge.
+
 - [x] H016-Schlussseiten und DESY-Kataloginventar begrenzt prüfen; Suchumfang dokumentieren.
-- [ ] DESY-Seiten mit H015 abgleichen; nur konkrete zusätzliche Eingabekarten/Kalibrierungsblätter weiterverfolgen.
+- [x] DESY-Bestand gruppieren und fünf Formelblätter mit H015 abgleichen
+  (Etappe 46); weitergehende Kalibrierungssuche bleibt oben offen.
 - [ ] Neutrino-Größen vor empirischem Vergleich quellenbasiert messbaren Größen zuordnen.
 - [x] Einen H006-N0-Elektronfall getrennt gegen spaetere H010-Programme rechnen.
 - [x] Alpha3-Formeln, Alpha-/Konstanteneingaben und Rundung einzeln dokumentieren.
@@ -80,8 +138,8 @@ frühere Aufgaben und offene Quellenfragen fest.
   Ganzzahlbehandlung und fehlende Übergänge getrennt; FIND-053, keine Zielwertkalibrierung.
 - [x] H015-Alpha/Beta-Literale in H0111981 gefunden; gemeinsame Paarherleitung
   inkonsistent. FIND-054,373Tests. Keine freie Präzisions-/Y-Suche.
-- [ ] Nach diesem Quellenfortschritt F_S-/Kalibrierungsprovenienz konkret
-  weiterverfolgen; Verzweigungsprotokoll und autonome Commit-/Pull-Checkpoints.
+- [x] F_S-/Kalibrierungsprovenienz in Etappen 45/46 begrenzt weiterverfolgt
+  und Verzweigungsprotokoll ergänzt; ursprüngliche Eingabeliste bleibt offen.
 - [ ] Echte (79)-Fehlerfortpflanzung nur bei neuer r-/nu-/N4-, Parameter- und Normierungsbruecke aufnehmen; keine erfundene physikalische Fehlerschranke.
 - [ ] Nur bei neuem Beleg: genaue H006-Vorlage/Uebertragungskette oder autorisiertes Erratum klaeren; keine stillen Profilkorrekturen.
 

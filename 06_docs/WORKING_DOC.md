@@ -8,7 +8,40 @@ Wir untersuchen Burkhard Heims Theorie nicht als Gesamtweltbild, sondern mit ein
 
 Ein Teilchenbeschleuniger oder Detektor-Rohdaten sind erst relevant, wenn die Theorie eine neue experimentelle Signatur liefert. Fuer die erste Pruefung reichen PDG/NIST-Referenzwerte und Heims eigene Tabellen.
 
-## Aktueller Stand 2026-09-06
+## Stand nach Etappe 57 vom 14.12.2026
+
+63 Befundgruppen, 410 Tests erfolgreich geprüft.
+Der [Tabellenvergleich](BOOK_MASS_SCALE_2026-12-14.md) umfasst 25
+Grundmassen. Mit dem γ-Literal aus GINIT liegen 22 in ihrer Druckrundung
+und alle 25 innerhalb einer vollen letzten Einheit. Der gemeinsame
+Beitrag der Feldenergien auf S. 376 liegt mit der η-Skala auch bei
+breiter Toleranz zu tief. Die historische Ursache bleibt offen.
+
+Die [historische Kalibrierung](CALIBRATION_1982_2026-12-14.md) trennt
+die Februar-Fassungen und die DESY-Datumsangaben. Beim Elektron passt
+die relative Rechnung. Die absolute Rechnung mit gedruckten Konstanten
+liegt bei der geprüften Umrechnung um 13,56 eV über der Tabelle.
+
+Die Rekonstruktion enthält inzwischen lokale Alpha-, Auswahl-, Struktur-
+und Massenformelprüfungen sowie historische Programmvergleiche. Die
+[H015-Elektronenausgabe](H015_ELECTRON_2026-10-18.md) wurde innerhalb der
+Druckrundung reproduziert. Kalibrierung, Eingaberollen und Versionsunterschiede
+bleiben von einem unabhängigen Vorhersagetest getrennt.
+
+Der [Neutrinotabellenvergleich](NEUTRINO_TABLE_2026-10-18.md)
+stützt die allgemeine Formel (111) und eine lokale Faktor-2-Korrektur in
+(118b). Zwei Tabellenwerte dienen als Eingaben. Für eine absolute Rechnung
+fehlen passende historische Konstanteneingaben, für einen experimentellen
+Vergleich die Messgrößenzuordnung.
+
+Verbindlicher Einstieg: [RESUME](../00_admin/RESUME.md).
+[TODO](../00_admin/TODO.md) nennt die nächsten Quellenfragen;
+[RESEARCH_BRANCHES](../00_admin/RESEARCH_BRANCHES.md) dokumentiert
+abgeschlossene Zweige und Bedingungen für weitere Rechnungen.
+
+## Historischer Stand 2026-09-06: Etappen 1–6
+
+Die folgenden Folgeaufträge und Testzahlen beschreiben den damaligen Stand.
 
 Etappe6: `WAVE_CLOSURE_2026-09-06.md`. Eigenes periodisches Ringproblem
 hergeleitet, keine behauptete Schliessung des Heim-H-Modells. N1, Radius,

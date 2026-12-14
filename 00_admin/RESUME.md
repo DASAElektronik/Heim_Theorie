@@ -1,18 +1,47 @@
 # Wiedereinstieg
 
-Aktualisiert: 2026-11-30.
+## Aktuell · Etappe 57 vom 14.12.2026
 
-Der Audit ist mit Etappe 55 abgeschlossen. Der
-[Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) bündelt die
-belastbaren Aussagen und die offenen Fragen. Die folgenden Einträge
-dokumentieren den Arbeitsstand für einen eventuellen Wiedereinstieg.
+[Massentabelle und Feldwerte](../06_docs/BOOK_MASS_SCALE_2026-12-14.md) ·
+[Grafik](../07_outputs/figures/buchskala_25.svg) ·
+[Rechenläufe](../scripts/README.md). 63 Befundgruppen, 410 Tests bestanden.
 
-Grafischer Einstieg: `output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf`
-(zwei Seiten), drei SVGs mit Erläuterungen unter `07_outputs/figures/`.
-Generator `scripts/build_audit_overview.py`; eigene Übersicht zu Etappen39/40,
-keine neue Forschungsrechnung. PDF-Seiten visuell geprüft.
+- FIND-062 prüft alle 25 Zeilen mit den gedruckten Zuständen. Nur γ aus
+  GINIT einzusetzen trifft 22 Druckrundungen. Allein der GINIT-Faktor für
+  kg in MeV trifft keine. U und γ sind aus den Massen allein nicht trennbar.
+- FIND-063 zeigt die Lücke zwischen η und e₀ bei halber letzter Einheit.
+  Bei einer vollen Einheit verschwindet sie. Der gemeinsame Feldbeitrag
+  auf S. 376 bleibt auch dann um mehr als 0,107 eV zu klein.
+- [Nächste Quellenfrage](TODO.md) ist die konkrete Fassung von (111b)
+  und der Eingaben hinter den beiden Tabellen. Historische Wahl von γ,
+  Umrechnung und Feldkoeffizienten weiterhin offen.
 
-## Letzte Etappe 55 – W-/Z-Rechnung mit festen Resonanzordnungen
+## Vorarbeit · Etappe 56 vom 14.12.2026
+
+[Historische Kalibrierung](../06_docs/CALIBRATION_1982_2026-12-14.md)
+und [Quellennachweise](../03_notes/CALIBRATION_1982_SOURCES_2026-12-14.md).
+61 Befundgruppen, 396 Tests bestanden. Die Registerprüfung und die
+gespeicherte Kalibrierungsrechnung sind erfolgreich geprüft.
+
+- FIND-060 trennt J0023 und J0043. Die auf Blatt 2 gedruckten Zahlen
+  entsprechen dem GINIT- bzw. Buchpaar. Job 1286 trägt einen Gruß vom
+  26.7.1982 und ein Maschinenprotokoll vom 24.7.1982.
+- FIND-061 rekonstruiert D_e für den Buchdruck. Das Verhältnis e₀/e⁻
+  passt zur Tabelle. Die Energie von e⁻ liegt bei der geprüften Umrechnung
+  13,56 eV darüber. Die neutrale Gegenprobe ergibt nach Abzug des Feldterms
+  eine Lücke über 12,3245 eV. Keine historische Eingabe wurde ersetzt.
+- [Als Nächstes](TODO.md) die Fahnen zum Tabellenanhang und die originalen
+  Eingaben am SE-90D suchen. Kartons 14/15 und 18 laut S007, außerdem das
+  dort auf S. 137 genannte 38-seitige Massenmanuskript. Den GINIT-Wert für
+  gamma nicht aufgrund der Zahlenähnlichkeit als Buchwert übernehmen.
+
+## Abschluss des Audits am 30.11.2026
+
+Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md) bündelt
+die Befunde der Etappen bis 55 und die offenen Fragen. Die beiden
+Dezemberarbeiten ergänzen diesen Stand als Etappen 56 und 57.
+
+## Etappe 55 – W-/Z-Rechnung mit festen Resonanzordnungen
 
 Die [Buchnachrechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) liest die
 vier Klammerzahlen als Resonanzordnungen von K- bzw. π-Grundmustern.
@@ -36,7 +65,22 @@ Für den Neutrinozweig ist die nächste Voraussetzung eine Prozessgleichung.
 Für W und Z können die α-/β-Zuordnung und der Rechenweg eigenständig
 quellengeprüft werden. Der historische M007-Volltext bleibt offen.
 
-## Verlauf – Etappe 53, Neutrinotabellenrelation geklärt
+## Verlauf der Projektpflege vom 20.10.2026
+
+Am 2026-10-20 erneut geprüft: 389 Tests erfolgreich, gespeichertes Ergebnis
+der Neutrinotabellenrelation unverändert und Metadatenintegrität des
+Befundregisters bestätigt. Diese Prüfungen bestätigen den Rechen- und
+Dokumentationsstand, nicht die physikalische Gültigkeit der Theorie.
+Aktuelle Aufgaben stehen in [TODO.md](TODO.md); ältere Einträge unter
+„Verlauf“ beschreiben den damaligen Stand, einschließlich damaliger
+Sicherungsstände und Folgeaufträge.
+
+Grafischer Einstieg: `output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf`
+(zwei Seiten), drei SVGs mit Erläuterungen unter `07_outputs/figures/`.
+Generator `scripts/build_audit_overview.py`; eigene Übersicht zu Etappen39/40,
+keine neue Forschungsrechnung. PDF-Seiten visuell geprüft.
+
+## Verlauf der Etappe 53, Neutrinotabellenrelation geklärt
 
 Bericht `06_docs/NEUTRINO_TABLE_2026-10-18.md`;59 Befunde,389 Tests.
 Etappe46 DESY-Fotos klassifiziert;47/48 Xi-Integerfehler und Folgen;
@@ -53,6 +97,25 @@ M007 nur APS-Abstract/Bibliografie, kein Volltext. C-Port nicht mit
 H007/B65 oder Buch identifizieren. Git-Push funktioniert über
 `scripts/git_remote.py`; Pull-Schreibsperre siehe `GIT_SYNC.md`.
 Autonome Fortsetzung und regelmäßige Commits/Pushs sind autorisiert.
+
+## Damaliger Einstieg nach Etappe 53
+
+Der lokale Tabellenvergleich ist abgeschlossen. Die
+[Forschungszweige](RESEARCH_BRANCHES.md) legen fest, welche neuen Belege
+eine weitere Rechnung ermöglichen:
+
+1. Ursprüngliche F_S-Arbeitstabelle und vollständige H004-Konstanten-/
+   Kalibrierungseingaben suchen; bekannte DESY-Zuordnungen aus Etappe 46
+   als Ausgangspunkt nutzen. Keine bereits erfolgte Inventarisierung wiederholen.
+2. Für die Neutrino-Interpretation eine Heim-seitige Messgleichung suchen;
+   M007 liegt bislang nur als Abstract/Bibliografie vor. Der historische
+   Messverweis liefert eine bedingte Obergrenze.
+3. Xi nur bei neuem Zustands-/Ausdruckbeleg einschließlich Programmfassung
+   und IK4-Behandlung numerisch fortsetzen.
+
+Ohne einen solchen Beleg bleiben diese Rechnungen geparkt. Keine freie
+Faktor-, Y- oder Präzisionssuche und kein moderner Massenvergleich auf Basis
+einer ungeklärten Messgrößenzuordnung.
 
 ## Verlauf: Etappe 45, begrenzte Archivprüfung abgeschlossen
 

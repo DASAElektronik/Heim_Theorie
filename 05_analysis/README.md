@@ -1,6 +1,27 @@
 # Analyse
 
-## Aktuell: enger historischer N0-Vergleich
+## Stand nach Etappe 57 vom 14.12.2026
+
+Hier liegen gespeicherte Rechnungen, Diagnosen und Quelleninventare.
+Die Ergebnisse haben jeweils einen begrenzten Prüfvertrag; sie bilden
+keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
+
+| Ergebnisdatei | Inhalt und Grenze |
+|---|---|
+| [book_mass_scale_results.json](book_mass_scale_results.json) | 25 Grundmassen, vier Skalenvergleiche und Feldwerte. Zonen vorgegeben, keine Zustandsauswahl |
+| [h015_electron_results.json](h015_electron_results.json) | Historischer Elektron-Grundzustand mit festen H015-Eingaben, Ausgabe innerhalb Druckrundung reproduziert |
+| [electron_versions_results.json](electron_versions_results.json) | Quantitativer Versionsvergleich, keine neue Kalibrierung |
+| [desy_collection_sources.json](desy_collection_sources.json) | Inventar und Hashes des DESY-Fotobestands, keine vollständige Transkription |
+| [xi_integer_results.json](xi_integer_results.json) | Integerfehler und KQ-Zuordnung, keine historische Xi-Massenreproduktion |
+| [neutrino_field_bridge_results.json](neutrino_field_bridge_results.json) | Begrenzte algebraische Gegenprobe zur B65-/C-Port-Gleichsetzung |
+| [neutrino_book_algebra_results.json](neutrino_book_algebra_results.json) | Vergleich (111)/(118b), lokaler pi-Faktor |
+| [neutrino_table_results.json](neutrino_table_results.json) | Skalenfreie Tabellenrelation mit exakten Rundungsschranken; zwei Tabellenwerte als Eingaben |
+| [calibration_1982_results.json](calibration_1982_results.json) | DESY-Daten, Kopplungspaare und Druckvergleich der Buchskala mit rationaler Schranke für die neutrale Gegenprobe |
+
+Prüfaufrufe: [Skripte](../scripts/README.md).
+Grenzen und nächste Quellenaufträge: [Wiedereinstieg](../00_admin/RESUME.md).
+
+## Historischer N0-Vergleich
 
 `historical_n0_results.json` enthaelt 64 vorab festgelegte Formel-/Inputzellen,
 eine alternative H006-Wurzelreichweite, zwei Attributionsketten und einen

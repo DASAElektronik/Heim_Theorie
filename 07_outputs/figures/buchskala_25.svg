@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1280" viewBox="0 0 1120 1280" role="img" aria-labelledby="name desc">
+<title id="name">Eine Skala für 25 Massen?</title>
+<desc id="desc">Die Referenz mit dem DESY-Wert für Gamma trifft 22 Druckintervalle. Die Bereiche für Eta und das neutrale Elektron sind sogar voneinander getrennt.</desc>
+<rect width="1120" height="1280" fill="#ffffff"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif">
+<text x="46" y="45" text-anchor="start" font-size="15" font-weight="700" fill="#00766e">HEIM   /   BAND II     ·     TABELLE 372     /     ETAPPE 57</text>
+<text x="46" y="96" text-anchor="start" font-size="39" font-weight="700" fill="#142f46">Eine Skala für 25 Massen?</text>
+<text x="46" y="135" text-anchor="start" font-size="20" font-weight="400" fill="#142f46">Mit dem DESY-Wert für γ und den übrigen Buchwerten treffen 22 Zeilen ihre Druckrundung.</text>
+<text x="46" y="165" text-anchor="start" font-size="19" font-weight="400" fill="#142f46">Die Balken für η und e₀ liegen auseinander. Auch eine verschobene Linie kann nicht beide treffen.</text>
+<line x1="46" x2="1074" y1="194" y2="194" stroke="#abc1ce" stroke-width="1"/>
+<text x="48" y="228" text-anchor="start" font-size="17" font-weight="700" fill="#425d71">Zeile</text>
+<text x="459" y="228" text-anchor="middle" font-size="17" font-weight="700" fill="#425d71">Erforderliche Skala S abzüglich Referenz in meV</text>
+<text x="930" y="228" text-anchor="end" font-size="17" font-weight="700" fill="#425d71">ΔE in eV</text>
+<text x="1074" y="228" text-anchor="end" font-size="17" font-weight="700" fill="#425d71">Rundung</text>
+<rect x="44" y="274" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="340" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="406" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="472" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="538" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="604" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="670" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="736" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="802" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="868" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="934" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="1000" width="1032" height="33" fill="#f3f7f9"/>
+<rect x="44" y="1066" width="1032" height="33" fill="#f3f7f9"/>
+<text x="131" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">−2,0</text>
+<line x1="131" x2="131" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="213" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">−1,5</text>
+<line x1="213" x2="213" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="295" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">−1,0</text>
+<line x1="295" x2="295" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="377" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">−0,5</text>
+<line x1="377" x2="377" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="459" y="260" text-anchor="middle" font-size="16" font-weight="700" fill="#425d71">0</text>
+<line x1="459" x2="459" y1="270" y2="1100" stroke="#142f46" stroke-width="2"/>
+<text x="541" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">0,5</text>
+<line x1="541" x2="541" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="623" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">1,0</text>
+<line x1="623" x2="623" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="705" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">1,5</text>
+<line x1="705" x2="705" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="787" y="260" text-anchor="middle" font-size="16" font-weight="400" fill="#425d71">2,0</text>
+<line x1="787" x2="787" y1="270" y2="1100" stroke="#ccdce3" stroke-width="1"/>
+<text x="51" y="296" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">η</text>
+<line x1="400.353" x2="469.735" y1="290" y2="290" stroke="#00766e" stroke-width="5"/>
+<line x1="400.353" x2="400.353" y1="283" y2="297" stroke="#00766e" stroke-width="2"/>
+<line x1="469.735" x2="469.735" y1="283" y2="297" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="290" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="296" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+34,53</text>
+<text x="1074" y="296" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="329" text-anchor="start" font-size="19" font-weight="700" fill="#b63b1c">e₀</text>
+<line x1="496.104" x2="571.265" y1="323" y2="323" stroke="#b63b1c" stroke-width="5"/>
+<line x1="496.104" x2="496.104" y1="316" y2="330" stroke="#b63b1c" stroke-width="2"/>
+<line x1="571.265" x2="571.265" y1="316" y2="330" stroke="#b63b1c" stroke-width="2"/>
+<text x="930" y="329" text-anchor="end" font-size="17" font-weight="700" fill="#b63b1c">−0,0994</text>
+<text x="1074" y="329" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±0,05</text>
+<text x="51" y="362" text-anchor="start" font-size="19" font-weight="700" fill="#b63b1c">e⁻</text>
+<line x1="486.747" x2="561.302" y1="356" y2="356" stroke="#b63b1c" stroke-width="5"/>
+<line x1="486.747" x2="486.747" y1="349" y2="363" stroke="#b63b1c" stroke-width="2"/>
+<line x1="561.302" x2="561.302" y1="349" y2="363" stroke="#b63b1c" stroke-width="2"/>
+<text x="930" y="362" text-anchor="end" font-size="17" font-weight="700" fill="#b63b1c">−0,0873</text>
+<text x="1074" y="362" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±0,05</text>
+<text x="51" y="395" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">μ⁻</text>
+<line x1="266.483" x2="626.862" y1="389" y2="389" stroke="#00766e" stroke-width="5"/>
+<line x1="266.483" x2="266.483" y1="382" y2="396" stroke="#00766e" stroke-width="2"/>
+<line x1="626.862" x2="626.862" y1="382" y2="396" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="389" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="395" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+3,42</text>
+<text x="1074" y="395" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="428" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">K⁰</text>
+<line x1="424.716" x2="501.228" y1="422" y2="422" stroke="#00766e" stroke-width="5"/>
+<line x1="424.716" x2="424.716" y1="415" y2="429" stroke="#00766e" stroke-width="2"/>
+<line x1="501.228" x2="501.228" y1="415" y2="429" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="422" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="428" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−5,19</text>
+<text x="1074" y="428" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="461" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">K⁺</text>
+<line x1="425.97" x2="503.102" y1="455" y2="455" stroke="#00766e" stroke-width="5"/>
+<line x1="425.97" x2="425.97" y1="448" y2="462" stroke="#00766e" stroke-width="2"/>
+<line x1="503.102" x2="503.102" y1="448" y2="462" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="455" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="461" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−7,18</text>
+<text x="1074" y="461" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="494" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">π⁰</text>
+<line x1="265.453" x2="547.586" y1="488" y2="488" stroke="#00766e" stroke-width="5"/>
+<line x1="265.453" x2="265.453" y1="481" y2="495" stroke="#00766e" stroke-width="2"/>
+<line x1="547.586" x2="547.586" y1="481" y2="495" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="488" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="494" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+18,60</text>
+<text x="1074" y="494" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="527" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">π±</text>
+<line x1="202.385" x2="475.21" y1="521" y2="521" stroke="#00766e" stroke-width="5"/>
+<line x1="202.385" x2="202.385" y1="514" y2="528" stroke="#00766e" stroke-width="2"/>
+<line x1="475.21" x2="475.21" y1="514" y2="528" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="521" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="527" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+44,06</text>
+<text x="1074" y="527" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="560" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Λ</text>
+<line x1="340.938" x2="682.256" y1="554" y2="554" stroke="#00766e" stroke-width="5"/>
+<line x1="340.938" x2="340.938" y1="547" y2="561" stroke="#00766e" stroke-width="2"/>
+<line x1="682.256" x2="682.256" y1="547" y2="561" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="554" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="560" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−154,10</text>
+<text x="1074" y="560" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="593" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Ω⁻</text>
+<line x1="396.095" x2="623.78" y1="587" y2="587" stroke="#00766e" stroke-width="5"/>
+<line x1="396.095" x2="396.095" y1="580" y2="594" stroke="#00766e" stroke-width="2"/>
+<line x1="623.78" x2="623.78" y1="580" y2="594" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="587" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="593" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−223,72</text>
+<text x="1074" y="593" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="626" text-anchor="start" font-size="19" font-weight="700" fill="#b63b1c">p</text>
+<line x1="461.265" x2="501.848" y1="620" y2="620" stroke="#b63b1c" stroke-width="5"/>
+<line x1="461.265" x2="461.265" y1="613" y2="627" stroke="#b63b1c" stroke-width="2"/>
+<line x1="501.848" x2="501.848" y1="613" y2="627" stroke="#b63b1c" stroke-width="2"/>
+<text x="930" y="626" text-anchor="end" font-size="17" font-weight="700" fill="#b63b1c">−55,58</text>
+<text x="1074" y="626" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="659" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">n</text>
+<line x1="455.485" x2="496.011" y1="653" y2="653" stroke="#00766e" stroke-width="5"/>
+<line x1="455.485" x2="455.485" y1="646" y2="660" stroke="#00766e" stroke-width="2"/>
+<line x1="496.011" x2="496.011" y1="646" y2="660" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="653" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="659" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−41,33</text>
+<text x="1074" y="659" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±50</text>
+<text x="51" y="692" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Ξ⁰</text>
+<line x1="420.414" x2="710.024" y1="686" y2="686" stroke="#00766e" stroke-width="5"/>
+<line x1="420.414" x2="420.414" y1="679" y2="693" stroke="#00766e" stroke-width="2"/>
+<line x1="710.024" x2="710.024" y1="679" y2="693" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="686" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="692" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−366,77</text>
+<text x="1074" y="692" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="725" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Ξ⁻</text>
+<line x1="191.085" x2="479.263" y1="719" y2="719" stroke="#00766e" stroke-width="5"/>
+<line x1="191.085" x2="191.085" y1="712" y2="726" stroke="#00766e" stroke-width="2"/>
+<line x1="479.263" x2="479.263" y1="712" y2="726" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="719" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="725" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+429,69</text>
+<text x="1074" y="725" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="758" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Σ⁺</text>
+<line x1="296.445" x2="616.597" y1="752" y2="752" stroke="#00766e" stroke-width="5"/>
+<line x1="296.445" x2="296.445" y1="745" y2="759" stroke="#00766e" stroke-width="2"/>
+<line x1="616.597" x2="616.597" y1="745" y2="759" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="752" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="758" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+7,74</text>
+<text x="1074" y="758" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="791" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Σ⁰</text>
+<line x1="236.127" x2="555.448" y1="785" y2="785" stroke="#00766e" stroke-width="5"/>
+<line x1="236.127" x2="236.127" y1="778" y2="792" stroke="#00766e" stroke-width="2"/>
+<line x1="555.448" x2="555.448" y1="778" y2="792" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="785" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="791" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+197,96</text>
+<text x="1074" y="791" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="824" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Σ⁻</text>
+<line x1="232.59" x2="550.613" y1="818" y2="818" stroke="#00766e" stroke-width="5"/>
+<line x1="232.59" x2="232.59" y1="811" y2="825" stroke="#00766e" stroke-width="2"/>
+<line x1="550.613" x2="550.613" y1="811" y2="825" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="818" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="824" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+211,93</text>
+<text x="1074" y="824" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="857" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">o⁺</text>
+<line x1="272.521" x2="519.738" y1="851" y2="851" stroke="#00766e" stroke-width="5"/>
+<line x1="272.521" x2="272.521" y1="844" y2="858" stroke="#00766e" stroke-width="2"/>
+<line x1="519.738" x2="519.738" y1="844" y2="858" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="851" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="857" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+254,31</text>
+<text x="1074" y="857" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="890" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">o⁰</text>
+<line x1="440.036" x2="685.751" y1="884" y2="884" stroke="#00766e" stroke-width="5"/>
+<line x1="440.036" x2="440.036" y1="877" y2="891" stroke="#00766e" stroke-width="2"/>
+<line x1="685.751" x2="685.751" y1="877" y2="891" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="884" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="890" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−422,82</text>
+<text x="1074" y="890" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="923" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">o⁻</text>
+<line x1="255.81" x2="504.451" y1="917" y2="917" stroke="#00766e" stroke-width="5"/>
+<line x1="255.81" x2="255.81" y1="910" y2="924" stroke="#00766e" stroke-width="2"/>
+<line x1="504.451" x2="504.451" y1="910" y2="924" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="917" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="923" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+317,20</text>
+<text x="1074" y="923" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="956" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">o⁻⁻</text>
+<line x1="456.202" x2="704.332" y1="950" y2="950" stroke="#00766e" stroke-width="5"/>
+<line x1="456.202" x2="456.202" y1="943" y2="957" stroke="#00766e" stroke-width="2"/>
+<line x1="704.332" x2="704.332" y1="943" y2="957" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="950" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="956" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−488,72</text>
+<text x="1074" y="956" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="989" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Δ⁺⁺</text>
+<line x1="399.97" x2="709.323" y1="983" y2="983" stroke="#00766e" stroke-width="5"/>
+<line x1="399.97" x2="399.97" y1="976" y2="990" stroke="#00766e" stroke-width="2"/>
+<line x1="709.323" x2="709.323" y1="976" y2="990" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="983" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="989" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−309,18</text>
+<text x="1074" y="989" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="1022" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Δ⁺</text>
+<line x1="206.985" x2="516.512" y1="1016" y2="1016" stroke="#00766e" stroke-width="5"/>
+<line x1="206.985" x2="206.985" y1="1009" y2="1023" stroke="#00766e" stroke-width="2"/>
+<line x1="516.512" x2="516.512" y1="1009" y2="1023" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="1016" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="1022" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">+314,20</text>
+<text x="1074" y="1022" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="1055" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Δ⁰</text>
+<line x1="389.088" x2="698.351" y1="1049" y2="1049" stroke="#00766e" stroke-width="5"/>
+<line x1="389.088" x2="389.088" y1="1042" y2="1056" stroke="#00766e" stroke-width="2"/>
+<line x1="698.351" x2="698.351" y1="1042" y2="1056" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="1049" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="1055" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−273,94</text>
+<text x="1074" y="1055" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<text x="51" y="1088" text-anchor="start" font-size="19" font-weight="700" fill="#142f46">Δ⁻</text>
+<line x1="413.023" x2="721.101" y1="1082" y2="1082" stroke="#00766e" stroke-width="5"/>
+<line x1="413.023" x2="413.023" y1="1075" y2="1089" stroke="#00766e" stroke-width="2"/>
+<line x1="721.101" x2="721.101" y1="1075" y2="1089" stroke="#00766e" stroke-width="2"/>
+<circle cx="459" cy="1082" r="4" fill="white" stroke="#142f46" stroke-width="2"/>
+<text x="930" y="1088" text-anchor="end" font-size="17" font-weight="400" fill="#00766e">−350,76</text>
+<text x="1074" y="1088" text-anchor="end" font-size="17" font-weight="400" fill="#425d71">±500</text>
+<line x1="46" x2="1074" y1="1112" y2="1112" stroke="#abc1ce" stroke-width="1"/>
+<text x="46" y="1146" text-anchor="start" font-size="17" font-weight="700" fill="#142f46">Referenz</text>
+<text x="154" y="1146" text-anchor="start" font-size="17" font-weight="400" fill="#142f46">S = 2321,794605652 eV   ·   γ = 6,6732 × 10⁻¹¹ SI   ·   c = 299 792 458 m/s</text>
+<text x="46" y="1178" text-anchor="start" font-size="17" font-weight="400" fill="#425d71">Balken zeigen die für jede Zeile zulässige Skala einschließlich Druckrundung der Kopplungen.</text>
+<text x="46" y="1206" text-anchor="start" font-size="17" font-weight="400" fill="#425d71">ΔE ist Rechenwert minus Buchwert bei festem S und mittleren Kopplungen. Rot markiert die drei Abstände</text>
+<text x="46" y="1232" text-anchor="start" font-size="17" font-weight="400" fill="#425d71">außerhalb der Rundung. Das sind Vergleiche mit Heims Tabelle und keine Messfehler.</text>
+<text x="46" y="1261" text-anchor="start" font-size="15" font-weight="400" fill="#425d71">Eigene Rechnung nach B. Heim (1996), S. 343–344 und 371–372. Stand 14.12.2026.</text>
+</g>
+</svg>

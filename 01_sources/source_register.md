@@ -1,8 +1,21 @@
 # Quellenregister
 
-Stand: 2026-10-18 (Grundinventar: 2026-05-14).
+Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
+
+## Massentabelle vom 14.12.2026
+
+Etappe 57 nutzt H004 Druck 372 und 376 für die [Abschrift aller 25
+Grundmassen und sechs Feldwerte](../04_reconstruction/alpha_audit/book_mass_inputs.json).
+[Seiten, Profil und Vergleich](../06_docs/BOOK_MASS_SCALE_2026-12-14.md)
+mit den bereits erfassten H015, H017 und M006.
+
+## Kalibrierung vom 14.12.2026
+
+Etappe 56 ergänzt H018–H020 und S007–S008 und vergleicht H017 mit H004.
+[Geprüfte Seiten und Hashes](../03_notes/CALIBRATION_1982_SOURCES_2026-12-14.md)
+und [Rechnung](../06_docs/CALIBRATION_1982_2026-12-14.md).
 
 ## Enger Prüfstand 2026-10-18
 
@@ -332,6 +345,9 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | H015 | Primaerdokument-Kandidat: fotografierte Listings/Typoskript | Archivtitel1982 Heim DESY sortiert OCR,43 PDF-Seiten; heutige Digitalisierung | https://burkhardheim.de/media/f/c57c27a0-3692-5fae-920d-5ba89ad58349 | GBASE-ALF3 auf PDF22 bildlich geprueft; Datums-/Echtheitsgrenzen und SHA256 in03_notes/ALPHA3_ORIGIN_SOURCES_2026-09-06.md; kein Programmlauf |
 | H016 | Autorbezeichneter Überblicksscan mit späteren Bearbeitungsspuren | Über die Herleitung der Heimschen Massenformel, Deckblatt1995;10 PDF-Seiten | https://burkhardheim.de/media/f/2ba6776a-dec9-5062-8cba-b098e763e555 | PDF1/8/9/10 vollständig visuell gelesen; Umfang und Datierungsgrenzen in06_docs/FS_ARCHIVE_2026-10-18.md, SHA256 in05_analysis/fs_archive_sources.json |
 | H017 | Heterogener fotografierter Archivbestand | DESY-Sammlung:127 nummerierte Fotos, mehrere Autoren und Dokumentstände | https://burkhardheim.de/media/w/e99df44e-175f-5e13-8660-d7da7a9897b1 | Einzelnachweise/SHA256 in05_analysis/desy_collection_sources.json; begrenzter visueller Umfang in06_docs/DESY_COLLECTION_2026-10-18.md |
+| H018 | B. Heim, Typoskript J0023 | Zur Beschreibung der Elementarkorpuskeln, Schlussblatt 25.2.1982 | https://burkhardheim.de/media/f/edcd2fc8-6f47-5347-aebf-34c5d96148be | PDF 1–3 und 8, Kopplungspaar wie GINIT |
+| H019 | B. Heim, Typoskript J0043 mit Annotationen | Zur Beschreibung der Elementarkorpuskeln, Schlussblatt 25.2.1982 | https://burkhardheim.de/media/f/19926377-7432-5079-9177-d2a5553c36aa | PDF 1–3, 5 und 8, Kopplungspaar wie H004. Reihenfolge der Bearbeitungen offen |
+| H020 | B. Heim, Typoskript J0031, undatiert | Bemerkungen zu Elementarstrukturen der Materie Band II | https://burkhardheim.de/media/f/002abef9-302c-5d47-80f6-3f428b518ad8 | Insbesondere Druck 30 / PDF 32 zum empirischen Ursprung von (111) |
 
 ## Einordnung und Rekonstruktion
 
@@ -343,6 +359,8 @@ Keine neuen Quellen oder stillen Rechenprofilwechsel; Umfang/Hashes:
 | S004 | Sekundaer / Protosimplex | Protosimplex ueber Burkhard Heim | https://www.engon.de/protosimplex/px_heimd.htm | gefunden |
 | S005 | Herausgeberrekonstruktion, nicht Heim-Urschrift | I. von Ludwiger/K. Gruener: Zur Herleitung der Heimschen Massenformel, Kapitel D, IGW2003 | https://heim-theory.com/wp-content/uploads/2026/03/D_Zur_Herleitung_Der_Heimschen_Massenformel.pdf | Druck59-61 visuell geprueft; direkte Quelle fuer damaligen Kenntnisstand der Herausgeber |
 | S006 | Herausgeber-Tabellenzusammenstellung, nicht Heim-Urschrift | Forschungskreis Heimsche Theorie: Ausgewaehlte Ergebnisse, Kapitel G, IGW2003 | https://heim-theory.com/wp-content/uploads/2026/03/G_Ausgewaehlte_Ergebnisse.pdf | PDF1/2/3/6/7 visuell geprueft; N=0-Quantenzahlen von N>0-Delta-Resonanzen getrennt, keine Massenvalidierung |
+| S007 | Nachlassbericht | Holger-Detlef Klein, Der Nachlass des Physikers Burkhard Heim, Northeimer Jahrbuch 2012 | https://burkhardheim.de/media/f/6ba56817-3265-5680-be07-3675c7a0f7a2 | Druck 127–128, 137, 143. Übersicht und Hinweise, keine Einsicht in die Kartons |
+| S008 | Archivfotos | Heim Unterlagen Northeim Fotos | https://burkhardheim.de/media/f/0c116ab4-3936-50f3-b36e-87efa12a2b14 | PDF 42, Foto der Bestandsübersicht. Ergänzt S007 |
 
 ## Messdaten und Referenzen
 

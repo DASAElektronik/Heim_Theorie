@@ -1,5 +1,44 @@
 # Skripte
 
+## Prüfstand nach Etappe 57 vom 14.12.2026
+
+410 Tests bestanden. Alle Aufrufe gelten ab Projektwurzel.
+`--check` vergleicht gespeicherte Ergebnisse.
+
+```powershell
+py -3.13 -B -m unittest discover -s tests
+py -3.13 -B scripts/validate_finding_register.py
+py -3.13 -B scripts/audit_neutrino_table.py --check
+py -3.13 -B scripts/audit_calibration_1982.py --check
+py -3.13 -B scripts/audit_book_mass_scale.py --check
+py -3.13 -B scripts/plot_book_mass_scale.py --check
+```
+
+Die Registerprüfung bestätigt Metadatenintegrität, nicht die Wahrheit
+der Befunde. Tests ersetzen weder Quellenprüfung noch physikalische Validierung.
+
+### Rechner der Etappen 40–57
+
+| Skript | Prüfbereich |
+|---|---|
+| `audit_book_wz.py` | Vier Resonanzordnungen und W-/Z-Strukturprüfung aus dem Novemberbericht |
+| `audit_book_mass_scale.py` | 25 Zustände im Buchprofil, vier Skalen, neutrale Ganzzahlsummen und Feldwerte |
+| `plot_book_mass_scale.py` | SVG der 25 Rundungsintervalle aus den gespeicherten Ergebnissen |
+| `audit_constants_anchor.py` | Bedingte Kalibrierungsinversion und Konstantenkonsistenz |
+| `audit_historical_constants.py` | Fotografierter H015-Konstantensatz |
+| `audit_h015_electron.py` | Historischer H015-Elektron-Grundzustand |
+| `audit_electron_versions.py` | Elektron-Versionsvergleich |
+| `audit_alpha_literal_origin.py` | Frühe Alpha-/Beta-Eingabewerte |
+| `audit_xi_integer.py` | Xi-Integerdivision und KQ-Zuordnung |
+| `audit_neutrino_field_bridge.py` | Begrenzte B65-/C-Feldextraktionsgegenprobe |
+| `audit_neutrino_book_algebra.py` | Buchinterner (111)/(118b)-Vergleich |
+| `audit_neutrino_table.py` | Skalenfreie Neutrinotabellenrelation mit exakten Schranken |
+| `audit_calibration_1982.py` | Formelblätter, DESY-Datierung, Dₑ und Prüfung der Buchskala |
+
+Quellenumfang und Grenzen stehen in den jeweiligen Berichten unter
+`06_docs/`; aktuelle Aufgaben in [RESUME](../00_admin/RESUME.md).
+Die folgenden Abschnitte bewahren frühere Prüfaufrufe und damalige Testzahlen.
+
 ## Etappe38: exakte Massenformel-Identitäten
 
 Kein neuer produktiver Massenrechner; nur synthetische exakte Prüfungen:

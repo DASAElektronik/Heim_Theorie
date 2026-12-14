@@ -1,6 +1,7 @@
 # Verstaendnis vor externer Bewertung
 
-Stand: 2026-10-18. Ausdrueckliche Nutzerreihenfolge: erst die Theorie verstehen,
+Forschungsstand vom 14.12.2026 nach Etappe 57.
+Ausdrueckliche Nutzerreihenfolge: erst die Theorie verstehen,
 danach neuere Arbeiten auf Widerlegung und moegliche neue Ansaetze pruefen.
 Das laufende Projekt beginnt bei Alpha/Massenformel; daraus darf kein bereits
 vollstaendiges Verstaendnis der Gesamttheorie abgeleitet werden.
@@ -9,13 +10,13 @@ vollstaendiges Verstaendnis der Gesamttheorie abgeleitet werden.
 
 | Block | Was verstanden/reproduziert sein muss | Stand |
 |---|---|---|
-| Quellen und Versionen | Original, spaetere Abschrift, Erweiterung, offene Herkunft | Etappen18/23: lokale Buch-/Listing-/Typoskriptbruecken belegt; keine gemeinsame vollstaendige 1982-Fassung, Ueberlieferung teilweise offen |
+| Quellen und Versionen | Original, spaetere Abschrift, Erweiterung, offene Herkunft | Etappen 41–46: fotografierte Konstanten und Elektronenausgabe reproduziert, Versionsunterschiede eingegrenzt, Alpha-/Beta-Literale 1981 belegt und DESY-Bestand gruppiert. Keine gemeinsame vollständige 1982-Fassung; ursprüngliche Kalibrierung offen |
 | Alpha-Grundkette | eta, vartheta, A_k, Ladungsmittelung, Korrelation, Y3 und Zweige | Buchindizes/Mittelung rekonstruiert; Energie/Wellenkontexte getrennt, Kinematik und physikalische Schliessung offen |
 | Grundbegriffe | Heim-eigene Raum-/Strukturbegriffe, metronische Operationen, messbare Zuordnung | M2/M2a-Endpunkte und M7-Ausdruck lokal rekonstruiert; gemeinsames Operatorgitter, reale Potentialpfade und Gesamtgrundlagen offen |
-| Massenformel | Einheiten, Konstanten, Quantenzahlen, Auswahlregeln, ein vollstaendiger Rechenfall | Enger Elektron-N0-Pfad/H010-Vergleich reproduziert. Etappen27-30 A16-Herleitungsgrenze, Buch-Auswahl und fixierte Buchinputs getrennt; N=(14,9,13,7) verletzt direkte107/107a. Etappe35 aendert A beidseitig vorab; Etappe36 fuehrt den z3-Sattigungszweig robust zu N=(14,10,1,0), das direkte Gates besteht, aber die feste108-Diagnose nicht erhaelt. Etappe37 findet keine Quellenregel, die einen diskreten108-Rest projiziert oder toleriert; Naeherungsstatus, dynamische Auswahl und physikalische Begruendung bleiben offen. Keine Myonmasse |
-| Reichweite | Was sind Modellannahmen, reale Beobachtungen und rein interne Groessen? | Insbesondere Neutrino-Feldmassen und Zweigbedeutung abzugrenzen |
-| Verstaendnisbilanz | Herleitungskarte und verbleibende Luecken gemeinsam beurteilen | Etappe24 aktualisiert Etappe15; alle34Befundgruppen eingeordnet, kein vollstaendiges Theorieverstaendnis |
-| Externe Bewertung | Passende neuere Primaerarbeiten, Messgroessen, Gueltigkeitsbereiche | Bewusst zurueckgestellt |
+| Massenformel | Einheiten, Konstanten, Quantenzahlen, Auswahlregeln, ein vollstaendiger Rechenfall | Enger Elektron-N0-Pfad/H010-Vergleich reproduziert. Etappen27-30 A16-Herleitungsgrenze, Buch-Auswahl und fixierte Buchinputs getrennt; N=(14,9,13,7) verletzt direkte107/107a. Etappe35 aendert A beidseitig vorab; Etappe36 fuehrt den z3-Sattigungszweig robust zu N=(14,10,1,0), das direkte Gates besteht, aber die feste108-Diagnose nicht erhaelt. Etappe37 findet keine Quellenregel, die einen diskreten108-Rest projiziert oder toleriert; Naeherungsstatus, dynamische Auswahl und physikalische Begruendung bleiben offen. Keine daraus abgeleitete Myonmasse. Etappe 57 prüft alle 25 Druckwerte mit vorgegebenen Zonen unabhängig von dieser Auswahlfrage. |
+| Reichweite | Was sind Modellannahmen, reale Beobachtungen und rein interne Groessen? | Etappen 49–53 trennen Neutrino-Feldgrößen, Portnamen und historische Obergrenze. Etappe 57 bestätigt die μ- und π-Relationen nach (111) und grenzt die Feldabweichung mit η ein. Messgleichung und Originaleingaben offen |
+| Verstaendnisbilanz | Herleitungskarte und verbleibende Luecken gemeinsam beurteilen | 63 Befundgruppen. Die letzte zusammenhängende Verständnisbilanz ist Etappe 24. Spätere Einzelberichte und Forschungszweige ergänzen sie; keine neue Gesamtbilanz oder vollständiges Theorieverständnis behauptet |
+| Externe Bewertung | Passende neuere Primaerarbeiten, Messgroessen, Gueltigkeitsbereiche | [Messvergleich](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und [W-/Z-Rechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) vom 30.11.2026. Zuordnung der Feldgrößen weiterhin offen |
 | Eigene Erweiterung | Begruendete Aenderung mit unabhaengiger pruefbarer Konsequenz | Kandidaten definiert, keine bestaetigte neue Theorie |
 
 Jeder ausgearbeitete Block bekommt: Begriffe, genaue Quellenstellen,
@@ -23,16 +24,31 @@ Abhaengigkeiten, Voraussetzungen, offene Schritte, Rechenbeispiel soweit
 sinnvoll und unabhaengige Gegenpruefung. Dokumentierte Luecken sind ein
 Ergebnis; sie werden nicht als stillschweigende Definitionen behandelt.
 
-## Naechste begrenzte Arbeitseinheit
+Ergänzung zur Massenformel: Etappe 38 bestätigt die algebraische Kette;
+39/40 trennen empirische F_S-Bestimmung und Elektronen-Kalibrierungsanker.
+41/42 reproduzieren den fotografierten H015-Rechenfall, 43 erklärt dessen
+Unterschied zum H010-Elektronfall. 47/48 grenzen den Xi-Integerfehler und
+seine bedingten Folgen ein. Diese lokalen Erfolge schließen die offenen
+Herleitungs-, Auswahl- und Kalibrierungsfragen nicht.
 
-Nach Etappe45: F_S-/Massen-Kalibrierungsprovenienz bleibt offen.
-H016-Schlussseiten und DESY-Inventar sind im Bericht
-`06_docs/FS_ARCHIVE_2026-10-18.md` eingegrenzt. Nächster Quellenauftrag:
-DESY-Blätter gegen H015 zuordnen; alternative Verständnisfrage ist die
-Zuordnung der Neutrino-Größen zu Messgrößen.
-H011 belegt die frühen H015-Literale; gemeinsame mathematische Herleitung
-bleibt inkonsistent, originale Zwischenrechnung fehlt. Keine freie Y-/
-Präzisionssuche. Quellenverzweigungen in `RESEARCH_BRANCHES.md`.
+## Offene Quellenfragen nach Etappe 57
+
+[Die Kalibrierungsprüfung](../06_docs/CALIBRATION_1982_2026-12-14.md)
+trennt die beiden Fassungen vom Februar 1982 und die DESY-Zeitangaben.
+Der rekonstruierte Elektronenfaktor gilt für den Buchdruck. Für den
+Konflikt der absoluten Skala sind die tatsächlichen Recheneingaben,
+die Umrechnung und die Fahnen zum Tabellenanhang entscheidend.
+
+Der lokale Neutrinotabellenzweig ist abgeschlossen. Weiterarbeit beginnt
+mit einem konkreten Quellenbeleg: ursprüngliche F_S-/Kalibrierungseingaben
+oder eine Heim-seitige Messgleichung für die Neutrino-Feldgröße.
+Die DESY-Gruppierung und der H015-Formelblattabgleich sind seit Etappe 46
+erledigt. M007 liegt bislang nur als Abstract/Bibliografie vor.
+
+Eine absolute Rechnung braucht passende Konstanteneingaben; ein empirischer
+Vergleich zusätzlich die Messgrößenzuordnung. Keine freie Faktor-, Y- oder
+Präzisionssuche. Aufgaben in [TODO.md](TODO.md), genaue Rückkehrbedingungen
+in [RESEARCH_BRANCHES.md](RESEARCH_BRANCHES.md).
 
 ## Historischer Einzelauftrag der Etappe43 (in Etappe44 bearbeitet)
 

@@ -43,6 +43,29 @@ Kann aus Heims Original- bzw. nahen Quellen eine reproduzierbare, parameterarme 
 - Heims belegte Grundideen bleiben ihm zugeschrieben; unsere Rekonstruktion
   und eigene Erweiterungen werden nach dem [Zuschreibungsgrundsatz](00_admin/SOURCE_ATTRIBUTION.md) getrennt ausgewiesen.
 
+## Nachträge vom 14. Dezember 2026
+
+Mit **Etappe 57 vom 14.12.2026** sind 63 Befundgruppen dokumentiert.
+Alle 410 Tests bestanden. Die Zahl der Befunde ist keine Fehlerzählung.
+
+- [Wiedereinstieg und Grenzen](00_admin/RESUME.md)
+- [Aktuelle Aufgaben](00_admin/TODO.md)
+- [Forschungszweige und Wiederaufnahmebedingungen](00_admin/RESEARCH_BRANCHES.md)
+- [Rechner und Prüfaufrufe](scripts/README.md)
+
+[Die 25 Massenwerte auf Seite 372](06_docs/BOOK_MASS_SCALE_2026-12-14.md)
+sind jetzt mit vorgegebenen Zuständen nachgerechnet. Mit dem DESY-Wert
+für γ treffen 22 Zeilen ihre Druckrundung. Die [Grafik](07_outputs/figures/buchskala_25.svg)
+zeigt die drei Abstände. Bei doppelter Toleranz passen alle 25, die
+gemeinsame Feldenergie auf Seite 376 bleibt erklärungsbedürftig.
+
+[Die historische Kalibrierung](06_docs/CALIBRATION_1982_2026-12-14.md)
+zeigt zwei Fassungen der Formelblätter vom Februar 1982. Das Verhältnis
+der beiden Elektronenzeilen passt zur Buchformel. Mit den gedruckten
+Konstanten und der geprüften SI-Umrechnung liegt die Elektronenenergie
+um 13,56 eV über der Tabelle. Gesucht werden die tatsächlichen Eingaben
+und Umrechnungsfaktoren sowie die ursprüngliche F_S-Arbeitstabelle.
+
 ## Befunde und Verlauf
 
 Stand 30. November 2026, Etappe 55. Die vier W-/Z-Angaben sind als K- und
@@ -61,6 +84,24 @@ W-/Z-Zentralwerte. [Messvergleich](06_docs/CERN_MESSVERGLEICH_2026-11-30.md) ·
 und [drei Grafiken mit Erläuterungen](07_outputs/figures/README.md)
 fassen die Etappen39/40 zusammen. Die PDF ist eine datierte Übersicht;
 die vollständigen Quellen- und Rechendetails stehen in den Berichten.
+
+## Forschungsabschlüsse bis Etappe 57
+
+14.12.2026, Etappe 57.
+[Welche Skala steckt in Heims Massentabelle?](06_docs/BOOK_MASS_SCALE_2026-12-14.md)
+Bei gewöhnlicher Druckrundung trennen sich die Skalen von η und e₀
+unabhängig von γ und Umrechnung. FIND-062 und FIND-063, 410 Tests.
+
+14.12.2026, Etappe 56.
+[Zwei Formelblätter und die historische Massenskala](06_docs/CALIBRATION_1982_2026-12-14.md).
+Das Deckblatt von DESY-Job 1286 trägt den 26.7.1982, das Maschinenprotokoll
+den 24.7.1982. Die Buchskala bleibt auch nach Abzug des gemeinsamen
+neutralen Feldterms außerhalb der Druckrundung. 61 Befundgruppen, 396 Tests.
+
+30.11.2026, Etappen 54 und 55.
+[Messvergleich](06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und
+[W-/Z-Buchrechnung](06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) bilden
+den [Abschlussbericht](06_docs/ABSCHLUSSBERICHT_2026-11-30.md) vom November.
 
 Stand 2026-10-18, Etappe53:
 [Neutrinotabelle stützt die allgemeine Formel](06_docs/NEUTRINO_TABLE_2026-10-18.md):

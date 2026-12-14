@@ -1,6 +1,6 @@
 # Forschungszweige und Rückkehrpunkte
 
-Stand2026-10-18. Nutzerauftrag: autonom nützliche Spuren verfolgen,
+Stand 14.12.2026. Nutzerauftrag: autonom nützliche Spuren verfolgen,
 Zwischenstände committen und pullen; bei Sackgassen zur letzten sachlichen
 Verzweigung zurückkehren. Keine historischen Ergebnisse löschen oder Git
 destruktiv zurücksetzen. Gesicherte Einheiten41/42:f241ee1,43:2802434,44:ce0d311.
@@ -15,7 +15,9 @@ Funktionsbestimmung, Kalibrierungsankern und zurückgehaltenen Testgrößen.
 |---|---|---|
 | H015-Initialisierung und Elektron | Ausgabe lokal reproduziert; keine Compileremulation oder unabhängige Vorhersage | Abgeschlossen41/42, alte Profile erhalten |
 | H015-H010-Zahlenunterschied | Skala und Umrechnung erklären Differenz, D nahezu gleich | Abgeschlossen43; kein weiteres Variantenraster |
-| Vollständige H004-Konstantenkorrektur | Anker m_e/e belegt, ursprünglicher D_e-/Inputvertrag fehlt | Numerische Auswertung geparkt; nur bei konkreter neuer Quellenbrücke wieder aufnehmen |
+| H004-Konstantenkorrektur | [Etappe 56](../06_docs/CALIBRATION_1982_2026-12-14.md) rekonstruiert D_e im Druck und zeigt einen Konflikt der absoluten Skala | Nächster Beleg sind Eingaben, Umrechnungslisten oder Korrekturfahnen. Keine Anpassung an die Tabellenwerte |
+| Massentabelle und Feldenergien | [Etappe 57](../06_docs/BOOK_MASS_SCALE_2026-12-14.md) trennt γ- und Umrechnungsvergleich. (111) trifft die Feldverhältnisse, S C mit S aus η ist zu klein | (111b) und Eingabeprotokolle prüfen. Keine Wahl von Aᵥ oder β nach Trefferlage |
+| DESY und Formelblätter | H018 und H019 trennen beide Zahlenpaare. Job 1286 trägt das Grußdatum 26.7. und das Maschinendatum 24.7. | Begleitblätter und konkrete Empfängerfassung suchen. S007 S. 128 und 137 sowie S008 PDF 42 als Suchhilfen |
 | H015-Alpha/Beta-Herkunft | H0111981 enthält genau beide Zahlen; andere A_k-Definition als Buch | Positiver Quellenfortschritt44 |
 | Exakte historische Rechnung hinter H011-Paar | Paaridentität verletzt; bedingter kleiner Zweig nahe, nicht exakt | Keine freie Präzisions-/Y-Suche; originale Rechenblätter oder konkrete Korrektur nötig |
 | Ursprüngliche F_S-/Massen-Kalibrierung | 17 Komponenten,16 Masseneinträge und Y=1 belegt; genaue Arbeitstabelle offen | Einheit45: H016-Schlussseiten ohne Arbeitstabelle;127 DESY-Seitenlinks inventarisiert. Einheit46:127 Fotos gruppiert, fünf bekannte Formelblätter zugeordnet; keine neue Arbeitstabelle im Detailumfang. Numerischer Zweig wartet auf Inputbeleg |

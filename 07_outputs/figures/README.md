@@ -1,4 +1,15 @@
-# Grafischer Einstieg: Etappen 39 und 40
+# Grafischer Einstieg
+
+## Etappe 57 · Eine Skala für 25 Massen?
+
+[Bericht und Rundungsannahmen](../../06_docs/BOOK_MASS_SCALE_2026-12-14.md).
+Die senkrechte Linie verwendet γ aus GINIT mit den übrigen Buchwerten.
+Erzeugung mit `py -3.13 -B scripts/plot_book_mass_scale.py` aus der
+Projektwurzel. Mit `--check` wird die gespeicherte SVG geprüft.
+
+![Druckintervalle für die 25 Grundmassen](buchskala_25.svg)
+
+## Etappen 39 und 40
 
 Stand 18.10.2026. Eigene Darstellungen aus dem lokalen Quellen- und
 Rechenaudit, keine Abbildungen aus den Quellbüchern.

@@ -1,5 +1,73 @@
 # Fortschritt
 
+## 14.12.2026 – Zusammenführung mit dem Novemberstand
+
+Der [Abschlussbericht](../06_docs/ABSCHLUSSBERICHT_2026-11-30.md)
+aus Commit d26226f enthält die Etappen 54 und 55. Die beiden Nachträge
+vom 14. Dezember wurden ursprünglich lokal ebenfalls als 54 und 55
+geführt und bei der Zusammenführung als 56 und 57 eingeordnet.
+Die Testzahlen unten beziehen sich auf die damaligen lokalen Läufe.
+Mit den drei W-/Z-Tests bestehen insgesamt 410 Tests.
+
+## 14.12.2026 – Etappe 57, die 25 Grundmassen
+
+[Bericht](../06_docs/BOOK_MASS_SCALE_2026-12-14.md) und
+[Grafik](../07_outputs/figures/buchskala_25.svg).
+FIND-062 vergleicht vier vorab festgelegte Skalen. Der γ-Vergleich
+trifft 22 von 25 Druckrundungen und alle 25 bei doppelter Toleranz.
+FIND-063 trennt den rundungsempfindlichen η/e₀-Konflikt vom robusteren
+Unterschied des Feldbeitrags. Elf neue Tests, 407 insgesamt bestanden.
+Alle 61 bisherigen Befundobjekte unverändert.
+
+## 14.12.2026 – Etappe 56, Kalibrierung
+
+[Bericht](../06_docs/CALIBRATION_1982_2026-12-14.md) und
+[Quellen](../03_notes/CALIBRATION_1982_SOURCES_2026-12-14.md).
+H018–H020 und S007–S008 ergänzt. FIND-060 ordnet die Kopplungswerte
+zwei Typoskripten zu und trennt das Datum des Grußes vom Jobstart.
+FIND-061 hält die bedingte Abweichung der Buchskala fest. Verhältnis
+e₀/e⁻ verträglich, e⁻ absolut um 13,56 eV zu hoch. Neutrale Gegenprobe
+mit exakter unterer Schranke. Keine originale F_S-Arbeitstabelle belegt.
+Sieben neue Tests, 396 insgesamt bestanden. 59 alte Befunde erhalten.
+
+## 30.11.2026 – Etappen 54 und 55, Abschluss des Audits
+
+[Messvergleich](../06_docs/CERN_MESSVERGLEICH_2026-11-30.md) und
+[W-/Z-Rechnung](../06_docs/WZ_BUCHRECHNUNG_2026-11-30.md) aus d26226f.
+
+## 2026-10-20 – Projektübersichten aktualisiert
+
+Forschungsstand bleibt Etappe 53 vom 2026-10-18, 59 Befundgruppen.
+README, Wiedereinstieg, TODO, Roadmap, offene Fragen sowie Arbeits-,
+Rekonstruktions-, Analyse- und Skriptübersichten auf diesen Stand gebracht.
+Historische Berichte und Rechenergebnisse bleiben erhalten.
+
+389 Tests erneut erfolgreich ausgeführt; Neutrinotabellen-Snapshot und
+Metadatenintegrität des Befundregisters bestätigt. Kein neuer Quellenbefund,
+keine neue Rechnung oder physikalische Bewertung.
+
+## 2026-10-18 – Etappen 39–53 (nachgetragener Überblick)
+
+Die Einzelberichte dokumentieren den jeweiligen Prüfbereich und seine Grenzen:
+
+| Etappen | Abschluss | Bericht |
+|---|---|---|
+| 39/40 | 17 F_S-Komponenten und empirische Eingaberollen eingegrenzt; Elektronen-Kalibrierungsanker belegt, vollständige Eingabeliste offen | [F_S-Provenienz](../06_docs/FS_PROVENANCE_2026-10-18.md), [Konstantenanker](../06_docs/CONSTANTS_ANCHOR_2026-10-18.md) |
+| 41/42 | 17 Initialisierungszeilen und Elektron-Grundzustand des fotografierten H015-Programms innerhalb Druckrundung reproduziert | [Konstanten](../06_docs/HISTORICAL_CONSTANTS_2026-10-18.md), [Elektron](../06_docs/H015_ELECTRON_2026-10-18.md) |
+| 43/44 | H015-/H010-Differenz erklärt; frühe Alpha-/Beta-Literale belegt, gemeinsame mathematische Paarherleitung weiterhin inkonsistent | [Versionen](../06_docs/ELECTRON_VERSIONS_2026-10-18.md), [Literale](../06_docs/ALPHA_LITERAL_ORIGIN_2026-10-18.md) |
+| 45/46 | Archivprüfung begrenzt; 127 DESY-Fotos gruppiert, fünf Formelblätter H015 zugeordnet; ursprüngliche F_S-Arbeitstabelle im Detailumfang nicht gefunden | [Archiv](../06_docs/FS_ARCHIVE_2026-10-18.md), [DESY](../06_docs/DESY_COLLECTION_2026-10-18.md) |
+| 47/48 | Xi-Integerfehler bestätigt; bedingte KQ-Umordnung und spätere Übertragungen geprüft, historischer Lauf nicht rekonstruiert | [Integerfehler](../06_docs/XI_INTEGER_2026-10-18.md), [Folgen](../06_docs/XI_DOWNSTREAM_2026-10-18.md) |
+| 49/50 | Neutrino-Quellengrößen und C-Port getrennt; direkte B65-/C-Feldextraktionsidentität am begrenzten Zustandspaar widerlegt | [Messgrößenfrage](../06_docs/NEUTRINO_OBSERVABLE_2026-10-18.md), [Feldextraktion](../06_docs/NEUTRINO_FIELD_BRIDGE_2026-10-18.md) |
+| 51 | Buchfilter hat Quellenmotiv; zitierter Versuch liefert eine bedingte Obergrenze | [Buch und Messverweis](../06_docs/NEUTRINO_BOOK_2026-10-18.md) |
+| 52/53 | Lokaler pi-Faktor zwischen (111) und (118b) eingegrenzt; skalenfreie Tabellenrelation stützt (111) innerhalb Druckrundung | [Algebra](../06_docs/NEUTRINO_BOOK_ALGEBRA_2026-10-18.md), [Tabelle](../06_docs/NEUTRINO_TABLE_2026-10-18.md) |
+
+Stand nach Etappe 53: 59 Befundgruppen, 389 Tests. Die Tabellenrelation
+verwendet zwei Tabellenwerte als Eingaben und ist keine unabhängige
+Massenvorhersage. Nächste Aufgaben und Wiederaufnahmebedingungen:
+[TODO](TODO.md), [Forschungszweige](RESEARCH_BRANCHES.md).
+
+## Historischer Detailverlauf bis Etappe 38
+
 ## 2026-09-07 - Etappe38: Massenformelkette algebraisch bestätigt
 
 - (98d/e)->(112): exakte K/F/H-Polynomzerlegung, Faktor4 aus97 und

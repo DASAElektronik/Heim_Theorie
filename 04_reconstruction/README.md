@@ -1,8 +1,33 @@
 # Rekonstruktion
 
-Hier entsteht die eigentliche technische Arbeit.
+Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
+Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
+Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Erste Teilaufgabe
+## Stand nach Etappe 57 vom 14.12.2026
+
+Die [Tabelleneingaben](alpha_audit/book_mass_inputs.json) trennen
+Quantenzahlen, Ladungskomponenten, Zonen und Energien. Der
+[Skalenvergleich](../06_docs/BOOK_MASS_SCALE_2026-12-14.md)
+übernimmt die Zustände für alle 25 gedruckten Massen.
+
+Die [Kalibrierungsprüfung](../06_docs/CALIBRATION_1982_2026-12-14.md)
+verwendet ein eigenes Buchprofil für e⁻ und e₀. Dessen absolute Skala
+verfehlt unter den geprüften Annahmen die Tabelle.
+
+Lokale Alpha-, Auswahl-, Struktur- und Massenformelprüfungen sind implementiert.
+Ein historischer H015-Elektronfall und eine skalenfreie
+Neutrinotabellenrelation sind reproduziert. Dies ist kein vollständiger,
+quellenübergreifend einheitlicher Massenrechner und kein unabhängiger
+physikalischer Vorhersagenachweis.
+
+Die ursprünglichen F_S-/Kalibrierungseingaben und die Neutrino-Messgleichung
+bleiben offen. [Wiedereinstieg](../00_admin/RESUME.md) und
+[Forschungszweige](../00_admin/RESEARCH_BRANCHES.md) beschreiben die
+Voraussetzungen für weitere Rechnungen. Verschiedene Quellenfassungen und
+alte Rechenprofile bleiben getrennt erhalten.
+
+## Ursprüngliche Arbeitsschritte
 
 Rekonstruktion der Massenformel:
 

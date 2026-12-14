@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-10-18",
+  "updated": "2026-12-14",
   "scope": "Bisher gepruefter Alpha-/H-Ausschnitt. Befundgruppen sind weder Fehlerzaehlung noch statistisch unabhaengige Experimente. Kein Gesamturteil zur Heim-Theorie.",
   "findings": [
     {
@@ -1350,6 +1350,95 @@
       ],
       "reproduction": "py -3.13 scripts/audit_neutrino_table.py --check; vier Tests für Wurzelschranken, Intervall-Eckpunkte, Rundungsentscheidung und Skalenelimination.58 alte Befundobjekte unverändert. Ein Agent.",
       "next_check": "Korrekturhypothese getrennt vom Original erhalten. Absolute Rechnung nur mit Quellenvertrag; empirischer Zweig nur mit Messgrößenbrücke. Keine weiteren Tabellenfaktorvarianten suchen."
+    },
+    {
+      "finding_id": "FIND-060",
+      "kind": "version_difference",
+      "claim": "Die beiden Formelblätter mit Schlussdatum 25.2.1982 enthalten verschiedene A_k und Kopplungspaare. J0023 stimmt bei den Kehrwerten mit beiden GINIT-Listings überein, J0043 mit dem Buch. Der 26.7. steht als handschriftliches Datum auf dem Deckblatt von Job 1286, dessen Protokoll auf den 24.7. weist.",
+      "source_ids": ["H004", "H011", "H015", "H017", "H018", "H019"],
+      "source_locator": "H018/H019 Blatt 1–3 und 7, H017 Fotos 1, 24, 47, 48, 55, 58, 60, 63, 77, 81 und 83. H004 Druck 302 und 371. H011 und H015 nach Etappen 41–44.",
+      "assumptions": "82.205 und 82.223 als laufende Tage 1982. Die Jobkennungen werden mit Zeitfeldern verglichen. ETA mit q=1 und k=1,2. Bei A_k wird der in H019 sichtbare Exponent −1/2 berücksichtigt.",
+      "scope": "Der zweite Job 173 trägt den 11.8.1982. Sein Listing gibt 26/7/82 als festen Titeltext aus. Die Kopplungspaare verletzen die Summenidentität aus FIND-001 und FIND-054 auch unter Druckrundung.",
+      "not_established": "Bearbeitungsfolge, Echtheit der Handschrift, versandte Fassung, vollständige Zuordnung aller Fotos, genauer Tag der Prüfung und ursprüngliche Kalibrierung sind offen.",
+      "evidence_paths": [
+        "00_admin/CALIBRATION_1982_PLAN.md",
+        "03_notes/CALIBRATION_1982_SOURCES_2026-12-14.md",
+        "06_docs/CALIBRATION_1982_2026-12-14.md",
+        "scripts/audit_calibration_1982.py",
+        "tests/test_calibration_1982.py",
+        "05_analysis/calibration_1982_results.json"
+      ],
+      "reproduction": "Bildstellen und SHA256 in den Quellennotizen. py -3.13 -B scripts/audit_calibration_1982.py --check prüft die transkribierten Zahlen und Kalenderdaten.",
+      "next_check": "Begleitschreiben, Eingabe- und Kontrollblätter zu F15HDS99 / 1286 und zur Rechnung am SE-90D suchen."
+    },
+    {
+      "finding_id": "FIND-061",
+      "kind": "conditional_conflict",
+      "claim": "H004 liefert für e− und e0 ein mit dem Tabellenverhältnis verträgliches D-Paar. Die Buchkonstanten ergeben unter der angegebenen SI-Umrechnung für e− rund 13,56 eV mehr als gedruckt. Auch nach Eliminierung des gemeinsamen neutralen Feldterms bleibt eine getrennte Skala.",
+      "source_ids": ["H004", "M006", "H015", "H017", "H020", "S007", "S008"],
+      "source_locator": "H004 Einführung 1, Druck 253, 266–267, 275, 277–278, 302, 343–344, 349, 352–353, 371–372 und 376. M006 S. 15. H020 Blatt 30. S007 S. 127–128, 137, 143 und S008 PDF 42 als Suchhinweise.",
+      "assumptions": "Buchdruckprofil mit Y=1, Kehrwerten von 302, hbar=h/(2 pi), s0=1 m, c aus M006 bzw. epsilon0 und mu0. Energieumrechnung mit der gedruckten Ladung. Halbe letzte Einheiten. Zusatzprobe mit Zuordnung von nu(e0) wie FIND-059.",
+      "scope": "D_e rund 4,0325106616. Der benötigte gamma-Bereich überlappt den Buchdruck nicht. Nachträglich beobachteter Einschluss des DESY-Werts. Rationale Schranke für e0 minus zugehörigen Feldterm belegt eine Lücke über 12,3245 eV ohne F_S, alpha und beta.",
+      "not_established": "Kein Nachweis einer historischen Konstantenwahl, eines bestimmten Druckfehlers oder der Originalarbeitstabelle. Keine unabhängige Massenvorhersage, Messgrößenzuordnung oder empirische Gesamtbewertung.",
+      "evidence_paths": [
+        "00_admin/CALIBRATION_1982_PLAN.md",
+        "03_notes/CALIBRATION_1982_SOURCES_2026-12-14.md",
+        "06_docs/CALIBRATION_1982_2026-12-14.md",
+        "scripts/audit_calibration_1982.py",
+        "tests/test_calibration_1982.py",
+        "05_analysis/calibration_1982_results.json"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_calibration_1982.py --check. Dezimalvergleich 60/90 Stellen und separate rationale Gegenprobe. Sieben gemeinsame Tests für Etappe 56.",
+      "next_check": "Druckfahnen und Konstanten- oder Umrechnungslisten vergleichen. 38-seitiges Massenmanuskript bei Klein von J0031 abgrenzen. Keine Anpassung an die gedruckten Massen."
+    },
+    {
+      "finding_id": "FIND-062",
+      "kind": "own_diagnostic",
+      "claim": "Bei gegebenen Grundzuständen trifft das Buchprofil unter der geprüften Umrechnung keine der 25 Druckrundungen. Allein der Austausch von γ gegen das GINIT-Literal trifft 22, allein der Austausch des kg-MeV-Faktors keine. Bei einer vollen letzten Einheit Toleranz trifft der γ-Vergleich alle 25.",
+      "source_ids": [
+        "H004",
+        "H015",
+        "H017",
+        "M006"
+      ],
+      "source_locator": "H004 Einführung 1 und Druck 253, 266–267, 275, 277–278, 287–291, 302, 342–344, 371–372. H015 PDF 5. H017 Fotos 63 und 81. M006 S. 15.",
+      "assumptions": "Alle Y=1, n und BPQκ aus Druck 372, k=B+1, q als Betrag. Gedruckte Kopplungskehrwerte, s₀=1 m, c=299792458 m/s. U=c²/(10⁶ |e|). Halbe letzte Einheiten im Haupttest. Breitere Toleranz nachträglich nur für Tabellenwerte.",
+      "scope": "Ausschließlich interne Tabellenrechnung. Bei festem h und c tritt U γ^(−1/6) gemeinsam auf. Die η-Zeile grenzt bei festgehaltener Buchumrechnung γ ein. Die vollständige GINIT-Skala mit den Buchfaktoren trifft 11 Druckrundungen.",
+      "not_established": "Keine Identifikation der ursprünglichen Konstanten oder des Rundungsverfahrens am SE-90D. Keine Wiederholung der Zustandsauswahl, DESY-Gesamtrechnung oder unabhängige Vorhersage.",
+      "evidence_paths": [
+        "00_admin/BOOK_MASS_SCALE_PLAN.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "05_analysis/book_mass_scale_results.json",
+        "06_docs/BOOK_MASS_SCALE_2026-12-14.md",
+        "scripts/audit_book_mass_scale.py",
+        "tests/test_book_mass_scale.py",
+        "07_outputs/figures/buchskala_25.svg",
+        "scripts/plot_book_mass_scale.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_book_mass_scale.py --check und py -3.13 -B scripts/plot_book_mass_scale.py --check. Vergleich bei 60 und 90 Dezimalstellen.",
+      "next_check": "Eingabeblätter und kg-MeV-Umrechnung der Buchrechnung mit datierten Protokollen und den Korrekturfahnen abgleichen."
+    },
+    {
+      "finding_id": "FIND-063",
+      "kind": "conditional_conflict",
+      "claim": "Bei halber letzter Druckeinheit haben η und e₀ keine gemeinsame Skala. Die Lücke bei e₀ ist größer als 0,035 eV. Bei einer vollen Einheit bleibt ein separater Konflikt des gemeinsamen Beitrags der Feldenergien mit der η-Skala.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "H004 Einführung 1, Druck 253, 266–267, 275, 277–278, 302, 342–344, 352–353, 372 und 376. Gleichungen (97), (98), (111–112), (118a/b).",
+      "assumptions": "Buchdruckprofil von FIND-062. η liefert W=236372. Für die zusätzliche Feldprobe gilt die Zuordnung von FIND-059. Beide π-Formeln bleiben getrennt. Rationale Schranken und symmetrische Rundung.",
+      "scope": "Der η/e₀-Nachweis braucht keine Feldzuordnung und keine kg-MeV-Umrechnung. Nach Abzug der gedruckten Feldbeiträge überlappen drei neutrale Skalen. Die Relation aus (111) mit ν(e₀) und νβ als Eingaben passt zu νμ und νπ. Die absolute Größe S C bleibt bei der η-Skala zu klein.",
+      "not_established": "Kein Beweis einer einzelnen falschen Konstante oder eines Druckfehlers. Die Trennung von η und e₀ allein entfällt bei voller letzter Einheit. Keine Identifikation der Feldzustände mit modernen Messgrößen.",
+      "evidence_paths": [
+        "00_admin/BOOK_MASS_SCALE_PLAN.md",
+        "04_reconstruction/alpha_audit/book_mass_inputs.json",
+        "05_analysis/book_mass_scale_results.json",
+        "06_docs/BOOK_MASS_SCALE_2026-12-14.md",
+        "scripts/audit_book_mass_scale.py",
+        "tests/test_book_mass_scale.py"
+      ],
+      "reproduction": "py -3.13 -B scripts/audit_book_mass_scale.py --check. Exakte Brüche für neutrale Summen, Wurzeleinschließung und Feldvergleiche. Elf gemeinsame Tests für Etappe 57.",
+      "next_check": "Fassung der Gleichung (111b), insbesondere Aᵥ, α₋/α₊ und die verwendeten Kopplungen, mit datierten Eingaben oder Fahnen zu den Feldwerten vergleichen."
     }
   ]
 }
