@@ -10,7 +10,7 @@ werden aus den Rechenergebnissen erzeugt. [Anleitung](../scripts/README.md)
 
 [![Vergleich nach den vier Zonengrenzen](figures/mesonen_22.svg)](Pruefstand.html)
 
-[Prüfstand herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html) · [Herleitung und Einzelberichte](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+[Prüfstand herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/main/07_outputs/Pruefstand.html) · [Herleitung und Einzelberichte](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
 
 Nach dem Herunterladen lokal im Browser öffnen. In der Grafik eine
 Ordnung auswählen oder mit den Pfeiltasten wechseln. Unter der

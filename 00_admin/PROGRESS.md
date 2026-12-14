@@ -1,5 +1,22 @@
 # Fortschritt
 
+**Stand vom 14. Dezember 2026 · Etappe 82**
+
+Die Untersuchung läuft. Von 22 Mesonen treffen fünf bei vorgegebener
+Ordnung sowohl die theoretische Masse als auch die Bandbreite und
+erfüllen die vier geprüften Zonengrenzen. Bei K⁰ mit N = 98 passt
+die Masse, doch die zweite Zone überschreitet ihre Grenze. Wie die
+Tabellenzeile zustande kam, ist weiter offen.
+
+[Projektübersicht](../README.md) · [Berichte nach Themen](../06_docs/README.md) ·
+[Offene Fragen](QUESTIONS.md) · [Nächste Schritte](TODO.md)
+
+Die neuesten Ergebnisse stehen oben. Testzahlen und Arbeitsaufträge
+in älteren Einträgen gelten für den jeweiligen Stand. Die beiden
+Rückblicke zu den [Etappen 1 bis 15](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
+und [16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) verlinken
+die Einzelberichte und ordnen spätere Korrekturen ein.
+
 ## 14.12.2026 – Etappe 82, Grenze der zweiten Zone
 
 [Prüfplan](K0_TRANSFER_PLAN.md) in `17133c7` ·
@@ -12,11 +29,18 @@ einzige Massenlösung mit K_B = 10. Die Suche über das gesamte
 gemeinsame Δ-Intervall wurde anschließend auf alle 22 Zeilen
 ausgedehnt. Der Prüfstand zeigt beide Steigungen je Zeile.
 
-**Ergänzung nach `9b0cec2`.** FIND-103 überprüft den Ausdruck
+**Ergänzung in `dcd00c9`.** FIND-103 überprüft den Ausdruck
 auf PDF 38 des DESY-Scans. Die 16 vollständigen Zeilen stimmen mit
 der H015-Rechnung für den neutralen η-Zweig überein. Fünf Zeilen
 haben mindestens eine negative strukturelle Differenz. Der Beleg
 für eine eigene neutrale K⁰-Ausgabe bei N = 98 bleibt offen.
+
+**Prüfstand nach Etappe 82.** Im sauberen Git-Export bestanden alle
+624 Tests und 53 Rechenprüfungen. Alle 16 Programme mit der Option
+`--verify-sources` bestätigten die lokalen Quellenkopien. Das
+[Befundregister](../04_reconstruction/alpha_audit/FINDING_REGISTER.json)
+enthält 103 Gruppen. Die [interaktive Ansicht](../07_outputs/Pruefstand.html)
+zeigt für alle 22 Zeilen beide Steigungen und die Zonengrenzen.
 
 ## 14.12.2026 – Etappe 81, Prüfung der Etappen 16 bis 80
 
@@ -632,6 +656,22 @@ Massenvorhersage. Nächste Aufgaben und Wiederaufnahmebedingungen:
   konkrete Spur H010(3-5) und selbstberichtetes Formelblattdatum17.9.1978.
   Keine breite moderne Widerlegungsrecherche oder neue Hardware noetig.
 
+## 2026-09-06 – Etappen 9 bis 16
+
+Am 14. Dezember 2026 aus den damaligen Berichten ergänzt. Die
+Commit-Kürzel verweisen auf die [Entwicklung vor der Zusammenführung](https://github.com/DASAElektronik/Heim_Theorie/pull/2/commits).
+
+| Etappe | Bericht | Ergebnis und offene Frage | Commit |
+|---:|---|---|---|
+| 9 | [Exponentieller Verlauf](../06_docs/EXPONENTIAL_CONTEXT_2026-09-06.md) | Für a > λ > 0 ergibt das skalare Modell bei großen Abständen die Abklingrate a − λ. Die Wahl dieses Bereichs bleibt offen. | `342841a` |
+| 10 | [Definition von η₂₂](../06_docs/ETA22_CONTEXT_2026-09-06.md) | Die Definition ergibt gerundet 0,84242385. Ob ein Zustand zulässig ist, erfordert eine eigene Prüfung. | `e50cab8` |
+| 11 | [Auswahl des Δ⁺⁺](../06_docs/DELTA_SELECTION_2026-09-06.md) | Band II führt das Paar (2, 2) auf. Die dort gedruckte Schranke schließt es aus. | `94c55a0` |
+| 12 | [Verwendung von η₂₂](../06_docs/ETA22_ROLES_2026-09-06.md) | In B55 verschwindet der Beitrag für q = 0 und 2. B47 und B59 verwenden den Faktor in anderen Zusammenhängen. | `bf96741` |
+| 13 | [Selbstkopplung und Masse](../06_docs/PHI_U_BRIDGE_2026-09-06.md) | Das Typoskript ergänzt den Ausdruck im Abschnitt über die Existenzzeiten. Wie die empirisch bestimmten Größen aus den Grundannahmen folgen, bleibt offen. | `e2f9cfe` |
+| 14 | [Spin und Anregung](../06_docs/GAMMA_QN_2026-09-06.md) | Heim unterscheidet stufenweise Anregungen und den Übergang in einem Schritt. Für die Spinänderung bleibt eine Näherung nötig. | `bfdb806` |
+| 15 | [Erste Bilanz](../06_docs/UNDERSTANDING_BALANCE_2026-09-06.md) | Die Bilanz ordnet die bisherigen Herleitungen und offenen Fragen. Die damalige Lesefrage zu v und ν klärt Etappe 16. | `7a00e46` |
+| 16 | [Elektron im Grundzustand](../06_docs/N0_ELECTRON_2026-09-06.md) | Für die vorgegebene Elektronenkomponente ergibt die Auswahl (3, 3, 2, 1). Die allgemeine Zustandswahl bleibt offen. | `99a2efa` |
+
 ## 2026-09-06 - Achte Etappe: Konfiguration und Zusammenhangskarte
 
 - Nutzer betont Gesamtzusammenhang vor Urteil. Neue Zusammenhangskarte mit
@@ -796,7 +836,7 @@ Massenvorhersage. Nächste Aufgaben und Wiederaufnahmebedingungen:
 - Fortsetzung: eta-Konfigurationen und Mittelungs-/Korrelationsannahmen,
   nach `UNDERSTANDING_ROADMAP.md`; kein Gesamtverstaendnis behauptet.
 
-## 2026-09-06 - Alpha-Audit abgeschlossen
+## 2026-09-06 – Etappe 1, Alpha-Audit abgeschlossen
 
 - 13 Tests erfolgreich; Mathematikreview akzeptiert, unabhaengige 1989-Zahl
   als zusaetzliche Regression aufgenommen. Ergebnis-Snapshot reproduzierbar.
@@ -825,6 +865,12 @@ Massenvorhersage. Nächste Aufgaben und Wiederaufnahmebedingungen:
 - Fuenf gedruckte Paar-/Kehrwertpruefungen zeigen Inkompatibilitaet auch mit
   Halb-Letzte-Stelle-Intervallen. Das ist ein Befund zur IGW-Darstellung.
 - Unabhaengige Implementierungsreview und Ergebnisbericht noch in Arbeit.
+
+## Projektbeginn im Mai 2026
+
+Die folgenden ersten Protokolle stehen in ihrer ursprünglichen zeitlichen
+Reihenfolge. Der spätere Stand der Formelprüfung steht im
+[Entscheidungsregister](../04_reconstruction/formula_library/normalization/NORMALIZATION_DECISIONS.csv).
 
 ## 2026-05-14
 
@@ -855,7 +901,7 @@ Massenvorhersage. Nächste Aufgaben und Wiederaufnahmebedingungen:
 - Source-Check-Queue fuer Formelpruefung gegen PDF-Bilder angelegt.
 - PDF-Seiten der 1982- und 1989-Massenformel als PNG nach `07_outputs/source_check_images/` exportiert.
 
-## Aktueller Stand
+### Erste Einschätzung vom 14. Mai 2026
 
 Die sinnvolle erste Arbeitsrichtung ist die Massenformel. Fuer Rohdaten im engen Sinn brauchen wir zunaechst keine LHC-Ereignisdaten, sondern kuratierte Referenzwerte aus PDG/NIST und die behaupteten Heim-Werte aus den Heim-Quellen.
 

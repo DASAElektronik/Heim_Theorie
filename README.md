@@ -32,7 +32,7 @@ bekannt.
 [Zur früheren Skalenrechnung](06_docs/RESONANCE_SCALE_2026-12-14.md) ·
 [Interaktive Ansicht](07_outputs/Pruefstand.html)
 
-Zum Ausprobieren die [HTML-Datei herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html)
+Zum Ausprobieren die [HTML-Datei herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/main/07_outputs/Pruefstand.html)
 und lokal im Browser öffnen. Dort lassen sich alle 22 Zeilen mit beiden
 Steigungen prüfen. Die Ansicht zeigt auch die 181 Zeilen der weiteren
 Suche, die Auslassungsprobe für 25 Grundmassen und die ersten 80 Etappen.
@@ -66,7 +66,7 @@ doch die dort gedruckte Schranke schließt genau diese Kombination aus.
 Schon zwei Zeilen auf Seite 269 führen zu unterschiedlichen Ergebnissen.
 
 **[Die ersten 15 Etappen nachprüfen](06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)** ·
-[Interaktive Ansicht herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Grundlagen.html)
+[Interaktive Ansicht herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/main/07_outputs/Grundlagen.html)
 
 In der [Ansicht](07_outputs/Grundlagen.html) lassen sich die Ladungszahl und die
 Rundung der Zwischenwerte ändern. Die Datei lokal im Browser öffnen.
@@ -127,7 +127,7 @@ py -3.13 -B -X utf8 -m unittest discover -s tests
 
 | Bereich | Inhalt |
 |---|---|
-| [Arbeitsstand](00_admin/RESUME.md) | [Nächste Schritte](00_admin/TODO.md), [Forschungszweige](00_admin/RESEARCH_BRANCHES.md) und [Chronik](00_admin/CHRONIK.md) |
+| [Arbeitsstand](00_admin/RESUME.md) | [Fortschritt](00_admin/PROGRESS.md), [Nächste Schritte](00_admin/TODO.md), [Forschungszweige](00_admin/RESEARCH_BRANCHES.md) und [Chronik](00_admin/CHRONIK.md) |
 | [Quellen](01_sources/README.md) und [Rohdaten](02_raw_data/README.md) | Quellenkürzel, Fundstellen, Transkriptionen und Referenzwerte |
 | [Lesenotizen](03_notes/README.md) und [Rekonstruktion](04_reconstruction/README.md) | Quellenvergleich, [Formelkatalog](04_reconstruction/formula_library/README.md) und Recheneingaben |
 | [Auswertung](05_analysis/README.md) und [Berichte](06_docs/README.md) | Ergebnisse pro Zeile, Interpretation und offene Fragen |

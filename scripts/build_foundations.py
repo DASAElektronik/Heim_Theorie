@@ -12,7 +12,7 @@ PAGE = OUT / "Grundlagen.html"
 FIGURE = OUT / "figures/auswahl_98a.svg"
 INPUT = ROOT / "05_analysis/early_foundations.json"
 TEMPLATE = ROOT / "scripts/foundations.html"
-REPO = "https://github.com/DASAElektronik/Heim_Theorie/blob/normalization-review/"
+REPO = "https://github.com/DASAElektronik/Heim_Theorie/blob/main/"
 REVIEW = "06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md"
 SECTIONS = [
     ("ALPHA_AUDIT","Zwei Lösungen für α","Keines der drei gedruckten Paare erfüllt die notwendige Quadratsumme. Die fünf Druckprüfungen verwenden exakte Brüche."),
