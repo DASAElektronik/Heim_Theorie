@@ -1,6 +1,25 @@
 # Wiedereinstieg
 
-## Aktuell · Etappe 80 vom 14.12.2026
+## Aktuell · Etappe 81 vom 14.12.2026
+
+[Überblick und Etappen 16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) ·
+[Ansicht mit 80 Etappen](../07_outputs/Pruefstand.html) ·
+[Rechendaten](../05_analysis/cross_stage.json) · [Prüfplan](PRUEFPLAN_16_BIS_80.md)
+
+Die bisherige Trefferzahl für die 22 Mesonen beschreibt Masse und
+Bandbreite. Mit zusätzlich geprüften Bedingungen (9a–d) sind es 14 bei
+rekonstruierten Besetzungen und fünf bei der Vorwärtsauswahl. Beide
+Wege setzen die Ordnung und dieselbe Δ-Skala voraus. Das Register
+enthält 100 Befundgruppen einschließlich der Gegenproben. Ohne Vorgabe
+der Anregungsformel bleibt unter denselben Bedingungen bei 14 Zeilen
+genau ein Tupel übrig, bei acht keines (FIND-100).
+
+**Nächster Beleg.** Bei K⁰ mit N = 98 die zweite Zone und L(m)
+im historischen Rechenprotokoll suchen. Der Fall scheitert vor der
+vierten Zone. K⁰ mit N = 161 bleibt für die Frage der letzten Zone
+aufschlussreich, verletzt aber schon (9b) und (9c).
+
+## Verlauf · Etappe 80 vom 14.12.2026
 
 [Die ersten 15 Etappen](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) ·
 [Ansicht](../07_outputs/Grundlagen.html) · [Daten](../05_analysis/early_foundations.json) ·

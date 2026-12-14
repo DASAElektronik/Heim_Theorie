@@ -5,6 +5,17 @@ Laufende Untersuchung · [Wiedereinstieg](RESUME.md) ·
 
 ## Aktueller Einstieg vom 14.12.2026
 
+Aus der [Prüfung bis Etappe 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+folgen zwei getrennte Quellenfragen.
+
+- [x] Die späteren 65 Etappen auf Rechenwege und Übernahmen prüfen.
+- [ ] K⁰ bei N = 98. Wie wird die zweite Besetzung 44 mit der ersten
+  Besetzung 26 vereinbart? L(m) und Rückübertragungen prüfen.
+- [ ] Δ bei N = 302. Die vier Grenzen passen, die aus den übrigen
+  Zeilen ermittelte Masse weicht weiter ab. Unabhängige Ausgabe suchen.
+
+### Weitere Aufgaben aus Etappe 80
+
 Nach der [Gegenrechnung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 sind zwei Fragen zu Auswahl und Zwischenrundung offen. Der
 [Skalenvergleich](../06_docs/RESONANCE_SCALE_2026-12-14.md)

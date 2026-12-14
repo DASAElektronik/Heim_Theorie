@@ -1,6 +1,10 @@
 # Analyse
 
-## Stand nach Etappe 80 vom 14.12.2026
+## Stand nach Etappe 81 vom 14.12.2026
+
+Die [Auswertung der Etappen 16 bis 80](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+verbindet die Ergebnisse verschiedener Rechner. Die [Ansicht](../07_outputs/Pruefstand.html)
+macht die zusätzlichen Bedingungen für jede Zeile sichtbar.
 
 Die [neue Rechnung zu den Etappen 1 bis 15](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 prüft die α-Zweige und die Auswahlregel mit rationalen Intervallen.
@@ -15,6 +19,7 @@ keine gemeinsame Tabelle unabhängiger physikalischer Vorhersagen.
 
 | Ergebnisdatei | Inhalt und Grenze |
 |---|---|
+| [cross_stage.json](cross_stage.json) | 25 Auslassungsproben, η-Raster und Grenzen, Zeitangaben, 335 Kandidaten für 181 Zeilen und die beiden Wege für 22 Mesonen. |
 | [early_foundations.json](early_foundations.json) | Acht α-Profile, fünf Druckvergleiche, Auswahlgrenzen und 17 teils voneinander abhängige Werte aus J0033. |
 | [initial_mass_residuals.csv](initial_mass_residuals.csv) | 13 Vergleiche, durchgehend Heimwert minus Referenz. Die Normierung verwendet nur die Unsicherheit der Referenz. |
 | [resonance_scale.json](resonance_scale.json) | Zwölf Auslassungsproben für Δ, η-Vielfache und 22 Mesonen bei elf festen Skalen |

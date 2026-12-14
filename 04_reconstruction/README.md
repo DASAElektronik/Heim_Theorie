@@ -4,7 +4,13 @@ Hier liegen Formelbelege, Eingaben und Rekonstruktionsmodelle. Ausführbare
 Prüfungen stehen unter [`scripts/`](../scripts/README.md), gespeicherte
 Ergebnisse unter [`05_analysis/`](../05_analysis/README.md).
 
-## Stand nach Etappe 80 vom 14.12.2026
+## Stand nach Etappe 81 vom 14.12.2026
+
+Die [Prüfung der weiteren Etappen](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+unterscheidet die Übereinstimmung mit den Tabellen und die Erfüllung
+der vier Strukturbedingungen. In [J0033](../01_sources/source_register.md)
+gehören die Gleichungen (4), (5), (8), (9) und (11) zu verschiedenen
+Schritten dieser Rechnung.
 
 Die [Gegenrechnung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) verwendet die
 [Druckwerte für α](alpha_audit/inputs.json) und [N₁ und N₂](alpha_audit/order_limit_inputs.json).

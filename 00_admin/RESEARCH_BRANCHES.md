@@ -13,6 +13,7 @@ Funktionsbestimmung, Kalibrierungsankern und zurückgehaltenen Testgrößen.
 
 | Zweig | Ertrag / Grenze | Entscheidung |
 |---|---|---|
+| [Strukturbedingungen für die 22 Mesonen](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) | Bei K⁰ mit N = 98 passt die Tabellenrechnung und verletzt (9b). Bei Δ mit N = 302 gilt das Umgekehrte. | Nach Zwischenausgaben für beide Ordnungen suchen. Die jetzigen Tabellenstände beibehalten. |
 | [J0033 und die Zwischenrundung](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) | 16 von 17 Werten stimmen nach Rundung von η und √η. α₊ aus (4a) weicht ab. | Kein Wechsel der Massenprofile. Zwischenwerte oder vorab festgelegte neue Vergleichszahlen suchen. |
 | [Auswahl vor (98a)](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) | Erste Bedingung lässt k = 1 bis 5 für alle q ab 5 zu. Die gedruckte Schranke schließt sie aus. | Historische Entscheidung für q = 2 vor der Ausgabe prüfen. |
 | H015-Initialisierung und Elektron | Ausgabe lokal reproduziert; keine Compileremulation oder unabhängige Vorhersage | Abgeschlossen41/42, alte Profile erhalten |

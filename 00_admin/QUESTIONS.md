@@ -1,6 +1,16 @@
 # Offene Fragen
 
-## Aktuelle Anschlussfragen nach Etappe 80
+## Aktuelle Anschlussfragen nach Etappe 81
+
+[Strukturbedingungen und Resonanzen](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+
+- Welche Überträge sieht die tatsächlich verwendete Rechnung für
+  eine Überschreitung von (9b) im angeregten Zustand vor?
+- Sind für K⁰ bei N = 98 und Δ bei N = 302 Zwischenwerte vor der
+  endgültigen Ausgabe verfügbar? Die beiden Fälle trennen die
+  Strukturfrage von der Reproduktion der Masse.
+
+## Anschlussfragen nach Etappe 80
 
 [Grundlagen der ersten 15 Etappen](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 

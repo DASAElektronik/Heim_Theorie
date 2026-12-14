@@ -1,8 +1,8 @@
 # Skripte
 
-## Prüfstand nach Etappe 80 vom 14.12.2026
+## Prüfstand nach Etappe 81 vom 14.12.2026
 
-581 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
+611 Tests bestanden im sauberen Export. Alle Aufrufe gelten ab
 Projektwurzel. Mit Python 3.13 kann NumPy
 in einer eigenen virtuellen Umgebung aus [requirements.txt](../requirements.txt)
 installiert werden. Für die kurze Prüfung genügt die Standardbibliothek.
@@ -21,10 +21,27 @@ CSV- und JSON-Strukturen, Formel- und Befundregister sowie alle 13
 `--impact MODUL` listet Skripte mit direktem oder indirektem Importpfad
 auf. Die Abfrage erfasst keine über Dateien übertragenen Zahlen.
 `--full` führt zusätzlich alle `audit_*.py`, die Grafik zur Buchskala,
-die drei HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
+die vier HTML-Prüfläufe und die Tests aus. Der W-/Z-Rechner schreibt sein
 Ergebnis auf die Konsole. Die Fallprüfung dazu steht in `test_book_wz.py`.
 Die privaten Quellkopien sind hierfür entbehrlich. Wo vorhanden, prüft
 `--verify-sources` zusätzlich die lokalen Dateien.
+
+### Übergänge zwischen den Etappen 16 und 80
+
+Die [neue Prüfung](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+verwendet die hinterlegten Eingaben und Ergebnisse. Sie importiert
+keine der früheren Rechenroutinen. Die Einzeltests greifen zusätzlich
+auf die älteren Programme zu. Die [Ansicht](../07_outputs/Pruefstand.html)
+verbindet die Gegenrechnung mit allen 80 Ausgangsetappen.
+
+```powershell
+py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check
+py -3.13 -B -X utf8 scripts/build_review.py --check
+py -3.13 -B -X utf8 -m unittest discover -s tests -p test_cross_stage.py
+```
+
+Zum Neuerzeugen in dieser Reihenfolge jeweils `--write` verwenden.
+Die neue Datei ersetzt kein historisches Ergebnis.
 
 ### Grundlagen der ersten 15 Etappen
 
@@ -44,7 +61,7 @@ py -3.13 -B -X utf8 -m unittest discover -s tests -p test_early_foundations.py
 ### Einzelaufrufe und Neuerzeugung
 
 Die Resonanzsuche und ihre Tests verwenden NumPy (geprüft mit 2.5.3).
-Die drei HTML-Dateien funktionieren nach dem Erstellen offline.
+Die vier HTML-Dateien funktionieren nach dem Erstellen offline.
 `--check` vergleicht gespeicherte Ergebnisse.
 
 ```powershell

@@ -1,0 +1,8053 @@
+{
+  "masses": {
+    "V_eV": "5375.675",
+    "counts": {
+      "some": 2,
+      "all": 23
+    },
+    "rows": [
+      {
+        "id": "eta",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7947031733274"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "37.446471801846582",
+          "57.578485748085808"
+        ],
+        "overlap": "some"
+      },
+      {
+        "id": "e0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "0.05",
+        "error_eV": [
+          "0.012488526175684353",
+          "0.023960113719053018"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "e-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "0.05",
+        "error_eV": [
+          "0.024665491643265457",
+          "0.036231323469260107"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "mu-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "4.2121561367166622",
+          "6.6287747923192390"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "K0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "-4.2116633900611209",
+          "7.1741011287486962"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "K+",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "-5.6013788412971813",
+          "5.6920536052324041"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "pi0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "19.348333948060002",
+          "22.435465685179466"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "pi+-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "44.880375728746673",
+          "48.072771076015701"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Lambda",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-148.16515115176584",
+          "-122.64667071671380"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Omega-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-214.82357861507487",
+          "-176.56933816213141"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "p",
+        "scale_eV": [
+          "2321.7945855794455",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "-63.102316830410099",
+          "-28.538266381292819"
+        ],
+        "overlap": "some"
+      },
+      {
+        "id": "n",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "50",
+        "error_eV": [
+          "-35.721775562230574",
+          "-14.230473393286430"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Xi0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-357.83142953649580",
+          "-327.75898764681903"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Xi-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "438.60718597441726",
+          "468.82909278947799"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Sigma+",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "13.122721376899523",
+          "40.329381561639551"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Sigma0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "203.87206652098602",
+          "231.14882965533681"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Sigma-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "217.35069264950645",
+          "244.73939041386613"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "o+",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "263.48730088435303",
+          "298.71807996219804"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "o0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-414.23988486708726",
+          "-378.79301657671940"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "o-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "326.32967429433600",
+          "361.35858996751698"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "o--",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-478.57154108959852",
+          "-443.47149863549962"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Delta++",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-299.65033893499088",
+          "-271.49835418694887"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Delta+",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "322.20957218831051",
+          "350.34737952375146"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Delta0",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-266.88160103968268",
+          "-238.71870743774180"
+        ],
+        "overlap": "all"
+      },
+      {
+        "id": "Delta-",
+        "scale_eV": [
+          "2321.7946180024360",
+          "2321.7946711116376"
+        ],
+        "half_eV": "500",
+        "error_eV": [
+          "-342.71632417534886",
+          "-314.44625053317756"
+        ],
+        "overlap": "all"
+      }
+    ]
+  },
+  "eta": {
+    "printed_inverses": {
+      "points": 4973,
+      "positive_odd": 1113,
+      "positive_triples": 284,
+      "zero_margin": 192,
+      "sha256": "e7d567e811d1b6ecd5492569fa0d90983b0caa0bb95dfc1fe1cb1a309f0b0ae1"
+    },
+    "printed_direct": {
+      "points": 4973,
+      "positive_odd": 1113,
+      "positive_triples": 284,
+      "zero_margin": 192,
+      "sha256": "cb4487ceb5d9b287d86600206c93de475bd373337c316ea8e7ac16bc61e34e3d"
+    },
+    "equation_105": {
+      "points": 4973,
+      "positive_odd": 1111,
+      "positive_triples": 295,
+      "zero_margin": 173,
+      "sha256": "cd9f4aaf886b091c6a4be1f749d678ba05fc2be71cbae57b95f714327b4bfb0d"
+    }
+  },
+  "gap": {
+    "reachable_edges": [
+      163387,
+      164836
+    ],
+    "excluded_inclusive": [
+      163388,
+      164835
+    ],
+    "target": 163536
+  },
+  "order": {
+    "matches": [
+      "OMEGA_-",
+      "XI_0"
+    ],
+    "rows": [
+      {
+        "name": "e_-",
+        "target": 1021,
+        "floor": 1035,
+        "nearest_margin": "0.021829649024216056"
+      },
+      {
+        "name": "miu_-",
+        "target": 2340,
+        "floor": 2561,
+        "nearest_margin": "3.4113031569206743"
+      },
+      {
+        "name": "pi_+-",
+        "target": 1485,
+        "floor": 1487,
+        "nearest_margin": "23.050892725938967"
+      },
+      {
+        "name": "KAPPA_+",
+        "target": 3258,
+        "floor": 3860,
+        "nearest_margin": "24.041181651875431"
+      },
+      {
+        "name": "e_0",
+        "target": 1373,
+        "floor": 1400,
+        "nearest_margin": "0.0058231192388297390"
+      },
+      {
+        "name": "pi_0",
+        "target": 1833,
+        "floor": 1834,
+        "nearest_margin": "13.712516722034333"
+      },
+      {
+        "name": "KAPPA_0",
+        "target": 3166,
+        "floor": 3169,
+        "nearest_margin": "0.69524841919511511"
+      },
+      {
+        "name": "eta",
+        "target": 3236,
+        "floor": 3238,
+        "nearest_margin": "2.9108699655161599"
+      },
+      {
+        "name": "p",
+        "target": 1841,
+        "floor": 1842,
+        "nearest_margin": "26.243260177939711"
+      },
+      {
+        "name": "SIGMA_+",
+        "target": 5785,
+        "floor": 5789,
+        "nearest_margin": "41.976050596236715"
+      },
+      {
+        "name": "SIGMA_-",
+        "target": 5991,
+        "floor": 5994,
+        "nearest_margin": "12.722553114271890"
+      },
+      {
+        "name": "XI_-",
+        "target": 2247,
+        "floor": 2230,
+        "nearest_margin": "41.112522310992703"
+      },
+      {
+        "name": "OMEGA_-",
+        "target": 2062,
+        "floor": 2062,
+        "nearest_margin": "5.6353306720414709"
+      },
+      {
+        "name": "DELTA_++",
+        "target": 35510,
+        "floor": 3311,
+        "nearest_margin": "60.904049725726714"
+      },
+      {
+        "name": "DELTA_+",
+        "target": 5115,
+        "floor": 5121,
+        "nearest_margin": "72.457574056384433"
+      },
+      {
+        "name": "DELTA_-",
+        "target": 5102,
+        "floor": 5107,
+        "nearest_margin": "71.960857242788091"
+      },
+      {
+        "name": "n",
+        "target": 1932,
+        "floor": 1933,
+        "nearest_margin": "0.77576980006329243"
+      },
+      {
+        "name": "LAMBDA",
+        "target": 1964,
+        "floor": 1965,
+        "nearest_margin": "12.946253926368955"
+      },
+      {
+        "name": "SIGMA_0",
+        "target": 6375,
+        "floor": 6376,
+        "nearest_margin": "24.059257846241078"
+      },
+      {
+        "name": "XI_0",
+        "target": 2382,
+        "floor": 2382,
+        "nearest_margin": "45.019902764495264"
+      },
+      {
+        "name": "DELTA_0",
+        "target": 5551,
+        "floor": 5556,
+        "nearest_margin": "0.0059425091218426121"
+      }
+    ]
+  },
+  "lifetimes": {
+    "rows": 18,
+    "within_three": {
+      "0.75": 17,
+      "1.0": 16
+    }
+  },
+  "lineage": {
+    "charges_changed": 61,
+    "counts": {
+      "rows": 181,
+      "tuples": 335,
+      "tuples_9": 102,
+      "found": 150,
+      "found_9": 79,
+      "limit": 22,
+      "limit_9": 11,
+      "eta_reassigned": 3
+    },
+    "records": [
+      {
+        "family": "eta",
+        "name": "ε",
+        "N": 49,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              22,
+              30,
+              44,
+              34
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              22,
+              31,
+              10,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "ω(783)",
+        "N": 64,
+        "eta_reassigned": true,
+        "candidates": [
+          {
+            "x": [
+              22,
+              38,
+              52,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "η'(958)",
+        "N": 144,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              24,
+              33,
+              31,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "S*(993)",
+        "N": 170,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              24,
+              36,
+              35,
+              36
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              14,
+              20,
+              21
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              15,
+              2,
+              3
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              15,
+              3,
+              4
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              15,
+              4,
+              5
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              15,
+              5,
+              6
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "Φ(1019)",
+        "N": 153,
+        "eta_reassigned": true,
+        "candidates": [
+          {
+            "x": [
+              24,
+              37,
+              66,
+              3
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "f(1270)",
+        "N": 253,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              33,
+              54,
+              28
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              34,
+              26,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "D(1285)",
+        "N": 255,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              35,
+              27,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "E(1420)",
+        "N": 272,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              42,
+              83,
+              1
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "f'(1514)",
+        "N": 323,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              38,
+              54,
+              52
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              39,
+              2,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              39,
+              3,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              39,
+              4,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              39,
+              5,
+              3
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "eta",
+        "name": "ω(1675)",
+        "N": 342,
+        "eta_reassigned": true,
+        "candidates": [
+          {
+            "x": [
+              27,
+              46,
+              74,
+              3
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "name": "K*(892)⁰",
+        "N": 23,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              24,
+              24,
+              45,
+              16
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              25,
+              29,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "name": "K_A(1240)⁰",
+        "N": 83,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              43,
+              33,
+              27
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              30,
+              43,
+              37
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              31,
+              6,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              31,
+              7,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "name": "K*(1420)⁰",
+        "N": 98,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              44,
+              26,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "name": "L(1770)⁰",
+        "N": 161,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              41,
+              70,
+              5
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_+",
+        "name": "K*(892)±",
+        "N": 11,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              23,
+              38,
+              41,
+              37
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              25,
+              38,
+              34
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              26,
+              11,
+              8
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_+",
+        "name": "K_A(1240)±",
+        "N": 69,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              43,
+              29,
+              13
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              31,
+              17,
+              2
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_+",
+        "name": "K*(1420)±",
+        "N": 101,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              43,
+              58,
+              34
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              30,
+              24,
+              0
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "KAPPA_+",
+        "name": "L(1770)±",
+        "N": 164,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              41,
+              56,
+              44
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              14,
+              27,
+              15
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              15,
+              17,
+              6
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "ρ(770)⁰",
+        "N": 8,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              23,
+              26,
+              32,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "δ(970)⁰",
+        "N": 39,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              24,
+              34,
+              53,
+              34
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              35,
+              21,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "A1(1100)⁰",
+        "N": 76,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              33,
+              45,
+              4
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "B(1235)⁰",
+        "N": 93,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              42,
+              66,
+              39
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              43,
+              28,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "A2(1310)⁰",
+        "N": 127,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              36,
+              57,
+              35
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              37,
+              25,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "F1(1540)⁰",
+        "N": 182,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              40,
+              38,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "ρ'(1600)⁰",
+        "N": 215,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              27,
+              45,
+              2
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "A3(1640)⁰",
+        "N": 221,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              45,
+              62,
+              58
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              31,
+              44,
+              40
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              32,
+              4,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              32,
+              5,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              32,
+              6,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_0",
+        "name": "g(1680)⁰",
+        "N": 228,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              35,
+              59,
+              31
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              36,
+              31,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "ρ(770)±",
+        "N": 5,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              22,
+              36,
+              72,
+              36
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              23,
+              26,
+              35,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "δ(970)±",
+        "N": 21,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              24,
+              33,
+              69,
+              63
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              35,
+              5,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              35,
+              6,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              24,
+              35,
+              7,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "A1(1100)±",
+        "N": 48,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              32,
+              67,
+              61
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              33,
+              48,
+              42
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              34,
+              5,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              34,
+              6,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "B(1235)±",
+        "N": 79,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              25,
+              42,
+              66,
+              55
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              25,
+              43,
+              26,
+              15
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              30,
+              45,
+              34
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              31,
+              11,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "A2(1310)±",
+        "N": 86,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              36,
+              60,
+              0
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "F1(1540)±",
+        "N": 145,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              39,
+              68,
+              63
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              14,
+              21,
+              17
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              15,
+              4,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              15,
+              5,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              15,
+              6,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "ρ'(1600)±",
+        "N": 156,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              43,
+              72,
+              41
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              44,
+              36,
+              6
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              28,
+              37,
+              7
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "A3(1640)±",
+        "N": 160,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              45,
+              58,
+              50
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              31,
+              46,
+              38
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              32,
+              10,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "name": "g(1680)±",
+        "N": 165,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              34,
+              71,
+              64
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              36,
+              5,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              36,
+              6,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1470)⁰",
+        "N": 13,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              35,
+              27,
+              27
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1520)⁰",
+        "N": 14,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              38,
+              30,
+              12
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1535)⁰",
+        "N": 18,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              40,
+              13,
+              20
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              8,
+              12,
+              18
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              9,
+              7,
+              12
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1670)⁰",
+        "N": 23,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              33,
+              40,
+              46
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1688)⁰",
+        "N": 24,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              37,
+              0,
+              23
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              1,
+              24
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              2,
+              26
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              3,
+              27
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1700)⁰",
+        "N": 25,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "n",
+        "name": "N(1770)⁰",
+        "N": 26,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              42,
+              22,
+              16
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1780)⁰",
+        "N": 31,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              20,
+              4,
+              14
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              20,
+              5,
+              16
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              20,
+              6,
+              17
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1810)⁰",
+        "N": 32,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              43,
+              59,
+              42
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              24,
+              29,
+              1
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(1990)⁰",
+        "N": 37,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "n",
+        "name": "N(2000)⁰",
+        "N": 42,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              42,
+              49,
+              70
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              8,
+              11,
+              18
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              9,
+              4,
+              8
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              9,
+              5,
+              10
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              9,
+              6,
+              11
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(2040)⁰",
+        "N": 44,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              47,
+              57
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              22,
+              14,
+              12
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(2100)⁰",
+        "N": 40,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "n",
+        "name": "N(2190)⁰",
+        "N": 49,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              39,
+              14,
+              33
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(2220)⁰",
+        "N": 50,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "n",
+        "name": "N(2650)⁰",
+        "N": 73,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              27,
+              2,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              27,
+              3,
+              2
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(3030)⁰",
+        "N": 90,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              51,
+              61,
+              42
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              33,
+              32,
+              33,
+              4
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(3245)⁰",
+        "N": 95,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              33,
+              45,
+              55,
+              14
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(3690)⁰",
+        "N": 119,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              35,
+              9,
+              12,
+              13
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              10,
+              3,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              10,
+              4,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              10,
+              5,
+              4
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "n",
+        "name": "N(3755)⁰",
+        "N": 113,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              35,
+              26,
+              35,
+              11
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1470)±",
+        "N": 12,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              35,
+              53,
+              31
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              36,
+              29,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1520)±",
+        "N": 13,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "p",
+        "name": "N(1535)±",
+        "N": 17,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              40,
+              26,
+              26
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              13,
+              19,
+              17
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              14,
+              9,
+              4
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1670)±",
+        "N": 22,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              36,
+              15,
+              19
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1688)±",
+        "N": 23,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              39,
+              10,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1700)±",
+        "N": 27,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              40,
+              52,
+              80
+            ],
+            "failed": [
+              "9b",
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              41,
+              14,
+              30
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              3,
+              3,
+              16
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              3,
+              4,
+              17
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              3,
+              5,
+              18
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              29,
+              4,
+              0,
+              12
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              29,
+              4,
+              1,
+              13
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              29,
+              4,
+              2,
+              15
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              4,
+              3,
+              16
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1770)±",
+        "N": 24,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              41,
+              56,
+              8
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1780)±",
+        "N": 29,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              42,
+              50,
+              65
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              21,
+              4,
+              5
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              21,
+              5,
+              6
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              21,
+              6,
+              8
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1810)±",
+        "N": 30,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              43,
+              63,
+              42
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              44,
+              32,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(1990)±",
+        "N": 35,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              41,
+              48,
+              12
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(2000)±",
+        "N": 39,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              5,
+              7,
+              46
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              5,
+              8,
+              47
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              1,
+              38
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              2,
+              40
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              3,
+              41
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              4,
+              42
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(2040)±",
+        "N": 41,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              33,
+              13
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(2100)±",
+        "N": 44,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "p",
+        "name": "N(2190)±",
+        "N": 46,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "p",
+        "name": "N(2220)±",
+        "N": 47,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              41,
+              57,
+              31
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(2650)±",
+        "N": 69,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              27,
+              34,
+              53
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              28,
+              1,
+              10
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              28,
+              2,
+              12
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              28,
+              3,
+              13
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              28,
+              4,
+              14
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(3030)±",
+        "N": 85,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              33,
+              32,
+              47,
+              7
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(3245)±",
+        "N": 90,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              33,
+              46,
+              25,
+              4
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(3690)±",
+        "N": 113,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              34,
+              49,
+              66,
+              82
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              34,
+              50,
+              24,
+              27
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              14,
+              18,
+              19
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              15,
+              3,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              15,
+              4,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              15,
+              5,
+              2
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "p",
+        "name": "N(3755)±",
+        "N": 115,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              34,
+              51,
+              61,
+              48
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              35,
+              25,
+              24,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1330)",
+        "N": 25,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              8,
+              12,
+              6
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1405)",
+        "N": 22,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              42,
+              58,
+              0
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1520)",
+        "N": 37,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              38,
+              44,
+              24
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1670)",
+        "N": 54,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              35,
+              9,
+              8
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1690)",
+        "N": 55,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1750)",
+        "N": 58,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              41,
+              20,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1815)",
+        "N": 70,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              25,
+              31,
+              52
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              26,
+              7,
+              20
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1830)",
+        "N": 71,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              27,
+              36,
+              38
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              28,
+              14,
+              8
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1860)",
+        "N": 73,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              47,
+              16,
+              27
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              32,
+              11,
+              20
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(1870)",
+        "N": 74,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              48,
+              7,
+              9
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              48,
+              8,
+              10
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              34,
+              1,
+              0
+            ],
+            "failed": [],
+            "limit": true
+          },
+          {
+            "x": [
+              29,
+              34,
+              2,
+              2
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2010)",
+        "N": 87,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2020)",
+        "N": 88,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              43,
+              30,
+              23
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              13,
+              19,
+              8
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2100)",
+        "N": 94,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              29,
+              35,
+              48
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              30,
+              0,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              30,
+              1,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              30,
+              2,
+              3
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              30,
+              30,
+              3,
+              4
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2110)",
+        "N": 84,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2350)",
+        "N": 116,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              47,
+              27,
+              7
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              31,
+              25,
+              36,
+              19
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "LAMBDA",
+        "name": "Λ(2585)",
+        "N": 136,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              45,
+              48,
+              60
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              8,
+              9,
+              7
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              8,
+              10,
+              9
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(1530)⁰",
+        "N": 4,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(1630)⁰",
+        "N": 7,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(1820)⁰",
+        "N": 16,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              27,
+              33,
+              10
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(1940)⁰",
+        "N": 19,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(2030)⁰",
+        "N": 25,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              18,
+              0,
+              4
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              18,
+              1,
+              5
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              18,
+              2,
+              7
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              30,
+              18,
+              3,
+              8
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(2250)⁰",
+        "N": 31,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              41,
+              53,
+              7
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "XI_0",
+        "name": "Ξ(2500)⁰",
+        "N": 42,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              52,
+              63,
+              44
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              31,
+              38,
+              56,
+              34
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              31,
+              39,
+              31,
+              0
+            ],
+            "failed": [],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(1530)⁻",
+        "N": 2,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              13,
+              16,
+              16
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(1630)⁻",
+        "N": 4,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              34,
+              33,
+              23
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(1820)⁻",
+        "N": 10,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              44,
+              37,
+              39
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              25,
+              35,
+              36
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              26,
+              15,
+              10
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(1940)⁻",
+        "N": 13,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              38,
+              49,
+              37
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(2030)⁻",
+        "N": 19,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              39,
+              54
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              21,
+              29,
+              41
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              22,
+              12,
+              19
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(2250)⁻",
+        "N": 24,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              41,
+              51,
+              70
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              42,
+              0,
+              4
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              42,
+              1,
+              5
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              42,
+              2,
+              7
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          },
+          {
+            "x": [
+              30,
+              42,
+              3,
+              8
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": true
+          }
+        ]
+      },
+      {
+        "family": "XI_-",
+        "name": "Ξ(2500)⁻",
+        "N": 35,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1650)⁺⁺",
+        "N": 44,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              35,
+              55,
+              47
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              36,
+              15,
+              5
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1670)⁺⁺",
+        "N": 48,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              37,
+              52,
+              11
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1690)⁺⁺",
+        "N": 71,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              37,
+              70,
+              74
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              6,
+              10,
+              11
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              7,
+              1,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              7,
+              2,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              7,
+              3,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              7,
+              4,
+              4
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              7,
+              5,
+              5
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1890)⁺⁺",
+        "N": 124,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              37,
+              33,
+              34
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1900)⁺⁺",
+        "N": 125,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              37,
+              61,
+              9
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1910)⁺⁺",
+        "N": 129,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              39,
+              4,
+              31
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              39,
+              5,
+              32
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              39,
+              6,
+              33
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1950)⁺⁺",
+        "N": 134,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              40,
+              58,
+              3
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(1960)⁺⁺",
+        "N": 137,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              41,
+              53,
+              18
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(2160)⁺⁺",
+        "N": 211,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              38,
+              55,
+              25
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(2420)⁺⁺",
+        "N": 302,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              39,
+              19,
+              8
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(2850)⁺⁺",
+        "N": 419,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              45,
+              70,
+              11
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "DELTA_++",
+        "name": "Δ(3230)⁺⁺",
+        "N": 572,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              34,
+              25,
+              50,
+              19
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              34,
+              26,
+              32,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1385)⁺",
+        "N": 13,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              41,
+              54,
+              59
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              42,
+              17,
+              11
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              25,
+              37,
+              37
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              26,
+              19,
+              14
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1440)⁺",
+        "N": 16,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              26,
+              44,
+              62,
+              72
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              26,
+              45,
+              28,
+              27
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              33,
+              11,
+              5
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1480)⁺",
+        "N": 18,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1620)⁺",
+        "N": 32,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              30,
+              39,
+              33
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1670)⁺",
+        "N": 34,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              34,
+              39,
+              43
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1690)⁺",
+        "N": 35,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              36,
+              45,
+              68
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              0,
+              10
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              1,
+              11
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              2,
+              13
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              3,
+              14
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              37,
+              4,
+              15
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1750)⁺",
+        "N": 43,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              40,
+              53,
+              94
+            ],
+            "failed": [
+              "9b",
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              41,
+              17,
+              47
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              5,
+              7,
+              34
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              5,
+              8,
+              35
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              6,
+              1,
+              26
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              6,
+              2,
+              28
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              6,
+              3,
+              29
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              6,
+              4,
+              30
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1765)⁺",
+        "N": 45,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              42,
+              20,
+              17
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              16,
+              25,
+              23
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              17,
+              14,
+              9
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1840)⁺",
+        "N": 50,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              30,
+              33,
+              24
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1880)⁺",
+        "N": 42,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              47,
+              60,
+              13
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1915)⁺",
+        "N": 53,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              35,
+              53,
+              41
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              36,
+              29,
+              10
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(1940)⁺",
+        "N": 54,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2000)⁺",
+        "N": 63,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              8,
+              8,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2030)⁺",
+        "N": 66,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              34,
+              23
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              21,
+              22,
+              8
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2070)⁺",
+        "N": 68,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              45,
+              55,
+              69
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              27,
+              2,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              27,
+              3,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2080)⁺",
+        "N": 69,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              29,
+              16,
+              12
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2100)⁺",
+        "N": 70,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              30,
+              46,
+              29
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              31,
+              26,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2250)⁺",
+        "N": 76,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              42,
+              12,
+              28
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2455)⁺",
+        "N": 94,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              37,
+              18,
+              5
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(2620)⁺",
+        "N": 110,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_+",
+        "name": "Σ(3000)⁺",
+        "N": 136,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              49,
+              72,
+              179
+            ],
+            "failed": [
+              "9b",
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              33,
+              28,
+              36,
+              132
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              33,
+              29,
+              8,
+              95
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              33,
+              29,
+              9,
+              97
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1385)⁰",
+        "N": 6,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1440)⁰",
+        "N": 8,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1480)⁰",
+        "N": 20,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1620)⁰",
+        "N": 35,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              44,
+              58,
+              69
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              27,
+              45,
+              22,
+              20
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              30,
+              22,
+              20
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1670)⁰",
+        "N": 27,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              47,
+              14,
+              4
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              34,
+              17,
+              8
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1690)⁰",
+        "N": 38,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1750)⁰",
+        "N": 41,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              40,
+              40,
+              20
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1765)⁰",
+        "N": 49,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              13,
+              12,
+              6
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1840)⁰",
+        "N": 45,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1880)⁰",
+        "N": 57,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1915)⁰",
+        "N": 59,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              37,
+              19,
+              10
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(1940)⁰",
+        "N": 60,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              38,
+              51,
+              25
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2000)⁰",
+        "N": 70,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              9,
+              13,
+              17
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              10,
+              5,
+              6
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              10,
+              6,
+              7
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2030)⁰",
+        "N": 72,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              11,
+              3
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              18,
+              22,
+              18
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2070)⁰",
+        "N": 75,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2080)⁰",
+        "N": 76,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2100)⁰",
+        "N": 77,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              47,
+              51,
+              17
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2250)⁰",
+        "N": 84,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2455)⁰",
+        "N": 104,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(2620)⁰",
+        "N": 121,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              47,
+              35,
+              60
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              21,
+              27,
+              49
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              22,
+              7,
+              22
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              22,
+              8,
+              23
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_0",
+        "name": "Σ(3000)⁰",
+        "N": 150,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              32,
+              50,
+              45,
+              23
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1385)⁻",
+        "N": 13,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1440)⁻",
+        "N": 16,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              33,
+              10,
+              18
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1480)⁻",
+        "N": 18,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              36,
+              48,
+              10
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1620)⁻",
+        "N": 32,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              27,
+              44,
+              52,
+              48
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              29,
+              40,
+              32
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              30,
+              16,
+              1
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1670)⁻",
+        "N": 35,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1690)⁻",
+        "N": 36,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              37,
+              48,
+              5
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1750)⁻",
+        "N": 38,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              41,
+              6,
+              3
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              28,
+              41,
+              7,
+              4
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1765)⁻",
+        "N": 46,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              42,
+              23,
+              32
+            ],
+            "failed": [
+              "9b",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              17,
+              18,
+              25
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1840)⁻",
+        "N": 51,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              30,
+              36,
+              0
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1880)⁻",
+        "N": 43,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              28,
+              48,
+              14,
+              11
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              29,
+              34,
+              28,
+              29
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1915)⁻",
+        "N": 54,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              36,
+              26,
+              10
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(1940)⁻",
+        "N": 55,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              38,
+              10,
+              23
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2000)⁻",
+        "N": 64,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              5,
+              7,
+              54
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              5,
+              8,
+              55
+            ],
+            "failed": [
+              "9c",
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              0,
+              45
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              1,
+              46
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              2,
+              48
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              3,
+              49
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              6,
+              4,
+              50
+            ],
+            "failed": [
+              "9d"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2030)⁻",
+        "N": 59,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              44,
+              22,
+              24
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              20,
+              22,
+              24
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2070)⁻",
+        "N": 69,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2080)⁻",
+        "N": 70,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              30,
+              28,
+              9,
+              2
+            ],
+            "failed": [],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              28,
+              10,
+              3
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2100)⁻",
+        "N": 71,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              29,
+              47,
+              29,
+              32
+            ],
+            "failed": [
+              "9b"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              30,
+              30,
+              22,
+              23
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2250)⁻",
+        "N": 78,
+        "eta_reassigned": false,
+        "candidates": []
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2455)⁻",
+        "N": 85,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              37,
+              45,
+              55
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(2620)⁻",
+        "N": 103,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              31,
+              46,
+              68,
+              62
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "limit": false
+          },
+          {
+            "x": [
+              32,
+              22,
+              30,
+              13
+            ],
+            "failed": [
+              "9c"
+            ],
+            "limit": false
+          }
+        ]
+      },
+      {
+        "family": "SIGMA_-",
+        "name": "Σ(3000)⁻",
+        "N": 140,
+        "eta_reassigned": false,
+        "candidates": [
+          {
+            "x": [
+              33,
+              30,
+              17,
+              10
+            ],
+            "failed": [],
+            "limit": false
+          }
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "previous": {
+      "orders": [
+        44,
+        48,
+        71,
+        124,
+        125,
+        129,
+        134,
+        137,
+        211,
+        419,
+        572
+      ],
+      "median_keV": "9.2871837003764467",
+      "interval_keV": [
+        "9.2871836228054322",
+        "9.2871837212248283"
+      ],
+      "median_inside": true
+    },
+    "filtered": {
+      "orders": [
+        44,
+        48,
+        124,
+        211
+      ],
+      "median_keV": "9.2871837199830141",
+      "interval_keV": [
+        "9.2871835978693196",
+        "9.2871838162163813"
+      ],
+      "median_inside": true
+    },
+    "totals": {
+      "fraction_fixed": {
+        "previous": {
+          "window": 21,
+          "with_9": 14
+        },
+        "filtered": {
+          "window": 21,
+          "with_9": 14
+        }
+      },
+      "fraction_forward": {
+        "previous": {
+          "window": 6,
+          "with_9": 5
+        },
+        "filtered": {
+          "window": 6,
+          "with_9": 5
+        }
+      },
+      "printed_fixed": {
+        "previous": {
+          "window": 21,
+          "with_9": 14
+        },
+        "filtered": {
+          "window": 21,
+          "with_9": 14
+        }
+      },
+      "printed_forward": {
+        "previous": {
+          "window": 6,
+          "with_9": 5
+        },
+        "filtered": {
+          "window": 6,
+          "with_9": 5
+        }
+      }
+    },
+    "cases": [
+      {
+        "profile": "fraction_fixed",
+        "rows": [
+          {
+            "family": "KAPPA_0",
+            "N": 23,
+            "x": [
+              24,
+              25,
+              29,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-40.135584973730956",
+              "filtered": "-38.254144442159589"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 83,
+            "x": [
+              26,
+              31,
+              6,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-32.672801214579287",
+              "filtered": "-30.052624437033634"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 98,
+            "x": [
+              26,
+              44,
+              26,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "4.9889585602293526",
+              "filtered": "7.9872479898163598"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 161,
+            "x": [
+              28,
+              41,
+              70,
+              5
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "114.75214785928486",
+              "filtered": "118.49987872063898"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 8,
+            "x": [
+              23,
+              26,
+              32,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.8580547323715698",
+              "filtered": "-7.2325103508869828"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 39,
+            "x": [
+              24,
+              35,
+              21,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "7.9035159366792427",
+              "filtered": "9.9650319505616276"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 76,
+            "x": [
+              25,
+              33,
+              45,
+              4
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "38.893805012959325",
+              "filtered": "41.230793298616717"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 93,
+            "x": [
+              25,
+              43,
+              28,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "11.849278036855811",
+              "filtered": "14.466110858815315"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 127,
+            "x": [
+              26,
+              37,
+              25,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "20.952753336829282",
+              "filtered": "23.719341120483982"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 182,
+            "x": [
+              27,
+              40,
+              38,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "45.371437265599346",
+              "filtered": "48.621562214130575"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 215,
+            "x": [
+              28,
+              27,
+              45,
+              2
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "-42.929013678900089",
+              "filtered": "-39.540917315672723"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 221,
+            "x": [
+              28,
+              32,
+              5,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "41.001599743672239",
+              "filtered": "44.458103420509783"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 228,
+            "x": [
+              28,
+              36,
+              31,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-31.755124287545259",
+              "filtered": "-28.195705738497963"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 5,
+            "x": [
+              23,
+              26,
+              35,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.0990971458743850",
+              "filtered": "-6.4749739838584352"
+            },
+            "dk": "0.2530587",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 21,
+            "x": [
+              24,
+              35,
+              6,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "13.172024165407779",
+              "filtered": "15.227581068729963"
+            },
+            "dk": "-0.12804708",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 48,
+            "x": [
+              25,
+              34,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "7.8495917554042957",
+              "filtered": "10.186090612712125"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 79,
+            "x": [
+              26,
+              31,
+              11,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-13.837457203152328",
+              "filtered": "-11.221330823671810"
+            },
+            "dk": "-0.23475298",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 86,
+            "x": [
+              26,
+              36,
+              60,
+              0
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "0.62446697318943365",
+              "filtered": "3.3893731889980788"
+            },
+            "dk": "-0.2804708",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 145,
+            "x": [
+              28,
+              15,
+              5,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-13.657567026252736",
+              "filtered": "-10.410821085768517"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 156,
+            "x": [
+              28,
+              28,
+              37,
+              7
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.5828390862378713",
+              "filtered": "-5.1942427319779778"
+            },
+            "dk": "0.21037634",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 160,
+            "x": [
+              28,
+              32,
+              10,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-17.376833757082844",
+              "filtered": "-13.926775732384692"
+            },
+            "dk": "-0.2134118",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 165,
+            "x": [
+              28,
+              36,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-37.642375004246755",
+              "filtered": "-34.098521709508368"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          }
+        ]
+      },
+      {
+        "profile": "fraction_forward",
+        "rows": [
+          {
+            "family": "KAPPA_0",
+            "N": 23,
+            "x": [
+              24,
+              25,
+              29,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-40.135584973730956",
+              "filtered": "-38.254144442159589"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 83,
+            "x": [
+              26,
+              31,
+              6,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-32.672801214579287",
+              "filtered": "-30.052624437033634"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 98,
+            "x": [
+              26,
+              44,
+              26,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "4.9889585602293526",
+              "filtered": "7.9872479898163598"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 161,
+            "x": [
+              28,
+              41,
+              70,
+              4
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "-9172.4315525171619",
+              "filtered": "-9168.6838412623751"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 8,
+            "x": [
+              23,
+              26,
+              32,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.8580547323715698",
+              "filtered": "-7.2325103508869828"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 39,
+            "x": [
+              24,
+              35,
+              21,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9279.2801844397675",
+              "filtered": "-9277.2186880324525"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 76,
+            "x": [
+              25,
+              33,
+              45,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18535.473595739934",
+              "filtered": "-18533.136646667411"
+            },
+            "dk": "2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 93,
+            "x": [
+              25,
+              43,
+              28,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9275.3344223395909",
+              "filtered": "-9272.7176091241988"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 127,
+            "x": [
+              26,
+              37,
+              25,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18553.414647416064",
+              "filtered": "-18550.648098845544"
+            },
+            "dk": "2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 182,
+            "x": [
+              27,
+              40,
+              39,
+              7
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "417968.63795420570",
+              "filtered": "417971.88896144976"
+            },
+            "dk": "-5",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 215,
+            "x": [
+              28,
+              27,
+              46,
+              7
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "473603.43970551988",
+              "filtered": "473606.82880181805"
+            },
+            "dk": "-4",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 221,
+            "x": [
+              28,
+              32,
+              6,
+              4
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "83625.654903131693",
+              "filtered": "83629.111583267637"
+            },
+            "dk": "-2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 228,
+            "x": [
+              28,
+              36,
+              31,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-27893.306225416885",
+              "filtered": "-27889.746865687540"
+            },
+            "dk": "3",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 5,
+            "x": [
+              23,
+              26,
+              35,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.0990971458743850",
+              "filtered": "-6.4749739838584352"
+            },
+            "dk": "0.2530587",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 21,
+            "x": [
+              24,
+              35,
+              6,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9274.0116762110389",
+              "filtered": "-9271.9561389142841"
+            },
+            "dk": "0.87195292",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 48,
+            "x": [
+              25,
+              34,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "7.8495917554042957",
+              "filtered": "10.186090612712125"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 79,
+            "x": [
+              26,
+              31,
+              11,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-9301.0211575795990",
+              "filtered": "-9298.4050508066859"
+            },
+            "dk": "0.76524702",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 86,
+            "x": [
+              26,
+              36,
+              61,
+              6
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "610151.76539058433",
+              "filtered": "610154.53158491609"
+            },
+            "dk": "-5.30181198",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 145,
+            "x": [
+              28,
+              15,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-9300.8412674026994",
+              "filtered": "-9297.5945410687826"
+            },
+            "dk": "0.8932941",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 156,
+            "x": [
+              28,
+              28,
+              37,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-37157.317640592025",
+              "filtered": "-37153.929122664034"
+            },
+            "dk": "4.21037634",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 160,
+            "x": [
+              28,
+              32,
+              10,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18591.744234509976",
+              "filtered": "-18588.294215698413"
+            },
+            "dk": "1.7865882",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 165,
+            "x": [
+              28,
+              36,
+              6,
+              10
+            ],
+            "failed": [
+              "9d"
+            ],
+            "error_eV": {
+              "previous": "147368.10007676210",
+              "filtered": "147371.64424125135"
+            },
+            "dk": "-9.12804708",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          }
+        ]
+      },
+      {
+        "profile": "printed_fixed",
+        "rows": [
+          {
+            "family": "KAPPA_0",
+            "N": 23,
+            "x": [
+              24,
+              25,
+              29,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-39.879026524008057",
+              "filtered": "-37.997585991895058"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 83,
+            "x": [
+              26,
+              31,
+              6,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-32.189124687463682",
+              "filtered": "-29.568947908896918"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 98,
+            "x": [
+              26,
+              44,
+              26,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "6.3527814866296338",
+              "filtered": "9.3510709190958654"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 161,
+            "x": [
+              28,
+              41,
+              70,
+              5
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "115.85829787391820",
+              "filtered": "119.60602873760755"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 8,
+            "x": [
+              23,
+              26,
+              32,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.5701056017413980",
+              "filtered": "-6.9445612196489095"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 39,
+            "x": [
+              24,
+              35,
+              21,
+              2
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "8.5958754815423068",
+              "filtered": "10.657391496886361"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 76,
+            "x": [
+              25,
+              33,
+              45,
+              4
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "39.475600635869408",
+              "filtered": "41.812588922755053"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 93,
+            "x": [
+              25,
+              43,
+              28,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "13.123201025036448",
+              "filtered": "15.740033849685385"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 127,
+            "x": [
+              26,
+              37,
+              25,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "21.768864604499862",
+              "filtered": "24.535452389877490"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 182,
+            "x": [
+              27,
+              40,
+              38,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "46.399528501231018",
+              "filtered": "49.649653451932694"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 215,
+            "x": [
+              28,
+              27,
+              45,
+              2
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "-42.607212763682045",
+              "filtered": "-39.219116399775312"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 221,
+            "x": [
+              28,
+              32,
+              5,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "41.532826651333771",
+              "filtered": "44.989330329292811"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 228,
+            "x": [
+              28,
+              36,
+              31,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-31.002583792303756",
+              "filtered": "-27.443165241667740"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 5,
+            "x": [
+              23,
+              26,
+              35,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.0990971458743850",
+              "filtered": "-6.4749739838584352"
+            },
+            "dk": "0.2530587",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 21,
+            "x": [
+              24,
+              35,
+              6,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "13.172024165407779",
+              "filtered": "15.227581068729963"
+            },
+            "dk": "-0.12804708",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 48,
+            "x": [
+              25,
+              34,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "7.8495917554042957",
+              "filtered": "10.186090612712125"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 79,
+            "x": [
+              26,
+              31,
+              11,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-13.837457203152328",
+              "filtered": "-11.221330823671810"
+            },
+            "dk": "-0.23475298",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 86,
+            "x": [
+              26,
+              36,
+              60,
+              0
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "0.62446697318943365",
+              "filtered": "3.3893731889980788"
+            },
+            "dk": "-0.2804708",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 145,
+            "x": [
+              28,
+              15,
+              5,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-13.657567026252736",
+              "filtered": "-10.410821085768517"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 156,
+            "x": [
+              28,
+              28,
+              37,
+              7
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.5828390862378713",
+              "filtered": "-5.1942427319779778"
+            },
+            "dk": "0.21037634",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 160,
+            "x": [
+              28,
+              32,
+              10,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-17.376833757082844",
+              "filtered": "-13.926775732384692"
+            },
+            "dk": "-0.2134118",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 165,
+            "x": [
+              28,
+              36,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-37.642375004246755",
+              "filtered": "-34.098521709508368"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          }
+        ]
+      },
+      {
+        "profile": "printed_forward",
+        "rows": [
+          {
+            "family": "KAPPA_0",
+            "N": 23,
+            "x": [
+              24,
+              25,
+              29,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-39.879026524008057",
+              "filtered": "-37.997585991895058"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 83,
+            "x": [
+              26,
+              31,
+              6,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-32.189124687463682",
+              "filtered": "-29.568947908896918"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 98,
+            "x": [
+              26,
+              44,
+              26,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "6.3527814866296338",
+              "filtered": "9.3510709190958654"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "KAPPA_0",
+            "N": 161,
+            "x": [
+              28,
+              41,
+              70,
+              4
+            ],
+            "failed": [
+              "9b",
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "-9171.3254025025285",
+              "filtered": "-9167.5776912454065"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 8,
+            "x": [
+              23,
+              26,
+              32,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.5701056017413980",
+              "filtered": "-6.9445612196489095"
+            },
+            "dk": "0",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 39,
+            "x": [
+              24,
+              35,
+              21,
+              1
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9278.5878248949044",
+              "filtered": "-9276.5263284861277"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 76,
+            "x": [
+              25,
+              33,
+              45,
+              2
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18534.891800117024",
+              "filtered": "-18532.554851043273"
+            },
+            "dk": "2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 93,
+            "x": [
+              25,
+              43,
+              28,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9274.0604993514103",
+              "filtered": "-9271.4436861333287"
+            },
+            "dk": "1",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 127,
+            "x": [
+              26,
+              37,
+              25,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18552.598536148394",
+              "filtered": "-18549.831987576151"
+            },
+            "dk": "2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 182,
+            "x": [
+              27,
+              40,
+              39,
+              7
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "417969.66604544133",
+              "filtered": "417972.91705268757"
+            },
+            "dk": "-5",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 215,
+            "x": [
+              28,
+              27,
+              46,
+              7
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "473603.76150643510",
+              "filtered": "473607.15060273394"
+            },
+            "dk": "-4",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 221,
+            "x": [
+              28,
+              32,
+              6,
+              4
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "83626.186130039354",
+              "filtered": "83629.642810176420"
+            },
+            "dk": "-2",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_0",
+            "N": 228,
+            "x": [
+              28,
+              36,
+              31,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-27892.553684921644",
+              "filtered": "-27888.994325190710"
+            },
+            "dk": "3",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 5,
+            "x": [
+              23,
+              26,
+              35,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-8.0990971458743850",
+              "filtered": "-6.4749739838584352"
+            },
+            "dk": "0.2530587",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 21,
+            "x": [
+              24,
+              35,
+              6,
+              0
+            ],
+            "failed": [
+              "9b"
+            ],
+            "error_eV": {
+              "previous": "-9274.0116762110389",
+              "filtered": "-9271.9561389142841"
+            },
+            "dk": "0.87195292",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 48,
+            "x": [
+              25,
+              34,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "7.8495917554042957",
+              "filtered": "10.186090612712125"
+            },
+            "dk": "-0.1067059",
+            "hit": {
+              "previous": true,
+              "filtered": true
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 79,
+            "x": [
+              26,
+              31,
+              11,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-9301.0211575795990",
+              "filtered": "-9298.4050508066859"
+            },
+            "dk": "0.76524702",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 86,
+            "x": [
+              26,
+              36,
+              61,
+              6
+            ],
+            "failed": [
+              "9c"
+            ],
+            "error_eV": {
+              "previous": "610151.76539058433",
+              "filtered": "610154.53158491609"
+            },
+            "dk": "-5.30181198",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 145,
+            "x": [
+              28,
+              15,
+              5,
+              0
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-9300.8412674026994",
+              "filtered": "-9297.5945410687826"
+            },
+            "dk": "0.8932941",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 156,
+            "x": [
+              28,
+              28,
+              37,
+              3
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-37157.317640592025",
+              "filtered": "-37153.929122664034"
+            },
+            "dk": "4.21037634",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 160,
+            "x": [
+              28,
+              32,
+              10,
+              1
+            ],
+            "failed": [],
+            "error_eV": {
+              "previous": "-18591.744234509976",
+              "filtered": "-18588.294215698413"
+            },
+            "dk": "1.7865882",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          },
+          {
+            "family": "pi_+-",
+            "N": 165,
+            "x": [
+              28,
+              36,
+              6,
+              10
+            ],
+            "failed": [
+              "9d"
+            ],
+            "error_eV": {
+              "previous": "147368.10007676210",
+              "filtered": "147371.64424125135"
+            },
+            "dk": "-9.12804708",
+            "hit": {
+              "previous": false,
+              "filtered": false
+            }
+          }
+        ]
+      }
+    ],
+    "exhaustive": [
+      {
+        "family": "KAPPA_0",
+        "N": 23,
+        "matches": [
+          [
+            24,
+            25,
+            29,
+            0
+          ]
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "N": 83,
+        "matches": [
+          [
+            26,
+            31,
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "family": "KAPPA_0",
+        "N": 98,
+        "matches": []
+      },
+      {
+        "family": "KAPPA_0",
+        "N": 161,
+        "matches": []
+      },
+      {
+        "family": "pi_0",
+        "N": 8,
+        "matches": [
+          [
+            23,
+            26,
+            32,
+            2
+          ]
+        ]
+      },
+      {
+        "family": "pi_0",
+        "N": 39,
+        "matches": []
+      },
+      {
+        "family": "pi_0",
+        "N": 76,
+        "matches": [
+          [
+            25,
+            33,
+            45,
+            4
+          ]
+        ]
+      },
+      {
+        "family": "pi_0",
+        "N": 93,
+        "matches": []
+      },
+      {
+        "family": "pi_0",
+        "N": 127,
+        "matches": [
+          [
+            26,
+            37,
+            25,
+            3
+          ]
+        ]
+      },
+      {
+        "family": "pi_0",
+        "N": 182,
+        "matches": []
+      },
+      {
+        "family": "pi_0",
+        "N": 215,
+        "matches": []
+      },
+      {
+        "family": "pi_0",
+        "N": 221,
+        "matches": [
+          [
+            28,
+            32,
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "family": "pi_0",
+        "N": 228,
+        "matches": [
+          [
+            28,
+            36,
+            31,
+            3
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 5,
+        "matches": [
+          [
+            23,
+            26,
+            35,
+            0
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 21,
+        "matches": []
+      },
+      {
+        "family": "pi_+-",
+        "N": 48,
+        "matches": [
+          [
+            25,
+            34,
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 79,
+        "matches": [
+          [
+            26,
+            31,
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 86,
+        "matches": []
+      },
+      {
+        "family": "pi_+-",
+        "N": 145,
+        "matches": [
+          [
+            28,
+            15,
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 156,
+        "matches": [
+          [
+            28,
+            28,
+            37,
+            7
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 160,
+        "matches": [
+          [
+            28,
+            32,
+            10,
+            3
+          ]
+        ]
+      },
+      {
+        "family": "pi_+-",
+        "N": 165,
+        "matches": [
+          [
+            28,
+            36,
+            5,
+            0
+          ]
+        ]
+      }
+    ],
+    "delta": [
+      {
+        "N": 44,
+        "failed": [],
+        "hit": true,
+        "filtered_error_eV": "32.891577978320268"
+      },
+      {
+        "N": 48,
+        "failed": [],
+        "hit": true,
+        "filtered_error_eV": "3.5438147403006851"
+      },
+      {
+        "N": 71,
+        "failed": [
+          "9c",
+          "9d"
+        ],
+        "hit": true,
+        "filtered_error_eV": "32.297286987979876"
+      },
+      {
+        "N": 124,
+        "failed": [],
+        "hit": true,
+        "filtered_error_eV": "-3.9858106764664565"
+      },
+      {
+        "N": 125,
+        "failed": [
+          "9c"
+        ],
+        "hit": true,
+        "filtered_error_eV": "49.745830879876575"
+      },
+      {
+        "N": 129,
+        "failed": [
+          "9b",
+          "9d"
+        ],
+        "hit": true,
+        "filtered_error_eV": "-29.959271628304460"
+      },
+      {
+        "N": 134,
+        "failed": [
+          "9b"
+        ],
+        "hit": true,
+        "filtered_error_eV": "43.482724789006173"
+      },
+      {
+        "N": 137,
+        "failed": [
+          "9b"
+        ],
+        "hit": true,
+        "filtered_error_eV": "-11.915623304552651"
+      },
+      {
+        "N": 211,
+        "failed": [],
+        "hit": true,
+        "filtered_error_eV": "-21.678886678646023"
+      },
+      {
+        "N": 302,
+        "failed": [],
+        "hit": false,
+        "filtered_error_eV": "19969.969439808428"
+      },
+      {
+        "N": 419,
+        "failed": [
+          "9b",
+          "9c"
+        ],
+        "hit": true,
+        "filtered_error_eV": "27.460297204588602"
+      },
+      {
+        "N": 572,
+        "failed": [
+          "9c"
+        ],
+        "hit": true,
+        "filtered_error_eV": "5.5677328228261312"
+      }
+    ]
+  }
+}

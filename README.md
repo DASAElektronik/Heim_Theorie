@@ -8,6 +8,37 @@ berechnen lassen, bevor man die Tabellenwerte kennt.
 [Berichte nach Themen](06_docs/README.md) · [Quellen](01_sources/source_register.md) ·
 [Ergebnisse nachrechnen](scripts/README.md) · [Offene Fragen](00_admin/QUESTIONS.md)
 
+## Welche Treffer erfüllen auch die Strukturbedingungen?
+
+[![22 Mesonen, zwei Wege der Besetzungswahl und vier Strukturbedingungen](07_outputs/figures/mesonen_22.svg)](06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+
+Für jede der 22 Zeilen vergleichen wir die Rechnung mit Heims
+theoretischen Werten. Die vier Bedingungen aus Gleichung (9) begrenzen,
+wie viele Einheiten in den einzelnen Zonen stehen dürfen.
+
+| Wie werden die vier Besetzungszahlen gewählt? | Masse und Bandbreite passen | Zusätzlich alle vier Grenzen erfüllt |
+|---|---:|---:|
+| Aus der bekannten Tabelle rekonstruiert | 21 von 22 | **14 von 22** |
+| Aus der Formel bei vorgegebener Ordnung | 6 von 22 | **5 von 22** |
+
+Beide Wege benutzen dieselbe aus elf Δ-Zeilen ermittelte Energieskala.
+Auch ohne die Anregungsformel lassen sich alle ganzzahligen
+Besetzungen unter diesen Annahmen prüfen. In 14 Fällen gibt es genau
+eine Lösung, in acht Fällen keine. Das betrifft die innere Konsistenz
+der verwendeten Tabellen. Die Skala und die Ordnungen sind bereits
+bekannt.
+
+**[Etappen 16 bis 80 nachprüfen](06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)** ·
+[Zur früheren Skalenrechnung](06_docs/RESONANCE_SCALE_2026-12-14.md) ·
+[Interaktive Ansicht](07_outputs/Pruefstand.html)
+
+Zum Ausprobieren die [HTML-Datei herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html)
+und lokal im Browser öffnen. Bei K⁰ mit N = 98 liegt die Masse nur
+4,99 eV über dem Tabellenwert. Die Bandbreite stimmt genau. Trotzdem
+ist die zweite Zone zu groß.
+Die Ansicht zeigt auch die 181 Zeilen der weiteren Suche, die
+Auslassungsprobe für 25 Grundmassen und den Weg durch alle 80 Etappen.
+
 ## Welche Zustände lässt die Formel zu?
 
 [![Das Δ⁺⁺ bei q = 2 und k = 2 erfüllt nur die erste der beiden Bedingungen in Band II.](07_outputs/figures/auswahl_98a.svg)](06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md)
@@ -25,17 +56,9 @@ Bei einer nachträglich gewählten Rundungsfolge stimmen 16 von 17
 teils voneinander abhängigen Werten mit dem Typoskript überein.
 Der Gegenfall ist direkt in der Tabelle zu sehen.
 
-## Wo die Rechnung heute steht
+## Was hat der Rückblick auf die ersten Daten ergeben?
 
-**Wie viel erklärt die Energieskala?** Mit den aus der Tabelle rekonstruierten
-Besetzungen treffen 21 von 22 Mesonen Masse und Bandbreite. Wenn die Formel
-bei vorgegebener Ordnung die Besetzungen selbst wählt, sind es sechs.
-Beide Rechnungen verwenden dieselbe aus elf Δ-Zeilen ermittelte Skala.
-Verglichen werden Heims theoretische Tabellenwerte.
-[Rechnung, Auswahl und Grenzen](06_docs/RESONANCE_SCALE_2026-12-14.md)
-
-**Was hat der Rückblick auf die ersten Daten ergeben?** Die erste
-Vergleichstabelle enthielt uneinheitliche Vorzeichen. Wir haben alle
+Die erste Vergleichstabelle enthielt uneinheitliche Vorzeichen. Wir haben alle
 13 Zeilen neu berechnet und die späteren Verwendungen geprüft.
 16 Zahlen aus dem englischen Anhang finden sich stellengetreu in
 Tabelle II des Typoskripts J0033 wieder.
@@ -73,6 +96,7 @@ nur die Standardbibliothek und vergleicht die neu gerechneten Zeilen mit der CSV
 ```powershell
 py -3.13 -B -X utf8 scripts/audit_initial_masses.py --check
 py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check
+py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check
 py -3.13 -B -X utf8 scripts/check_repository.py
 py -3.13 -B -X utf8 -m unittest discover -s tests
 ```

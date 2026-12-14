@@ -7,6 +7,7 @@ Die Daten in den Dateinamen bezeichnen Bearbeitungsstände.
 
 ## Einstieg und aktuelle Ergebnisse
 
+- [Etappen 16 bis 80 · Welche Treffer erfüllen die Strukturbedingungen?](PRUEFUNG_16_BIS_80_2026-12-14.md)
 - [Die ersten 15 Etappen neu geprüft · Rundung, Auswahl und α-Zweige](GRUNDLAGEN_1_BIS_15_2026-12-14.md)
 - [Haben sich Fehler aus den ersten Tabellen fortgesetzt?](GRUNDLAGENPRUEFUNG_2026-12-14.md)
 - [Was erklärt die gemeinsame Skala von elf Δ-Zeilen?](RESONANCE_SCALE_2026-12-14.md)

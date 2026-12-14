@@ -84,6 +84,10 @@ m = G₁(a) + G₂(b) + G₃(c) + d mit G₁(a) = [a(a+1)/2]².
   m ≤ 142884 + 19019 + 1431 + 53 = **163387**.
 - Bei **a ≥ 28** gilt bereits G₁(a) ≥ **164836**.
 
+Die ausgeschlossenen ganzen Zahlen reichen also von 163388 bis
+164835. Die beiden Werte 163387 und 164836 sind unter den gelockerten
+Bedingungen erreichbar. Die [neue Gegenprobe](PRUEFUNG_16_BIS_80_2026-12-14.md)
+zählt die möglichen Beiträge bis zu diesen Rändern durch.
 Die notwendige 163536 liegt in dieser verbotenen Lücke. Die folgende
 Tabelle gibt abgerundete Untergrenzen für den Abstand der Energien an.
 Für jede Seite wird das günstigste Ende des erlaubten Grundmassenbereichs

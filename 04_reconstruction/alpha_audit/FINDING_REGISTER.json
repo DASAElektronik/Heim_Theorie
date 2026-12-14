@@ -2389,6 +2389,110 @@
       ],
       "reproduction": "py -3.13 -B -X utf8 scripts/audit_early_foundations.py --check",
       "next_check": "Historische Zwischenwerte zu η, √η und dem gemeinsamen Faktor in (4a) suchen."
+    },
+    {
+      "finding_id": "FIND-097",
+      "kind": "own_diagnostic",
+      "claim": "Bei festem Feldwert liegen 23 von 25 weggelassenen Grundmassen für alle Skalen aus den jeweils übrigen 24 Zeilen im eigenen Rundungsbereich. Für Proton und η ist die Überlappung teilweise.",
+      "source_ids": [
+        "H004"
+      ],
+      "source_locator": "Band II, Druck 342–344, 372 und 376. Grundmassen und ν(e₀) wie in FIND-064.",
+      "assumptions": "Fester Koeffizientensatz aus Etappe 58. ν(e₀) = 5375,675 eV. Eine halbe letzte Druckstelle je Masse.",
+      "scope": "Der Test begrenzt die Bedeutung der beiden Randzeilen für die in FIND-064 beschriebene Skala. Die Besetzungen bleiben vorgegeben.",
+      "not_established": "Kein unabhängiger Test der empirischen Eingaben oder des Feldwerts.",
+      "evidence_paths": [
+        "00_admin/PRUEFPLAN_16_BIS_80.md",
+        "06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md",
+        "05_analysis/book_mass_scale_results.json",
+        "05_analysis/field_coefficient_results.json",
+        "scripts/audit_cross_stage.py",
+        "05_analysis/cross_stage.json",
+        "tests/test_cross_stage.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check",
+      "next_check": "Ungerundete Grundmassen und die damals für F_S verwendeten Eingaben vergleichen."
+    },
+    {
+      "finding_id": "FIND-098",
+      "kind": "own_diagnostic",
+      "claim": "Von 335 gespeicherten Besetzungen erfüllen 102 alle vier ausgewerteten Grenzen (9a–d). Damit bleiben 79 statt 150 von 181 Zeilen. Bei zusätzlicher Überschneidung mit dem b-Bereich der Grenzordnung bleiben 11 statt 22.",
+      "source_ids": [
+        "H013",
+        "S012"
+      ],
+      "source_locator": "H013, PDF 14, 16–18, 50–55 und 58–60. Zuordnung und Δ-Druckstellen nach Etappe 74.",
+      "assumptions": "Auswahl aus FIND-087, ±0,1 MeV und ±0,5 bei K_B. Anwendung der vier Bedingungen auf die angeregten Zustände. Für drei P=0-Zeilen Übergang zur η-Zuordnung.",
+      "scope": "Einzelergebnisse bei eigener Steigung je Zeile. Die Δ-Nachkommastellen dieser Reihe folgen der Portfassung.",
+      "not_established": "Weder eine einzige gemeinsame Steigung je Familie noch ein Ausschluss anderer Zustandszuordnungen.",
+      "evidence_paths": [
+        "00_admin/PRUEFPLAN_16_BIS_80.md",
+        "06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/resonance_search_results.json",
+        "05_analysis/resonance_selection.json",
+        "05_analysis/excitation_reading.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_cross_stage.py",
+        "05_analysis/cross_stage.json",
+        "tests/test_cross_stage.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check",
+      "next_check": "Den historischen Umgang mit Überschreitungen der zweiten und dritten Zonengrenze prüfen."
+    },
+    {
+      "finding_id": "FIND-099",
+      "kind": "own_diagnostic",
+      "claim": "Von 22 Mesonen treffen bei bekannter Tabelle 21 Masse und K_B. 14 erfüllen zusätzlich (9a–d). Bei der Vorwärtsauswahl sinkt die Zahl von sechs auf fünf. Keine der acht an (9) scheiternden rekonstruierten Zeilen hat eine gültige Alternative in den gespeicherten Intervallen.",
+      "source_ids": [
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H013, PDF 3, 14, 16–18, 51, 53, 55 und 58. H014, PDF 42, 44 und 46. Auswahl der Etappen 75 und 78.",
+      "assumptions": "N und Skala wie FIND-094. ±50 eV und ±0,5 bei K_B. Anwendung von (9a–d) als zusätzliche Bedingung, für (9a) H013-Druckskala.",
+      "scope": "Die zusätzliche Einschränkung der elf Δ-Zeilen auf vier mit erfüllten Grenzen ändert die Trefferzahlen nicht. Bei fester Steigung gilt dies auch für den Wechsel von exakt 2/3 auf 0,66666667 bei neutralen Mesonen.",
+      "not_established": "Keine unabhängige Messvorhersage und keine historisch bewiesene Anwendung der vier Grenzen auf jeden Anregungsweg.",
+      "evidence_paths": [
+        "00_admin/PRUEFPLAN_16_BIS_80.md",
+        "06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/resonance_scale.json",
+        "05_analysis/eta_product_results.json",
+        "05_analysis/slope_intervals.json",
+        "scripts/audit_cross_stage.py",
+        "05_analysis/cross_stage.json",
+        "tests/test_cross_stage.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check",
+      "next_check": "Eine historische Zwischenausgabe zu K⁰ bei N=98 auf den Wert von L(m) und eine Übertragung in die erste Zone prüfen."
+    },
+    {
+      "finding_id": "FIND-100",
+      "kind": "own_diagnostic",
+      "claim": "Unter den festgelegten Bedingungen besitzen 14 von 22 Zeilen genau eine passende ganzzahlige Besetzung, acht keine. Das gilt auch ohne Vorgabe der Anregungsfunktion (11).",
+      "source_ids": [
+        "H013",
+        "H014"
+      ],
+      "source_locator": "H013, PDF 14, 16–18, 23–25, 51, 53 und 58. H014, PDF 44. Skala aus FIND-092 bis FIND-094.",
+      "assumptions": "Gleiche Familien und Zuordnung wie FIND-099. Nichtnegative verschobene Besetzungen, feste Koeffizienten mit N₂=2/3 für neutrale Mesonen, Median der elf Δ-Zeilen, ±50 eV und ±0,5 bei K_B. Grenzen (9a–d).",
+      "scope": "Nachträgliche vollständige Suche im endlichen Bereich aus den vier Grenzen. Die 14 eindeutigen Lösungen stimmen mit den rekonstruierten Tupeln überein. Zweiter ganzzahliger Nachweis für K⁰ bei N=98.",
+      "not_established": "Das Ergebnis hängt an der Zuordnung, der gewählten Skala und den Koeffizienten. Keine Aussage über die experimentelle Existenz eines Zustands.",
+      "evidence_paths": [
+        "00_admin/PRUEFPLAN_16_BIS_80.md",
+        "06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md",
+        "04_reconstruction/alpha_audit/eta_prime_inputs.json",
+        "04_reconstruction/alpha_audit/resonance_sources.json",
+        "04_reconstruction/alpha_audit/order_limit_inputs.json",
+        "05_analysis/resonance_scale.json",
+        "scripts/audit_cross_stage.py",
+        "05_analysis/cross_stage.json",
+        "tests/test_cross_stage.py"
+      ],
+      "reproduction": "py -3.13 -B -X utf8 scripts/audit_cross_stage.py --check",
+      "next_check": "Die acht Zeilen unter quellenbelegten alternativen Zuordnungen oder mit historischen Zwischenwerten prüfen."
     }
   ]
 }

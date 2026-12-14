@@ -3,8 +3,20 @@
 [Zur Startseite](../README.md) · [Grafiken](figures/README.md) ·
 [PDF zu den Etappen 39 und 40](../output/pdf/Heim_Audit_Ueberblick_2026-10-18.pdf)
 
-Die PDF gibt den Stand vom 18. Oktober wieder. Die drei HTML-Dateien
+Die PDF gibt den Stand vom 18. Oktober wieder. Die vier HTML-Dateien
 werden aus den Rechenergebnissen erzeugt. [Anleitung](../scripts/README.md)
+
+## 22 Mesonen und die Strukturbedingungen
+
+[![Vergleich nach den vier Zonengrenzen](figures/mesonen_22.svg)](Pruefstand.html)
+
+[Prüfstand herunterladen](https://raw.githubusercontent.com/DASAElektronik/Heim_Theorie/normalization-review/07_outputs/Pruefstand.html) · [Herleitung und Einzelberichte](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+
+Nach dem Herunterladen lokal im Browser öffnen. In der Grafik eine
+Ordnung auswählen oder mit den Pfeiltasten wechseln. Die Suche
+darunter umfasst 181 Zeilen. Der nächste Abschnitt lässt jeweils
+eine der 25 Grundmassen weg. Im Verzeichnis aller 80 Etappen sind
+die Kurzfassungen offline lesbar.
 
 ## Die ersten 15 Etappen prüfen
 

@@ -169,7 +169,7 @@ if __name__ == "__main__":
         for name in sorted(paths):
             if re.fullmatch(r"scripts/audit_\w+\.py", name) and not name.endswith("/audit_initial_masses.py"):
                 run(name, *([] if name.endswith("/audit_book_wz.py") else ["--check"]))
-        for name in ("plot_book_mass_scale", "build_eta_visual", "build_resonance_view", "build_foundations"):
+        for name in ("plot_book_mass_scale", "build_eta_visual", "build_resonance_view", "build_foundations", "build_review"):
             run(f"scripts/{name}.py", "--check")
         subprocess.run([sys.executable, "-B", "-X", "utf8", "-m", "unittest", "discover", "-s", "tests"],
                        cwd=ROOT, check=True)

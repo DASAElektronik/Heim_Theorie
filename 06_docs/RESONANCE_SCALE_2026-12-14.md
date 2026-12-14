@@ -4,6 +4,10 @@
 [Ergebnisse je Zeile](../05_analysis/resonance_scale.json) ·
 [Rechner](../scripts/audit_resonance_scale.py) · [Tests](../tests/test_resonance_scale.py)
 
+> **Nachtrag zu den 22 Zeilen.** Bei zusätzlicher Prüfung von (9a–d)
+> bleiben 14 der 21 rekonstruierten und fünf der sechs vorwärts
+> berechneten Treffer. [Alle Zeilen und Annahmen](PRUEFUNG_16_BIS_80_2026-12-14.md)
+
 **Die Skala überträgt sich besser als die Auswahl der Zustände.** Mit
 den zuvor aus den Tabellen rekonstruierten Besetzungen treffen 21 von
 22 weiteren Mesonen Masse und Bandbreite. Bei gleicher Skala und

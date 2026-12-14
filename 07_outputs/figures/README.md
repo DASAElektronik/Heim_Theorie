@@ -1,5 +1,11 @@
 # Grafischer Einstieg
 
+## Etappe 81 · 22 Mesonen
+
+[Strukturbedingungen und Treffer](mesonen_22.svg) ·
+[Interaktiver Vergleich](../Pruefstand.html) ·
+[Rechnung](../../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md)
+
 ## Etappe 80 · Die Auswahl vor (98a)
 
 [Vergleich beider Bedingungen](auswahl_98a.svg) · [Interaktive Ansicht](../Grundlagen.html) ·

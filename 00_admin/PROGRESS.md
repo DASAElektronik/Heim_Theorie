@@ -1,5 +1,22 @@
 # Fortschritt
 
+## 14.12.2026 – Etappe 81, Prüfung der Etappen 16 bis 80
+
+[Prüfplan](PRUEFPLAN_16_BIS_80.md) in `b231f32` ·
+[Bericht](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) ·
+[Interaktive Ansicht](../07_outputs/Pruefstand.html)
+
+FIND-097 trennt die beiden Randzeilen von den 23 vollständig
+verträglichen Auslassungsproben. FIND-098 verfolgt 181 Zeilen durch
+die verschiedenen Berechnungen. FIND-099 trennt die Fenster für
+Masse und K_B von den Bedingungen (9a–d). Frühe Gegenproben betreffen
+u. a. alle 64 Elektronenkombinationen und zwölf Myonprofile.
+FIND-100 ergibt bei der vollständigen Suche für die 22 Mesonen 14
+Zeilen mit genau einer Lösung und acht ohne Lösung. 30 neue Tests,
+insgesamt 611. Alle 15 Programme mit der Option
+`--verify-sources` bestanden den Abgleich. Browserprüfung von 320 bis
+1220 Pixeln, einschließlich Filter und Tastaturbedienung.
+
 ## 14.12.2026 – Etappe 80, Gegenrechnung zu den ersten 15 Etappen
 
 [Bericht](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) · [Ansicht](../07_outputs/Grundlagen.html)

@@ -4,6 +4,16 @@ Stand: 2026-12-14 (Grundinventar: 2026-05-14).
 
 Dieses Register sammelt Fundstellen. Lokale Kopien sollten nur abgelegt werden, wenn die Quelle oeffentlich zugaenglich ist und der Zweck Forschung/Archivierung ist. Bei urheberrechtlich unklaren Quellen reicht ein Link plus Exzerptnotiz.
 
+## Strukturbedingungen und Massen vom 14.12.2026
+
+[Etappe 81](../06_docs/PRUEFUNG_16_BIS_80_2026-12-14.md) prüft in
+H013 erneut PDF 14, 16–18, 23–26 und 58. Auf PDF 25 bezieht sich die
+Auswahl angeregter Zustände ausdrücklich auf (9a–d) und (11). Auf PDF 14 sind 4σ und 4Qσ von
+N₄ in (5e) zu unterscheiden. PDF 17 enthält die vier Schranken.
+Für den Übergang von H004 zu den Grundmassen dienen die
+[Feldrechnung](../06_docs/FIELD_COEFFICIENT_2026-12-14.md)
+und ihre bereits transkribierten Zahlen.
+
 ## Gegenrechnung zu den ersten 15 Etappen vom 14.12.2026
 
 [Etappe 80](../06_docs/GRUNDLAGEN_1_BIS_15_2026-12-14.md) prüft die Auswahl in H004,

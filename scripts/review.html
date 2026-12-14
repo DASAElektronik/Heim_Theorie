@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22 Mesonen im Vergleich · Heims Theorie</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0c2237;--mint:#66dbcc;--gold:#ffce72;--paper:#f6fafb;--teal:#086760;--rule:#bfd2dc}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 "Segoe UI",Arial,sans-serif}
+.frame{width:min(90%,1170px);margin:auto}
+header,.study{background:var(--ink);color:#fff}
+header .frame,.brand,nav,.legend,.compare,.filters{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
+header .frame{justify-content:space-between;padding:18px 0;border-bottom:1px solid #33536c}
+.brand{font-size:20px;font-weight:600;gap:11px}
+a{color:inherit;text-underline-offset:.25em}
+nav a{text-decoration:none;font-size:15px;color:#d4e5ef}
+nav a:hover,summary:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(37px,4vw,56px)/1.08 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:clamp(30px,3vw,40px)}h3{font-size:18px}
+.study{padding:42px 0 34px}
+.intro{color:#c6dbe7;max-width:84ch;margin:17px 0 27px}
+button,input,select{font:inherit;color:inherit;cursor:pointer}
+input{cursor:text}button{background:none;border:none}
+:focus-visible{outline:3px solid #238e87;outline-offset:3px}
+.study :focus-visible,header :focus-visible{outline-color:var(--gold)}
+.families{display:grid;grid-template-columns:4fr 9fr 9fr;gap:28px}
+.family h3{display:flex;align-items:center;gap:12px;color:#c0d8e5;font-size:19px;font-weight:500;margin-bottom:8px}
+.family h3:after{content:"";height:1px;background:#48677d;flex:1}
+.points{display:grid;grid-template-columns:repeat(var(--n),1fr)}
+.points button{border:1px solid transparent;display:grid;justify-items:center;gap:13px;font-size:15px;font-variant-numeric:tabular-nums;padding:7px 0 13px;border-radius:4px}
+.points button:hover{background:#193953}
+.points button[aria-pressed=true]{background:#244661;border-color:#85b3c8}
+.points span{color:#b4d2e3}
+i{display:inline-grid;width:18px;height:18px;place-items:center;flex:none}
+i:after{content:"";display:block;width:15px;height:15px;background:var(--mint);border-radius:100%}
+i.partial:after{width:13px;height:13px;background:var(--gold);border-radius:0;transform:rotate(45deg)}
+i.miss:after{content:"×";background:none;color:#b1c6d6;font:23px/.7 Arial}
+.legend{font-size:15px;margin-top:24px;color:#deebf3;column-gap:30px;row-gap:7px}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+.compare{border-top:1px solid #37536a;margin-top:22px;padding-top:18px;justify-content:space-between}
+.compare b{color:var(--mint);font-size:24px;font-weight:600;margin-right:5px}
+.compare a{color:var(--mint);font-size:15px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:6%;padding:44px 0;border-bottom:1px solid var(--rule)}
+.wrap p{margin-top:13px;max-width:66ch}
+.wrap a,footer a{color:var(--teal)}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;text-align:right;font-size:16px}
+td,th{padding:8px 4px;border-bottom:1px solid #d5e0e5}
+th{font-weight:600}th:first-child,td:first-child{text-align:left}
+#chosen{background:#e8f3f4}
+#chosen .wrap{border:0;padding:31px 0 37px}
+#caption{font-size:16px}
+.filters{gap:9px;margin-bottom:17px}
+input,select{border:1px solid #819ba9;background:white;border-radius:3px;padding:8px 10px;width:100%;min-width:0}
+.filters input,.filters select{flex:auto;width:42%;min-width:min(100%,210px)}
+#count,#progress{font-size:15px;color:var(--teal);font-weight:600;margin:0 0 9px}
+#rows{max-height:430px;overflow:auto;scrollbar-color:#66879b #e4eef2}
+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;padding:13px 0;display:flex;align-items:baseline;gap:14px;font-weight:500}
+summary::-webkit-details-marker{display:none}summary span{font:16px Consolas,monospace;color:var(--teal)}
+summary:after{content:"+";margin-left:auto;font:22px/1 Georgia}details[open] summary:after{content:"−"}
+details p{padding:0 12px 17px 34px;font-size:16px;margin:0!important}
+#rows summary{font-size:16px;padding:9px 3px}#rows summary span{min-width:4em}
+#rows summary b{font-size:15px;font-weight:600;margin-left:auto;white-space:nowrap}#rows summary:after{margin-left:2px}
+#rows p{padding-left:4px}
+aside{padding:19px 0}#bar{position:relative;margin:25px 0 6px;height:34px;background:linear-gradient(to right,#dce8ee 25%,#b5e5dc 25% 75%,#dce8ee 75%)}
+#bar:before{content:"";position:absolute;left:50%;height:100%;border-left:1px solid #567687}
+#span{height:8px;top:13px;min-width:2px;position:absolute;background:var(--ink)}
+.ticks{display:flex;justify-content:space-between;font-size:14px}
+footer{padding:26px 0 36px;font-size:15px}
+@media(max-width:900px){.families{grid-template-columns:1fr;gap:13px}.family{display:grid;grid-template-columns:52px auto;align-items:center}.family h3:after{display:none}.points{grid-template-columns:repeat(9,1fr)}.points button{gap:6px;padding:4px 0 8px}.wrap{grid-template-columns:1fr;gap:20px;padding:32px 0}.study{padding-top:30px}.compare{gap:5px 15px}.compare a{display:block;width:100%}.frame{max-width:685px}}
+@media(max-width:560px){body{font-size:16px}nav{gap:13px}nav a{font-size:14px}header .frame{gap:12px;padding:14px 0}.family{grid-template-columns:28px auto}.family h3{font-size:16px}.points button{font-size:13px}.legend{font-size:14px}.compare{display:grid;font-size:15px}.compare b{font-size:19px}.compare a{margin-top:9px}.intro{margin-bottom:20px}h1{font-size:clamp(31px,8.5vw,39px);text-wrap:balance}.study{padding:24px 0}.wrap table{font-size:13px}.wrap td,.wrap th{padding:8px 1px}.filters input,.filters select{width:100%}#rows summary{gap:6px}#rows summary span{font-size:13px;min-width:3.3em}#rows summary b{font-size:13px}.brand{font-size:18px}}
+</style>
+</head>
+<body>
+<header id="oben"><div class="frame"><div class="brand"><svg width="31" height="34" viewBox="0 0 40 44" aria-hidden="true"><path d="$logo" fill="none" stroke="#66dbcc" stroke-width="1.8" stroke-linejoin="round"/></svg>Heims Theorie</div>
+<nav><a href="#daten">181 Zeilen</a><a href="#massen">25 Grundmassen</a><a href="#etappen">80 Etappen</a></nav></div></header>
+<main><section class="study"><div class="frame">
+<h1>Was bleibt nach der Strukturprüfung?</h1>
+<p class="intro">Wähle eine Ordnung N. Oben siehst du die aus der Tabelle rekonstruierten Besetzungen, unten die Auswahl der Formel. Beide Wege verwenden dieselbe Energieskala aus elf Δ-Zeilen. Die vier Bedingungen (9a–d) begrenzen die Besetzung jeder Zone.</p>
+<div class="families" id="grid"></div>
+<div class="legend"><span><i></i>Masse, Bandbreite und (9)</span><span><i class="partial"></i>Nur Masse und Bandbreite</span><span><i class="miss"></i>Vergleichsfenster verfehlt</span></div>
+<div class="compare"><span><b id="fixed"></b> rekonstruiert</span><span><b id="forward"></b> vorwärts gerechnet</span><a href="$url">Rechnung und Quellen ↗</a></div>
+</div></section>
+<section id="chosen" aria-live="polite"><div class="frame wrap">
+<div><h2 id="title"></h2><p id="witness"></p></div>
+<div><table><thead><tr><th>Rechenweg</th><th>Besetzung</th><th>ΔM in eV</th><th>ΔK<sub>B</sub></th><th>Verletzt</th></tr></thead><tbody id="results"></tbody></table>
+<p id="independent"></p><p id="caption">Rechnung minus theoretischer Tabellenwert. Die Fenster betragen ±50 eV und ±0,5 bei der Bandbreite. Ein Strich bedeutet, dass alle vier geprüften Grenzen eingehalten sind.</p></div>
+</div></section>
+<section id="daten" class="frame wrap">
+<div><h2>181 Resonanzzeilen</h2><p>In der früheren Suche war das Massenfenster mit ±0,1 MeV weiter. Zu jeder Zeile siehst du, wie viele der damals gespeicherten Besetzungen die vier Bedingungen (9a–d) erfüllen.</p>
+<p>Die Suche verwendet die Δ-Stellen der Portfassung. Die Skala oben verwendet die Typoskripte. Die Ergebnisse sind nur innerhalb der jeweiligen Rechnung vergleichbar.</p></div>
+<div><div class="filters"><input type="search" id="filter" aria-label="Resonanz oder Ordnung suchen" placeholder="Name oder Ordnung N"><select id="group" aria-label="Art der Treffer"><option value="all">Alle Zeilen</option><option value="valid">Mit gültigem Tupel nach (9)</option><option value="limit">Auch Grenzordnung möglich</option><option value="fail">Alle Tupel verletzen (9)</option><option value="empty">Kein Tupel im Suchfenster</option></select></div>
+<div id="count" aria-live="polite"></div><div id="rows"></div></div></section>
+<section id="massen" class="frame wrap">
+<div><h2>Eine Masse weglassen</h2><p>Welche Werte lässt die Skala der übrigen 24 Zeilen zu? Die Besetzungen und der Feldwert ν(e₀) bleiben fest. Der grüne Bereich entspricht einer halben letzten Stelle zu jeder Seite.</p></div>
+<div><select id="mass" aria-label="Weggelassene Grundmasse"></select>
+<div id="bar" aria-hidden="true"><div id="span"></div></div><div class="ticks" id="ticks"></div>
+<p id="prediction" aria-live="polite"></p></div></section>
+<section id="etappen" class="frame wrap"><div><h2>Der Weg durch 80 Etappen</h2><p>Suche nach einer Nummer oder einem Thema. Die Kurzfassungen sind offline lesbar. Die ausführlichen Berichte öffnen auf GitHub.</p></div>
+<div><div class="filters"><input type="search" id="term" placeholder="Etappe oder Suchwort" aria-label="Etappe oder Suchwort"></div>
+<div id="progress" aria-live="polite"></div><div id="list">$chapters</div></div></section>
+</main><footer class="frame">Heims Theorie · 14. Dezember 2026 · <a href="#oben">Nach oben ↑</a></footer>
+<script>
+const data=$data;
+const el=id=>document.getElementById(id);
+function tag(key,text,cls){
+ const node=document.createElement(key);
+ if(text!=null)node.textContent=text;
+ if(cls)node.className=cls;
+ return node;
+}
+const number=(n,d=2)=>Number(n).toLocaleString('de-DE',{maximumFractionDigits:d});
+const signs=['Masse, Bandbreite und Struktur','nur Masse und Bandbreite','außerhalb des Fensters'];
+const words={pass:signs[0],partial:signs[1],miss:signs[2]};
+const buttons=[];
+function choose(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ const record=data.runs[0][i];
+ el('title').textContent=record.family+' · N = '+record.N;
+ const example=record.family==='K⁰'&&record.N===98;
+ el('witness').textContent=example?'Die zweite Zone benötigt 29.370 Einheiten. Die erste stellt höchstens 17.576 bereit. Deshalb scheitern beide Wege an (9b).':
+   (String(record.x)===String(data.runs[1][i].x)?'Beide Wege wählen dieselben Besetzungen.':'Die Besetzungen unterscheiden sich zuerst in Zone '+(1+record.x.findIndex((v,j)=>v!==data.runs[1][i].x[j]))+'.');
+ el('independent').textContent=record.matches.length===0?
+  'Ohne Anregungsformel gibt es bei dieser Skala und Zuordnung keine ganzzahlige Besetzung, die beide Fenster und (9) erfüllt.':
+  'Ohne Anregungsformel erfüllt genau eine ganzzahlige Besetzung beide Fenster und (9) bei dieser Skala und Zuordnung. Sie lautet ('+record.matches[0].join(', ')+').';
+ el('results').replaceChildren();
+ data.runs.forEach((rows,j)=>{
+  const t=rows[i], row=el('results').insertRow();
+  for(const s of [j?'Vorwärts':'Rekonstruiert',t.x.join(' · '),number(t.error_eV.previous),number(t.dk,3),t.failed.join(', ')||'–'])row.insertCell().textContent=s;
+ });
+}
+let last,root;
+data.runs[0].forEach((a,i)=>{
+ if(last!==a.family){
+  const block=tag('section',null,'family');
+  root=tag('div',null,'points');
+  root.style.setProperty('--n',data.runs[0].filter(t=>t.family===a.family).length);
+  last=a.family;block.append(tag('h3',last),root);el('grid').append(block);
+ }
+ const b=tag('button'),second=data.runs[1][i];
+ b.setAttribute('aria-label',last+' N '+a.N+', rekonstruiert '+words[a.status]+', vorwärts '+words[second.status]);
+ b.append(tag('span',a.N),tag('i',null,a.status),tag('i',null,second.status));
+ b.onclick=()=>choose(i);
+ b.onkeydown=e=>{
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+   e.preventDefault();const n=Math.max(0,Math.min(buttons.length-1,i+(e.key==='ArrowRight'?1:-1)));
+   choose(n);buttons[n].focus();
+  }
+ };
+ root.append(b);buttons.push(b);
+});
+data.runs.forEach((r,i)=>el(i?'forward':'fixed').textContent=r.filter(t=>t.status==='pass').length+' / '+r.length);
+choose(data.runs[0].findIndex(t=>t.family==='K⁰'&&t.N===98));
+function list(){
+ const q=el('filter').value.toLowerCase().trim(),g=el('group').value;
+ const root=el('rows');root.replaceChildren();root.scrollTop=0;
+ for(const r of data.records){
+  const ok=r.candidates.filter(t=>!t.failed.length),n=r.candidates.length;
+  if(q&&!r.name.toLowerCase().includes(q)&&String(r.N)!==q)continue;
+  if(!({all:true,valid:ok.length,limit:ok.some(t=>t.limit),fail:n&&!ok.length,empty:!n})[g])continue;
+  const item=tag('details'),head=tag('summary');
+  head.append(tag('span','N '+r.N),document.createTextNode(r.name),tag('b',ok.length+' von '+n));
+  item.append(head);
+  if(r.eta_reassigned)item.append(tag('p','Hier der η-Familie zugeordnet.'));
+  if(!n)item.append(tag('p','Kein gespeichertes Tupel im früheren Suchfenster.'));
+  for(const t of r.candidates){
+   const msg=t.failed.length?'Verletzt '+t.failed.join(', '):'Erfüllt (9a–d)';
+   item.append(tag('p','('+t.x.join(', ')+') · '+msg+(t.limit?' · b mit Grenzordnung vereinbar.':' · b außerhalb der Grenzordnung.')));
+  }
+  root.append(item);
+ }
+ el('count').textContent=root.children.length+' von '+data.records.length+' Zeilen · Tupel mit (9) je Zeile';
+}
+el('filter').oninput=el('group').onchange=list;list();
+data.masses.forEach(r=>el('mass').add(new Option(r.id+' weglassen',r.id)));
+function mass(){
+ const r=data.masses.find(r=>r.id===el('mass').value),[a,b]=r.error_eV.map(Number),h=Number(r.half_eV);
+ el('span').style.left=(50+25*a/h)+'%';el('span').style.width=(25*(b-a)/h)+'%';
+ el('ticks').replaceChildren(...[-2,-1,0,1,2].map(n=>tag('span',number(n*h,4)+' eV')));
+ const decimals=h<1?5:3;
+ el('prediction').textContent='Abweichung von '+number(a,decimals)+' bis '+number(b,decimals)+' eV. '+
+   ({all:'Der gesamte Bereich passt.',some:'Nur ein Teil des Bereichs passt.',none:'Kein Wert passt.'})[r.overlap];
+}
+el('mass').onchange=mass;mass();
+function filter(){
+ const q=el('term').value.trim().toLowerCase();let n=0;
+ for(const t of el('list').children){
+  t.hidden=/^[0-9]+$$/.test(q)?Number(q)!==Number(t.dataset.stage):!t.textContent.toLowerCase().includes(q);
+  if(!t.hidden)n++;
+ }
+ el('progress').textContent=n+' von 80 Etappen';
+}
+el('term').oninput=filter;filter();
+</script>
+</body>
+</html>
